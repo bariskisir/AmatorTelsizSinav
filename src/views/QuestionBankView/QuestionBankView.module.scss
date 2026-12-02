@@ -1,0 +1,331 @@
+@use '../../styles/tokens' as *;
+@use '../../styles/mixins' as *;
+
+.page {
+  display: flex;
+  flex-direction: column;
+  gap: $space-4;
+}
+
+.headerRow {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: $space-4;
+}
+
+.titleBlock {
+  display: flex;
+  flex-direction: column;
+  gap: $space-1;
+}
+
+.title {
+  font-size: $text-xl;
+  font-weight: 700;
+}
+
+.languageNote {
+  font-size: $text-xs;
+  color: var(--text-muted);
+}
+
+.headerControls {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: $space-4;
+}
+
+.toggleLabel {
+  display: inline-flex;
+  align-items: center;
+  gap: $space-2;
+  font-size: $text-sm;
+  color: var(--text-secondary);
+  cursor: pointer;
+  user-select: none;
+}
+
+.checkbox {
+  width: 16px;
+  height: 16px;
+  accent-color: var(--accent);
+  cursor: pointer;
+}
+
+.modeSwitch {
+  display: inline-flex;
+  padding: 3px;
+  border-radius: $radius-md;
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+}
+
+.modeButton {
+  padding: 5px 12px;
+  border-radius: $radius-sm;
+  font-size: $text-xs;
+  font-weight: 500;
+  color: var(--text-secondary);
+  @include interactive-surface;
+  @include focus-ring;
+
+  &:hover {
+    color: var(--text-primary);
+  }
+}
+
+.modeButtonActive {
+  background-color: var(--bg-elevated);
+  color: var(--text-primary);
+  font-weight: 600;
+}
+
+.categoryTabs {
+  display: flex;
+  align-items: center;
+  gap: $space-2;
+  overflow-x: auto;
+  padding-bottom: 2px;
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.tab {
+  display: inline-flex;
+  align-items: center;
+  gap: $space-2;
+  padding: $space-2 $space-3;
+  margin-bottom: -1px;
+  border-bottom: 2px solid transparent;
+  font-size: $text-sm;
+  font-weight: 500;
+  color: var(--text-secondary);
+  white-space: nowrap;
+  @include interactive-surface;
+  @include focus-ring;
+
+  &:hover {
+    color: var(--text-primary);
+  }
+}
+
+.tabActive {
+  color: var(--text-primary);
+  border-bottom-color: var(--accent);
+  font-weight: 600;
+}
+
+.tabCount {
+  font-size: $text-xs;
+  color: var(--text-muted);
+  @include tabular-nums;
+}
+
+.toolbar {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: $space-3;
+}
+
+.searchBox {
+  position: relative;
+  flex: 1;
+  min-width: 220px;
+}
+
+.searchIcon {
+  position: absolute;
+  left: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: var(--text-muted);
+  pointer-events: none;
+}
+
+.searchInput {
+  width: 100%;
+  height: 36px;
+  padding: 0 $space-3 0 36px;
+  border-radius: $radius-md;
+  border: 1px solid var(--border-subtle);
+  background-color: var(--bg-surface);
+  color: var(--text-primary);
+  font-size: $text-sm;
+  @include interactive-surface;
+
+  &::placeholder {
+    color: var(--text-muted);
+  }
+
+  &:focus {
+    outline: none;
+    border-color: var(--accent);
+  }
+}
+
+.select {
+  height: 36px;
+  padding: 0 $space-3;
+  border-radius: $radius-md;
+  border: 1px solid var(--border-subtle);
+  background-color: var(--bg-surface);
+  color: var(--text-primary);
+  font-size: $text-sm;
+  @include focus-ring;
+}
+
+.jumpForm {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.jumpInput {
+  width: 72px;
+  height: 36px;
+  padding: 0 $space-2;
+  border-radius: $radius-md;
+  border: 1px solid var(--border-subtle);
+  background-color: var(--bg-surface);
+  color: var(--text-primary);
+  font-size: $text-sm;
+  @include tabular-nums;
+
+  &:focus {
+    outline: none;
+    border-color: var(--accent);
+  }
+}
+
+.jumpButton {
+  height: 36px;
+  padding: 0 $space-3;
+  border-radius: $radius-md;
+  border: 1px solid var(--border-strong);
+  background-color: var(--bg-elevated);
+  color: var(--text-primary);
+  font-size: $text-sm;
+  font-weight: 500;
+  @include interactive-surface;
+  @include focus-ring;
+
+  &:hover {
+    border-color: var(--accent);
+    color: var(--accent);
+  }
+}
+
+.resultMeta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: $space-3;
+  font-size: $text-xs;
+  color: var(--text-muted);
+  @include tabular-nums;
+}
+
+.pdfLink {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font-size: $text-xs;
+  font-weight: 600;
+  color: var(--accent);
+  text-decoration: none;
+  padding: 4px 8px;
+  border-radius: $radius-sm;
+  @include interactive-surface;
+  @include focus-ring;
+
+  &:hover {
+    background-color: var(--accent-soft);
+  }
+}
+
+.list {
+  display: flex;
+  flex-direction: column;
+  gap: $space-4;
+}
+
+.focusContainer {
+  display: flex;
+  flex-direction: column;
+  gap: $space-4;
+  max-width: 780px;
+}
+
+.focusNav,
+.pagination {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: $space-3;
+  padding-top: $space-2;
+}
+
+.pageButton {
+  display: inline-flex;
+  align-items: center;
+  gap: $space-2;
+  height: 38px;
+  padding: 0 $space-4;
+  border-radius: $radius-md;
+  border: 1px solid var(--border-subtle);
+  background-color: var(--bg-surface);
+  color: var(--text-primary);
+  font-size: $text-sm;
+  font-weight: 500;
+  @include interactive-surface;
+  @include focus-ring;
+
+  &:not(:disabled):hover {
+    border-color: var(--border-strong);
+    background-color: var(--bg-elevated);
+  }
+}
+
+.pageIndicator {
+  font-size: $text-xs;
+  color: var(--text-secondary);
+  @include tabular-nums;
+}
+
+.emptyState {
+  padding: $space-10 $space-5;
+  text-align: center;
+  border: 1px solid var(--border-subtle);
+  border-radius: $radius-lg;
+  background-color: var(--bg-surface);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: $space-3;
+}
+
+.emptyTitle {
+  font-size: $text-md;
+  font-weight: 600;
+}
+
+.emptyBody {
+  font-size: $text-sm;
+  color: var(--text-secondary);
+  max-width: 44ch;
+}
+
+.clearButton {
+  height: 38px;
+  padding: 0 $space-4;
+  border-radius: $radius-md;
+  background-color: var(--accent);
+  color: var(--accent-ink);
+  font-size: $text-sm;
+  font-weight: 600;
+  @include focus-ring;
+}

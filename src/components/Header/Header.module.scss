@@ -1,0 +1,214 @@
+@use '../../styles/tokens' as *;
+@use '../../styles/mixins' as *;
+
+.header {
+  position: sticky;
+  top: 0;
+  z-index: $z-header;
+  height: $header-height;
+  background-color: var(--bg-canvas);
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.inner {
+  max-width: $container-max;
+  height: 100%;
+  margin: 0 auto;
+  padding: 0 $space-5;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: $space-4;
+
+  @include below($bp-sm) {
+    padding: 0 $space-4;
+    gap: $space-2;
+  }
+}
+
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: $space-2;
+  min-width: 0;
+  padding: $space-1 0;
+  border-radius: $radius-sm;
+  @include focus-ring;
+}
+
+.brandIcon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 26px;
+  height: 26px;
+  border-radius: $radius-sm;
+  background-color: var(--accent-soft);
+  color: var(--accent);
+  flex-shrink: 0;
+}
+
+.brandText {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.brandName {
+  font-size: $text-base;
+  font-weight: 600;
+  letter-spacing: -0.015em;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+
+  @include below($bp-sm) {
+    font-size: $text-sm;
+  }
+}
+
+.desktopNav {
+  display: flex;
+  align-items: center;
+  gap: $space-1;
+
+  @include below($bp-md) {
+    display: none;
+  }
+}
+
+.navButton {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  gap: $space-2;
+  padding: $space-2 $space-3;
+  border-radius: $radius-md;
+  font-size: $text-sm;
+  font-weight: 500;
+  color: var(--text-secondary);
+  @include interactive-surface;
+  @include focus-ring;
+
+  &:hover {
+    color: var(--text-primary);
+    background-color: var(--bg-elevated);
+  }
+}
+
+.navButtonActive {
+  color: var(--text-primary);
+  background-color: var(--bg-elevated);
+}
+
+.liveDot {
+  width: 7px;
+  height: 7px;
+  border-radius: $radius-full;
+  background-color: var(--accent);
+  flex-shrink: 0;
+}
+
+.controls {
+  display: inline-flex;
+  align-items: center;
+  gap: $space-2;
+  flex-shrink: 0;
+}
+
+.langToggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  height: 30px;
+  padding: 0 $space-2;
+  border-radius: $radius-md;
+  border: 1px solid var(--border-subtle);
+  background-color: var(--bg-surface);
+  font-size: $text-xs;
+  font-weight: 600;
+  @include tabular-nums;
+  @include interactive-surface;
+  @include focus-ring;
+
+  &:hover {
+    border-color: var(--border-strong);
+    background-color: var(--bg-elevated);
+  }
+}
+
+.langActive {
+  color: var(--accent);
+}
+
+.langInactive {
+  color: var(--text-muted);
+}
+
+.langSep {
+  color: var(--border-strong);
+}
+
+.iconButton {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 30px;
+  height: 30px;
+  border-radius: $radius-md;
+  border: 1px solid var(--border-subtle);
+  background-color: var(--bg-surface);
+  color: var(--text-secondary);
+  @include interactive-surface;
+  @include focus-ring;
+
+  &:hover {
+    color: var(--text-primary);
+    border-color: var(--border-strong);
+    background-color: var(--bg-elevated);
+  }
+}
+
+.mobileNav {
+  display: none;
+
+  @include below($bp-md) {
+    position: fixed;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    z-index: $z-header;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    background-color: var(--bg-surface);
+    border-top: 1px solid var(--border-subtle);
+    padding: $space-1 $space-2 calc($space-1 + env(safe-area-inset-bottom, 0px));
+  }
+}
+
+.mobileNavButton {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  padding: $space-2 $space-1;
+  border-radius: $radius-md;
+  font-size: $text-xs;
+  font-weight: 500;
+  color: var(--text-secondary);
+  @include interactive-surface;
+  @include focus-ring;
+}
+
+.mobileNavButtonActive {
+  color: var(--accent);
+  background-color: var(--accent-soft);
+  font-weight: 600;
+}
+
+.mobileNavLabel {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  text-align: center;
+}

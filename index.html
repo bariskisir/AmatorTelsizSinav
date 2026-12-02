@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="tr" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Amatör Telsizcilik A ve B Sınıfı sınav hazırlık uygulaması — 390 resmi soru bankası ve 50 soruluk deneme sınavları."
+    />
+    <title>Amatör Telsiz Sınav Hazırlığı</title>
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Public+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      (function () {
+        try {
+          var raw = localStorage.getItem('ham_radio_exam_state_v2');
+          var parsed = raw ? JSON.parse(raw) : null;
+          var theme = parsed && parsed.settings && parsed.settings.theme === 'light' ? 'light' : 'dark';
+          var lang = parsed && parsed.settings && parsed.settings.language === 'en' ? 'en' : 'tr';
+          document.documentElement.setAttribute('data-theme', theme);
+          document.documentElement.setAttribute('lang', lang);
+          document.title =
+            lang === 'en'
+              ? 'Ham Radio Exam Practice'
+              : 'Amatör Telsiz Sınav Hazırlığı';
+        } catch (e) {
+          document.documentElement.setAttribute('data-theme', 'dark');
+        }
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

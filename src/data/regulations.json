@@ -1,0 +1,1677 @@
+[
+  {
+    "id": "regulations-001",
+    "number": 1,
+    "category": "regulations",
+    "prompt": "ECC ne anlama gelmektedir?",
+    "options": [
+      {
+        "key": "a",
+        "text": "Elektronik Komite"
+      },
+      {
+        "key": "b",
+        "text": "Haberleşme Komitesi"
+      },
+      {
+        "key": "c",
+        "text": "Elektronik Haberleşme Komitesi"
+      },
+      {
+        "key": "d",
+        "text": "Teknoloji Komitesi"
+      }
+    ],
+    "correctOption": "c"
+  },
+  {
+    "id": "regulations-002",
+    "number": 2,
+    "category": "regulations",
+    "prompt": "HAREC belgesi Türkiye’de hangi sınıf Amatör Telsizcilik Belgesine karşılık gelmektedir?",
+    "options": [
+      {
+        "key": "a",
+        "text": "A sınıfı belgeye"
+      },
+      {
+        "key": "b",
+        "text": "B sınıfı belgeye"
+      },
+      {
+        "key": "c",
+        "text": "C sınıfı belgeye"
+      },
+      {
+        "key": "d",
+        "text": "YM sınıfı belgeye"
+      }
+    ],
+    "correctOption": "a"
+  },
+  {
+    "id": "regulations-003",
+    "number": 3,
+    "category": "regulations",
+    "prompt": "IARU’nun açılımı nedir?",
+    "options": [
+      {
+        "key": "a",
+        "text": "Uluslararası Haberleşme Ofisi"
+      },
+      {
+        "key": "b",
+        "text": "Uluslararası Telsiz Haberleşme Ofisi"
+      },
+      {
+        "key": "c",
+        "text": "Uluslararası Amatör Telsizciler Birliği"
+      },
+      {
+        "key": "d",
+        "text": "Uluslararası Posta ve Telekomünikasyon İdaresi"
+      }
+    ],
+    "correctOption": "c"
+  },
+  {
+    "id": "regulations-004",
+    "number": 4,
+    "category": "regulations",
+    "prompt": "CEPT’ in hangi tavsiye kararı Amatör İstasyonların CEPT ve CEPT üyesi olmayan ülkelerde sadece geçici olarak kullanılmasını göz önüne alır?",
+    "options": [
+      {
+        "key": "a",
+        "text": "T/R 61-01"
+      },
+      {
+        "key": "b",
+        "text": "T/R 61-02"
+      },
+      {
+        "key": "c",
+        "text": "ECC tavsiye kararı"
+      },
+      {
+        "key": "d",
+        "text": "ERO tavsiye kararı"
+      }
+    ],
+    "correctOption": "a"
+  },
+  {
+    "id": "regulations-005",
+    "number": 5,
+    "category": "regulations",
+    "prompt": "Yürürlükteki yönetmeliğe göre, Amatör Telsizcilere verilen çağrı işareti kaç bölümden oluşur?",
+    "options": [
+      {
+        "key": "a",
+        "text": "1"
+      },
+      {
+        "key": "b",
+        "text": "2"
+      },
+      {
+        "key": "c",
+        "text": "3"
+      },
+      {
+        "key": "d",
+        "text": "4"
+      }
+    ],
+    "correctOption": "c"
+  },
+  {
+    "id": "regulations-006",
+    "number": 6,
+    "category": "regulations",
+    "prompt": "ITU’ nun amacı nedir?",
+    "options": [
+      {
+        "key": "a",
+        "text": "Frekans tahsislerinin yönetiminde yardımcı olur"
+      },
+      {
+        "key": "b",
+        "text": "Sadece Deniz Mobil hizmetlerinde frekans tahsisi yapar"
+      },
+      {
+        "key": "c",
+        "text": "Çağrı işaretlerinin planlamasını yapar"
+      },
+      {
+        "key": "d",
+        "text": "Sadece Hava araçlarına frekans tahsisi yapar"
+      }
+    ],
+    "correctOption": "a"
+  },
+  {
+    "id": "regulations-007",
+    "number": 7,
+    "category": "regulations",
+    "prompt": "CEPT’ in hangi tavsiye kararı uyumlaştırılmış Amatör Radyo Sınavı Belge düzenlemelerini mümkün kılar?",
+    "options": [
+      {
+        "key": "a",
+        "text": "ERC 32 raporu"
+      },
+      {
+        "key": "b",
+        "text": "T/R 61-02 kararı"
+      },
+      {
+        "key": "c",
+        "text": "T/R 61-01 kararı"
+      },
+      {
+        "key": "d",
+        "text": "Hiçbiri"
+      }
+    ],
+    "correctOption": "b"
+  },
+  {
+    "id": "regulations-008",
+    "number": 8,
+    "category": "regulations",
+    "prompt": "Amatör Telsizcilik Belgesi hangi dillerde düzenlenmelidir?",
+    "options": [
+      {
+        "key": "a",
+        "text": "Belgenin düzenlendiği ülkeye ait dilin yanısıra İngilizce, Fransızca ve Almanca olarak düzenlenmeli"
+      },
+      {
+        "key": "b",
+        "text": "Yalnız İngilizce düzenlenmeli"
+      },
+      {
+        "key": "c",
+        "text": "Yalnız Almanca düzenlenmeli"
+      },
+      {
+        "key": "d",
+        "text": "Yalnız Fransızca düzenlenmeli"
+      }
+    ],
+    "correctOption": "a"
+  },
+  {
+    "id": "regulations-009",
+    "number": 9,
+    "category": "regulations",
+    "prompt": "Amatör Telsizcilik Belgesinde hangi bilgiler aranmaz?",
+    "options": [
+      {
+        "key": "a",
+        "text": "Adı ve Soyadı"
+      },
+      {
+        "key": "b",
+        "text": "Doğum Tarihi"
+      },
+      {
+        "key": "c",
+        "text": "Adresi"
+      },
+      {
+        "key": "d",
+        "text": "Anne adı"
+      }
+    ],
+    "correctOption": "d"
+  },
+  {
+    "id": "regulations-010",
+    "number": 10,
+    "category": "regulations",
+    "prompt": "ITU Telsiz Regülasyon Kitabının hangi bölümü Amatör Telsiz düzenlemelerini içerir?",
+    "options": [
+      {
+        "key": "a",
+        "text": "25.bölüm"
+      },
+      {
+        "key": "b",
+        "text": "32.bölüm"
+      },
+      {
+        "key": "c",
+        "text": "40.bölüm"
+      },
+      {
+        "key": "d",
+        "text": "45.bölüm"
+      }
+    ],
+    "correctOption": "a"
+  },
+  {
+    "id": "regulations-011",
+    "number": 11,
+    "category": "regulations",
+    "prompt": "CEPT ECC 89 raporu neyi tanımlar?",
+    "options": [
+      {
+        "key": "a",
+        "text": "Harec sınıfı sınav seviyesini"
+      },
+      {
+        "key": "b",
+        "text": "Çıraklık sınıfı sınav seviyesini"
+      },
+      {
+        "key": "c",
+        "text": "Giriş sınıfı sınav seviyesini"
+      },
+      {
+        "key": "d",
+        "text": "Hiçbiri"
+      }
+    ],
+    "correctOption": "c"
+  },
+  {
+    "id": "regulations-012",
+    "number": 12,
+    "category": "regulations",
+    "prompt": "ITU’ nun 25. maddesi neyi kapsar?",
+    "options": [
+      {
+        "key": "a",
+        "text": "Amatör Radyo Hizmeti ve Amatör Radyo Uydu Hizmetini"
+      },
+      {
+        "key": "b",
+        "text": "Deniz Radyo Uydu Hizmetini"
+      },
+      {
+        "key": "c",
+        "text": "Uçak Radyo Uydu Hizmetini"
+      },
+      {
+        "key": "d",
+        "text": "Uydu Hizmetini"
+      }
+    ],
+    "correctOption": "a"
+  },
+  {
+    "id": "regulations-013",
+    "number": 13,
+    "category": "regulations",
+    "prompt": "ITU’ nun açılımı nedir?",
+    "options": [
+      {
+        "key": "a",
+        "text": "Uluslararası Telekomünikasyon"
+      },
+      {
+        "key": "b",
+        "text": "Uluslararası Telekomünikasyon Birliği"
+      },
+      {
+        "key": "c",
+        "text": "Uluslararası Teknoloji Birliği"
+      },
+      {
+        "key": "d",
+        "text": "Uluslararası Telekomünikasyon Örgütü"
+      }
+    ],
+    "correctOption": "b"
+  },
+  {
+    "id": "regulations-014",
+    "number": 14,
+    "category": "regulations",
+    "prompt": "Uluslararası düzenlemelerde CEPT’ e göre kaç çeşit Amatör Radyo Lisansı vardır?",
+    "options": [
+      {
+        "key": "a",
+        "text": "Harec, Novice, Entring"
+      },
+      {
+        "key": "b",
+        "text": "Technician, General, Advanced"
+      },
+      {
+        "key": "c",
+        "text": "Technician, General, Extra"
+      },
+      {
+        "key": "d",
+        "text": "Technician, Tech Plus, General"
+      }
+    ],
+    "correctOption": "a"
+  },
+  {
+    "id": "regulations-015",
+    "number": 15,
+    "category": "regulations",
+    "prompt": "CEPT’ in T/R 61- 01tavsiyesine göre Amatör Telsizcilik Belgesine sahip olan yabancılar, ülkemizde 3 aydan az süre ile kaldıkları zaman kendi çağrı işaretini nasıl kullanmalıdır?",
+    "options": [
+      {
+        "key": "a",
+        "text": "Kendi çağrı işareti önüne TA ve TB eklemelidir"
+      },
+      {
+        "key": "b",
+        "text": "Kendi çağrı işaretini kullanamaz"
+      },
+      {
+        "key": "c",
+        "text": "Kendi çağrı işaretinin sonuna ülke kodunu eklemelidir"
+      },
+      {
+        "key": "d",
+        "text": "Sadece kendi çağrı işaretini kullanır"
+      }
+    ],
+    "correctOption": "a"
+  },
+  {
+    "id": "regulations-016",
+    "number": 16,
+    "category": "regulations",
+    "prompt": "CEPT’ in açılımı nedir?",
+    "options": [
+      {
+        "key": "a",
+        "text": "Telekomünikasyon Birliği"
+      },
+      {
+        "key": "b",
+        "text": "Posta Telekomünikasyon Birliği"
+      },
+      {
+        "key": "c",
+        "text": "Avrupa Posta ve Telekomünikasyon İdareleri Birliği"
+      },
+      {
+        "key": "d",
+        "text": "Posta İdareleri Birliği"
+      }
+    ],
+    "correctOption": "c"
+  },
+  {
+    "id": "regulations-017",
+    "number": 17,
+    "category": "regulations",
+    "prompt": "Frekans tahsisine ihtiyaç duyulmayan, özel amaçlar için tahsis edilmiş frekans bandlarında ve çıkış gücünde çalışan, diğer sistemlerde elektromanyetik girişime sebep olmadan ve elektromanyetik girişime açık olarak kullanılan kurumca belirlenen teknik düzenlemelere uygun telsiz cihaz ve sistemlerinin herhangi bir telsiz kurma ve kullanma iznine ve telsiz ruhsatnamesine ihtiyaç göstermeksizin kurulması ve kullanılması ile ilgili usus ve esasları belirleyen yönetmelik aşağıdakilerden hangisidir?",
+    "options": [
+      {
+        "key": "a",
+        "text": "Deniz ve Hava Bandı Telsiz Haberleşme Sistemlerinin Kurulması, Kullanım İzinlerinin Verilmesi, Ruhsatlandırılması ile Tarifelerinin Düzenlenmesine Dair Yönetmelik"
+      },
+      {
+        "key": "b",
+        "text": "Özel Telsiz Sistemleri Yönetmeliği"
+      },
+      {
+        "key": "c",
+        "text": "Amatör Telsizcilik Sınav ve Belgelendirme Yönetmeliği"
+      },
+      {
+        "key": "d",
+        "text": "Telsiz İşlemlerine İlişkin Usul ve Esaslar Hakkında Yönetmelik"
+      }
+    ],
+    "correctOption": "b"
+  },
+  {
+    "id": "regulations-018",
+    "number": 18,
+    "category": "regulations",
+    "prompt": "Özel Telsiz Sistemleri yönetmeliğinin yayınlanması ile hangi yönetmelik yürürlülükten kaldırılmıştır?",
+    "options": [
+      {
+        "key": "a",
+        "text": "Amatör Telsiz Yönetmeliği"
+      },
+      {
+        "key": "b",
+        "text": "2813 sayılı Telsiz kanunu"
+      },
+      {
+        "key": "c",
+        "text": "Spektrum Yönetimi Yönetmeliği"
+      },
+      {
+        "key": "d",
+        "text": "Kriptolu Telsiz yönetmeliği"
+      }
+    ],
+    "correctOption": "a"
+  },
+  {
+    "id": "regulations-019",
+    "number": 19,
+    "category": "regulations",
+    "prompt": "Amatör Radyo Planında aşağıdakilerden hangisi bulunmaz?",
+    "options": [
+      {
+        "key": "a",
+        "text": "Dalga boyu"
+      },
+      {
+        "key": "b",
+        "text": "Verici çıkış gücü"
+      },
+      {
+        "key": "c",
+        "text": "Frekans bandı"
+      },
+      {
+        "key": "d",
+        "text": "Çağrı işareti"
+      }
+    ],
+    "correctOption": "d"
+  },
+  {
+    "id": "regulations-020",
+    "number": 20,
+    "category": "regulations",
+    "prompt": "B sınıfı amatör telsizciler bir A sınıfı amatör telsizciye ait istasyonda ve nezaretinde:",
+    "options": [
+      {
+        "key": "a",
+        "text": "Sadece kendilerine tahsisli frekanslarda çalışma yapabilirler"
+      },
+      {
+        "key": "b",
+        "text": "Tüm amatör frekanslarda çalışma yapabilirler"
+      },
+      {
+        "key": "c",
+        "text": "3520 -3610 Khz ve 21090 - 21150 Khz de çalışma yapabilirler"
+      },
+      {
+        "key": "d",
+        "text": "100 W çıkış gücünü aşmamak kaydıyla çalışma yapabilirler"
+      }
+    ],
+    "correctOption": "b"
+  },
+  {
+    "id": "regulations-021",
+    "number": 21,
+    "category": "regulations",
+    "prompt": "Hiçbir maddi, kişisel veya siyasi çıkar gözetmeden, sadece kendi istek ve çabası ile telsiz iletişim teknikleri alanında, kendini yetiştirmek amacıyla ulusal ve uluslararası amatör telsizcilik faaliyetinde bulunmak isteyenlere ne denir?",
+    "options": [
+      {
+        "key": "a",
+        "text": "Afet ve Acil Durum Operatörü"
+      },
+      {
+        "key": "b",
+        "text": "Amatör Telsizci"
+      },
+      {
+        "key": "c",
+        "text": "Geçici Amatör Telsizci"
+      },
+      {
+        "key": "d",
+        "text": "Sorumlu Operatör"
+      }
+    ],
+    "correctOption": "b"
+  },
+  {
+    "id": "regulations-022",
+    "number": 22,
+    "category": "regulations",
+    "prompt": "Türkiye ile mütekabiliyet anlaşması bulunan ülkelerden alınmış amatör telsizcilik belgesine sahip olup, Türkiye’de üç aydan fazla faaliyette bulunmak isteyen amatör telsizcilere en çok bir yıla kadar verilen belgeye ne ad verilir?",
+    "options": [
+      {
+        "key": "a",
+        "text": "Oturma Belgesi"
+      },
+      {
+        "key": "b",
+        "text": "SWL Belgesi"
+      },
+      {
+        "key": "c",
+        "text": "Amatör Telsizcilik Belgesi"
+      },
+      {
+        "key": "d",
+        "text": "Geçici Amatör Telsizcilik Belgesi"
+      }
+    ],
+    "correctOption": "d"
+  },
+  {
+    "id": "regulations-023",
+    "number": 23,
+    "category": "regulations",
+    "prompt": "Amatör telsizcilik haberleşmesinde izin verilen çıkış gücü, emisyon, band genişliği ve frekansları gösteren plan ne ad verilir?",
+    "options": [
+      {
+        "key": "a",
+        "text": "HF Telefon Frekans Planı"
+      },
+      {
+        "key": "b",
+        "text": "Amatör Radyo Band Planı"
+      },
+      {
+        "key": "c",
+        "text": "VHF Frekans Band Planı"
+      },
+      {
+        "key": "d",
+        "text": "HF Teleks Frekans Planı"
+      }
+    ],
+    "correctOption": "b"
+  },
+  {
+    "id": "regulations-024",
+    "number": 24,
+    "category": "regulations",
+    "prompt": "Amatör telsiz haberleşmesi kayıtlarının tutulması amacıyla kullanılan deftere ne denir?",
+    "options": [
+      {
+        "key": "a",
+        "text": "Haberleşme defteri"
+      },
+      {
+        "key": "b",
+        "text": "Haberleşme kayıt defteri"
+      },
+      {
+        "key": "c",
+        "text": "Nöbet defteri"
+      },
+      {
+        "key": "d",
+        "text": "Hiçbiri"
+      }
+    ],
+    "correctOption": "b"
+  },
+  {
+    "id": "regulations-025",
+    "number": 25,
+    "category": "regulations",
+    "prompt": "Yürürlükteki yönetmeliğe göre sorumlu operatör kimdir?",
+    "options": [
+      {
+        "key": "a",
+        "text": "Organizasyonlar tarafından kurulan istasyonlardan sorumlu, C sınıfı belgeye sahip amatör telsizci"
+      },
+      {
+        "key": "b",
+        "text": "Organizasyonlar tarafından kurulan istasyonlardan sorumlu, B sınıfı belgeye sahip amatör telsizci"
+      },
+      {
+        "key": "c",
+        "text": "Organizasyonlar tarafından kurulan istasyonlardan sorumlu, A sınıfı belgeye sahip amatör telsizci"
+      },
+      {
+        "key": "d",
+        "text": "Hiçbiri"
+      }
+    ],
+    "correctOption": "c"
+  },
+  {
+    "id": "regulations-026",
+    "number": 26,
+    "category": "regulations",
+    "prompt": "Aralarında fiziki bağlantı olmaksızın, elektromanyetik dalgalar yoluyla, açık, kodlu veya kriptolu ses ve veri almaya, vermeye veya yalnızca almaya ya da vermeye yarayan sistemlere ne denir?",
+    "options": [
+      {
+        "key": "a",
+        "text": "Telli Sistem"
+      },
+      {
+        "key": "b",
+        "text": "Telsiz Sistem"
+      },
+      {
+        "key": "c",
+        "text": "Teleks Sistem"
+      },
+      {
+        "key": "d",
+        "text": "Telgraf Sistem"
+      }
+    ],
+    "correctOption": "b"
+  },
+  {
+    "id": "regulations-027",
+    "number": 27,
+    "category": "regulations",
+    "prompt": "SWL’ nin anlamı nedir?",
+    "options": [
+      {
+        "key": "a",
+        "text": "3-30 Mhz frekans bandı arasında ulusal ve uluslararası yayın yapan istasyonları dinleyen kısa dalga dinleyicisi"
+      },
+      {
+        "key": "b",
+        "text": "Organizasyonlar tarafından kurulan istasyonlardan sorumlu, A sınıfı belgeye sahip amatör telsizciyi"
+      },
+      {
+        "key": "c",
+        "text": "Türkiye’ de 3 aydan az faaliyette bulunmak isteyen amatör telsizciyi"
+      },
+      {
+        "key": "d",
+        "text": "Amatör Telsizcilik Belgesine sahip gerçek kişileri"
+      }
+    ],
+    "correctOption": "a"
+  },
+  {
+    "id": "regulations-028",
+    "number": 28,
+    "category": "regulations",
+    "prompt": "Yürürlükteki yönetmeliğe göre, A sınıfı amatör telsizcilik belgesine sahip sorumlu operatörü bulunmak kaydıyla amatör telsiz istasyonu kuracak olan amatör telsiz dernekleri, eğitim ve öğretim kurumları, afet ve acil durum haberleşmesinde görev alan kuruluşlar, izcilik kuruluşları, araştırma kurumları ve benzerlerine ne ad verilir?",
+    "options": [
+      {
+        "key": "a",
+        "text": "Sorumlu Operatör"
+      },
+      {
+        "key": "b",
+        "text": "Amatör Telsizci"
+      },
+      {
+        "key": "c",
+        "text": "Amatör Telsiz İstasyonu"
+      },
+      {
+        "key": "d",
+        "text": "Organizasyon"
+      }
+    ],
+    "correctOption": "d"
+  },
+  {
+    "id": "regulations-029",
+    "number": 29,
+    "category": "regulations",
+    "prompt": "ERO’nun açılımı nedir?",
+    "options": [
+      {
+        "key": "a",
+        "text": "Avrupa Haberleşme Ofisi"
+      },
+      {
+        "key": "b",
+        "text": "Avrupa Telgraf Ofisi"
+      },
+      {
+        "key": "c",
+        "text": "Avrupa Radyo Haberleşme Ofisi"
+      },
+      {
+        "key": "d",
+        "text": "Avrupa Telefon Ofisi"
+      }
+    ],
+    "correctOption": "c"
+  },
+  {
+    "id": "regulations-030",
+    "number": 30,
+    "category": "regulations",
+    "prompt": "Yürürlükteki yönetmeliğe göre, organizasyonlar tarafından kurulan analog veya digital aktarıcı veya röle istasyonlarına tahsis edilen ön ek aşağıdakilerden hangisidir?",
+    "options": [
+      {
+        "key": "a",
+        "text": "TA"
+      },
+      {
+        "key": "b",
+        "text": "TB"
+      },
+      {
+        "key": "c",
+        "text": "TC"
+      },
+      {
+        "key": "d",
+        "text": "YM"
+      }
+    ],
+    "correctOption": "d"
+  },
+  {
+    "id": "regulations-031",
+    "number": 31,
+    "category": "regulations",
+    "prompt": "Yürürlükteki yönetmeliğe göre, Amatör Telsizcilerin çağrı işaretinde kullanılan bölge bölge sayısı kaçtır?",
+    "options": [
+      {
+        "key": "a",
+        "text": "7"
+      },
+      {
+        "key": "b",
+        "text": "8"
+      },
+      {
+        "key": "c",
+        "text": "10"
+      },
+      {
+        "key": "d",
+        "text": "12"
+      }
+    ],
+    "correctOption": "c"
+  },
+  {
+    "id": "regulations-032",
+    "number": 32,
+    "category": "regulations",
+    "prompt": "Yürürlükteki yönetmeliğe göre, Amatör Telsiz Dernekleri için verilen çağrı işaretinde son ekin ilk harfine hangi harf verilir?",
+    "options": [
+      {
+        "key": "a",
+        "text": "K"
+      },
+      {
+        "key": "b",
+        "text": "X"
+      },
+      {
+        "key": "c",
+        "text": "E"
+      },
+      {
+        "key": "d",
+        "text": "S"
+      }
+    ],
+    "correctOption": "a"
+  },
+  {
+    "id": "regulations-033",
+    "number": 33,
+    "category": "regulations",
+    "prompt": "Yürürlükteki yönetmeliğe göre, B ve C sınıfı Amatör Telsizcilik Belgesine sahip olanların çağrı işareti hangi ön ek ile başlar?",
+    "options": [
+      {
+        "key": "a",
+        "text": "TA"
+      },
+      {
+        "key": "b",
+        "text": "TB"
+      },
+      {
+        "key": "c",
+        "text": "TC"
+      },
+      {
+        "key": "d",
+        "text": "YM"
+      }
+    ],
+    "correctOption": "b"
+  },
+  {
+    "id": "regulations-034",
+    "number": 34,
+    "category": "regulations",
+    "prompt": "Yürürlükteki yönetmeliğe göre, Amatör Telsizcilere verilen çağrı işaretlerinde son ekin ilk harfinde hangi harf kullanılmaz?",
+    "options": [
+      {
+        "key": "a",
+        "text": "Q"
+      },
+      {
+        "key": "b",
+        "text": "Z"
+      },
+      {
+        "key": "c",
+        "text": "E"
+      },
+      {
+        "key": "d",
+        "text": "X"
+      }
+    ],
+    "correctOption": "a"
+  },
+  {
+    "id": "regulations-035",
+    "number": 35,
+    "category": "regulations",
+    "prompt": "Yürürlükteki yönetmeliğe göre, ikamet adresi değişen amatör telsizciler ile organizasyonlar yeni adreslerini kaç ay içinde Kıyı Emniyeti Genel Müdürlüğüne bildirmek zorundadır?",
+    "options": [
+      {
+        "key": "a",
+        "text": "1 ay"
+      },
+      {
+        "key": "b",
+        "text": "2 ay"
+      },
+      {
+        "key": "c",
+        "text": "3 ay"
+      },
+      {
+        "key": "d",
+        "text": "4 ay"
+      }
+    ],
+    "correctOption": "c"
+  },
+  {
+    "id": "regulations-036",
+    "number": 36,
+    "category": "regulations",
+    "prompt": "Yürürlükteki yönetmeliğe göre, Afet ve Acil Durum haberleşmesinde görev alan kuruluşlara verilen çağrı işaretinin son ekin ilk harfi aşağıdakilerden hangisidir?",
+    "options": [
+      {
+        "key": "a",
+        "text": "K"
+      },
+      {
+        "key": "b",
+        "text": "X"
+      },
+      {
+        "key": "c",
+        "text": "E"
+      },
+      {
+        "key": "d",
+        "text": "S"
+      }
+    ],
+    "correctOption": "c"
+  },
+  {
+    "id": "regulations-037",
+    "number": 37,
+    "category": "regulations",
+    "prompt": "Yürürlükteki yönetmeliğe göre, Amatör Telsizcilik Belgesinin yenilenmemesi, organizasyonun feshi, tasfiyesi veya yetkilisinin müracaatı üzerine iptal edilmesi, bölge değişikliği gibi durumlarda çağrı işareti kaç yıl süre ile tahsis edilemez?",
+    "options": [
+      {
+        "key": "a",
+        "text": "5 yıl"
+      },
+      {
+        "key": "b",
+        "text": "10 yıl"
+      },
+      {
+        "key": "c",
+        "text": "15 yıl"
+      },
+      {
+        "key": "d",
+        "text": "20 yıl"
+      }
+    ],
+    "correctOption": "b"
+  },
+  {
+    "id": "regulations-038",
+    "number": 38,
+    "category": "regulations",
+    "prompt": "Yürürlükteki yönetmeliğe göre, Amatör Telsizcilerin özel etkinliklerinde kullanılmak üzere çağrı işareti kaç gün tahsis edilir?",
+    "options": [
+      {
+        "key": "a",
+        "text": "20 gün"
+      },
+      {
+        "key": "b",
+        "text": "30 gün"
+      },
+      {
+        "key": "c",
+        "text": "40 gün"
+      },
+      {
+        "key": "d",
+        "text": "60 gün"
+      }
+    ],
+    "correctOption": "d"
+  },
+  {
+    "id": "regulations-039",
+    "number": 39,
+    "category": "regulations",
+    "prompt": "Yürürlükteki yönetmeliğe göre, Amatör Telsizcilik Sınavına girme yaşı kaçtır?",
+    "options": [
+      {
+        "key": "a",
+        "text": "7 yaş"
+      },
+      {
+        "key": "b",
+        "text": "12 yaş"
+      },
+      {
+        "key": "c",
+        "text": "16 yaş"
+      },
+      {
+        "key": "d",
+        "text": "18 yaş"
+      }
+    ],
+    "correctOption": "b"
+  },
+  {
+    "id": "regulations-040",
+    "number": 40,
+    "category": "regulations",
+    "prompt": "Yürürlükteki yönetmeliğe göre, Lisans düzeyinde hangi bölüm de okuyan adaylar teknik konulardan sınava tabi olmazlar?",
+    "options": [
+      {
+        "key": "a",
+        "text": "Fizik"
+      },
+      {
+        "key": "b",
+        "text": "Biyoloji"
+      },
+      {
+        "key": "c",
+        "text": "Kimya"
+      },
+      {
+        "key": "d",
+        "text": "İnşaat"
+      }
+    ],
+    "correctOption": "a"
+  },
+  {
+    "id": "regulations-041",
+    "number": 41,
+    "category": "regulations",
+    "prompt": "Yürürlükteki yönetmeliğe göre, A ve B sınıfı için oluşturulan 50 sorudan en az kaç puan alanlar A sınıfı Amatör Telsizcilik Belgesi almaya hak kazanır?",
+    "options": [
+      {
+        "key": "a",
+        "text": "60 puan"
+      },
+      {
+        "key": "b",
+        "text": "70 puan"
+      },
+      {
+        "key": "c",
+        "text": "75 puan"
+      },
+      {
+        "key": "d",
+        "text": "80 puan"
+      }
+    ],
+    "correctOption": "c"
+  },
+  {
+    "id": "regulations-042",
+    "number": 42,
+    "category": "regulations",
+    "prompt": "Amatör Telsiz İstasyonunun frekansını, gücünü ve emisyonunu gösteren ulusal yönetmelik hangisidir?",
+    "options": [
+      {
+        "key": "a",
+        "text": "Özel Telsiz Sistemleri Yönetmeliği"
+      },
+      {
+        "key": "b",
+        "text": "Amatör Telsiz Yönetmeliği"
+      },
+      {
+        "key": "c",
+        "text": "2813 sayılı Telsiz Kanunu"
+      },
+      {
+        "key": "d",
+        "text": "Spektrum Yönetimi Yönetmeliği"
+      }
+    ],
+    "correctOption": "a"
+  },
+  {
+    "id": "regulations-043",
+    "number": 43,
+    "category": "regulations",
+    "prompt": "Yürürlükteki yönetmeliğe göre, Amatör Telsizcilik Belgesi kimlere verilmez?",
+    "options": [
+      {
+        "key": "a",
+        "text": "Sınavda başarılı olan T.C. vatandaşlarına"
+      },
+      {
+        "key": "b",
+        "text": "Mütekabiliyet anlaşması olan ülkelerden Amatör Telsizcilik Belgesi olan T.C. vatandaşlarına"
+      },
+      {
+        "key": "c",
+        "text": "Mütekabiliyet anlaşması olan ülkelerden Amatör Telsizcilik Belgesi olan yabancılara"
+      },
+      {
+        "key": "d",
+        "text": "Kamu hizmetinden yasaklananlara"
+      }
+    ],
+    "correctOption": "d"
+  },
+  {
+    "id": "regulations-044",
+    "number": 44,
+    "category": "regulations",
+    "prompt": "Yürürlükteki yönetmeliğe göre, Amatör Telsizcilik Belgesi almaya hak kazananlardan belge düzenlemesi sırasında aşağıdakilerden hangisi istenmez?",
+    "options": [
+      {
+        "key": "a",
+        "text": "Fotoğraf"
+      },
+      {
+        "key": "b",
+        "text": "T.C. kimlik numarası beyanı"
+      },
+      {
+        "key": "c",
+        "text": "Sabıka kaydı olmadığına dair beyan"
+      },
+      {
+        "key": "d",
+        "text": "Oturma belgesi"
+      }
+    ],
+    "correctOption": "d"
+  },
+  {
+    "id": "regulations-045",
+    "number": 45,
+    "category": "regulations",
+    "prompt": "Yürürlükteki yönetmeliğe göre, Türkiye’de 3 aydan fazla geçici amatör telsizcilik faaliyetinde bulunacak olan yabancılardan belge düzenlemesi sırasında aşağıdakilerden hangisi istenmez?",
+    "options": [
+      {
+        "key": "a",
+        "text": "Vekâletname"
+      },
+      {
+        "key": "b",
+        "text": "Oturma belgesi"
+      },
+      {
+        "key": "c",
+        "text": "Pasaport fotokopisi"
+      },
+      {
+        "key": "d",
+        "text": "Fotoğraf"
+      }
+    ],
+    "correctOption": "a"
+  },
+  {
+    "id": "regulations-046",
+    "number": 46,
+    "category": "regulations",
+    "prompt": "Yürürlükteki yönetmeliğe göre, yabancılara geçici olarak tahsis edilen çağrı işaretinin süresi ne kadardır?",
+    "options": [
+      {
+        "key": "a",
+        "text": "3 ay"
+      },
+      {
+        "key": "b",
+        "text": "6 ay"
+      },
+      {
+        "key": "c",
+        "text": "Otuma belge süresi kadar"
+      },
+      {
+        "key": "d",
+        "text": "9 ay"
+      }
+    ],
+    "correctOption": "c"
+  },
+  {
+    "id": "regulations-047",
+    "number": 47,
+    "category": "regulations",
+    "prompt": "Yürürlükteki yönetmeliğe göre, Amatör Telsizcilik Belgesinin süresinin dolması halinde yenilenmesi sırasında T.C. vatandaşlarından hangi belge istenmez?",
+    "options": [
+      {
+        "key": "a",
+        "text": "Süresi dolan belgenin aslı"
+      },
+      {
+        "key": "b",
+        "text": "Fotoğraf"
+      },
+      {
+        "key": "c",
+        "text": "Yenileme ücretinin ödendiğine dair belge aslı"
+      },
+      {
+        "key": "d",
+        "text": "Oturma belgesi"
+      }
+    ],
+    "correctOption": "d"
+  },
+  {
+    "id": "regulations-048",
+    "number": 48,
+    "category": "regulations",
+    "prompt": "Yürürlükteki yönetmeliğe göre, SWL belgesinin süresi ne kadardır?",
+    "options": [
+      {
+        "key": "a",
+        "text": "3 yıl"
+      },
+      {
+        "key": "b",
+        "text": "5 yıl"
+      },
+      {
+        "key": "c",
+        "text": "10 yıl"
+      },
+      {
+        "key": "d",
+        "text": "Süresiz"
+      }
+    ],
+    "correctOption": "d"
+  },
+  {
+    "id": "regulations-049",
+    "number": 49,
+    "category": "regulations",
+    "prompt": "Yürürlükteki yönetmeliğe göre, SWL belgesi almak isteyenlere düzenlenecek olan çağrı işaretinde, bölge numarasından sonra hangi numara verilir?",
+    "options": [
+      {
+        "key": "a",
+        "text": "2 rakamlı sıra numarası"
+      },
+      {
+        "key": "b",
+        "text": "3 rakamlı sıra numarası"
+      },
+      {
+        "key": "c",
+        "text": "Bulunduğu ilin trafik kodu numarası"
+      },
+      {
+        "key": "d",
+        "text": "Hiçbiri"
+      }
+    ],
+    "correctOption": "c"
+  },
+  {
+    "id": "regulations-050",
+    "number": 50,
+    "category": "regulations",
+    "prompt": "Yürürlükteki yönetmeliğe göre, Amatör Telsizcilik Haberleşmesinde aşağıdakilerden hangisi yasaklanan uygulamalardan değildir?",
+    "options": [
+      {
+        "key": "a",
+        "text": "Amatör Telsiz İstasyonunun herhangi bir maddi çıkar, vaat veya bir bedel karşılığı kullanılması"
+      },
+      {
+        "key": "b",
+        "text": "Amatörlere ayrılan frekans bandlarında radyo ve televizyon yayınlarının yapılması"
+      },
+      {
+        "key": "c",
+        "text": "Üçüncü şahıs mesajların para, ücret, veya maddi çıkar karşılığında aktarılması"
+      },
+      {
+        "key": "d",
+        "text": "İşletme kurallarına uyulması"
+      }
+    ],
+    "correctOption": "d"
+  },
+  {
+    "id": "regulations-051",
+    "number": 51,
+    "category": "regulations",
+    "prompt": "Yürürlükteki yönetmeliğe göre, Amatör Telsizcilik Haberleşmesinde Çağrı işareti hangi durumlarda iptal edilmez?",
+    "options": [
+      {
+        "key": "a",
+        "text": "Organizasyonların feshi"
+      },
+      {
+        "key": "b",
+        "text": "Amatör Telsizcilik Haberleşmesine ilişkin usul ve esaslarda belirtilen aykırı davranışların tespiti halinde"
+      },
+      {
+        "key": "c",
+        "text": "Türk ceza kanununun 216. maddesinde yazılı halkı, sınıf, din, mezhep veya bölge farklılığı gözeterek kin ve düşmanlığa açıkça tahrik etmek suçlarından mahkûm olanlar"
+      },
+      {
+        "key": "d",
+        "text": "Amatör Telsizcinin ölümü veya vesayet altına alınması"
+      }
+    ],
+    "correctOption": "d"
+  },
+  {
+    "id": "regulations-052",
+    "number": 52,
+    "category": "regulations",
+    "prompt": "Yürürlükteki yönetmeliğe göre, amatör telsizcilik sınavında sınav görevlileri tarafından kopya çektiği tespit edilenlerin sınav kâğıtları iptal edilir. Kopya çekenler ne zaman tekrar sınava girebilir?",
+    "options": [
+      {
+        "key": "a",
+        "text": "1 sınav dönemi sonra"
+      },
+      {
+        "key": "b",
+        "text": "2 sınav dönemi sonra"
+      },
+      {
+        "key": "c",
+        "text": "3 sınav dönemi sonra"
+      },
+      {
+        "key": "d",
+        "text": "1 yıl sonra"
+      }
+    ],
+    "correctOption": "a"
+  },
+  {
+    "id": "regulations-053",
+    "number": 53,
+    "category": "regulations",
+    "prompt": "AMPR aşağıdakilerden hangisini ifade eder?",
+    "options": [
+      {
+        "key": "a",
+        "text": "Amatör Paket Radyo Sistemini"
+      },
+      {
+        "key": "b",
+        "text": "Uluslararası Telsiz Birliğini"
+      },
+      {
+        "key": "c",
+        "text": "Hızlı Taramalı Televizyon Sistemini"
+      },
+      {
+        "key": "d",
+        "text": "Yavaş Taramalı Televizyon Sistemini"
+      }
+    ],
+    "correctOption": "a"
+  },
+  {
+    "id": "regulations-054",
+    "number": 54,
+    "category": "regulations",
+    "prompt": "5809 sayılı Elektronik Haberleşme Kanunun 43. maddesi gereği Amatör Telsizcilik Sınavını yapma ve belge verme işlemleri hangi kuruluşa devredilmiştir?",
+    "options": [
+      {
+        "key": "a",
+        "text": "Bilgi Teknolojileri ve İletişim Kurumu"
+      },
+      {
+        "key": "b",
+        "text": "Posta ve Telgraf İdaresi"
+      },
+      {
+        "key": "c",
+        "text": "Kıyı Emniyeti Genel Müdürlüğü"
+      },
+      {
+        "key": "d",
+        "text": "Türkiye Radyo ve Televizyon Kurumu"
+      }
+    ],
+    "correctOption": "c"
+  },
+  {
+    "id": "regulations-055",
+    "number": 55,
+    "category": "regulations",
+    "prompt": "Yürürlükteki yönetmeliğe göre, YM1KABC olarak tanımlanan çağrı işareti hangi organizasyona verilir?",
+    "options": [
+      {
+        "key": "a",
+        "text": "Afet ve Acil Durum haberleşmesinde görev alan kuruluşa"
+      },
+      {
+        "key": "b",
+        "text": "Amatör Telsiz Derneklerine"
+      },
+      {
+        "key": "c",
+        "text": "Eğitim ve Öğretim Kurumlarına"
+      },
+      {
+        "key": "d",
+        "text": "İzcilik Kuruluşlarına"
+      }
+    ],
+    "correctOption": "b"
+  },
+  {
+    "id": "regulations-056",
+    "number": 56,
+    "category": "regulations",
+    "prompt": "Yürürlükteki yönetmeliğe göre, YM2SABC olarak tanımlanan çağrı işareti hangi organizasyona verilir?",
+    "options": [
+      {
+        "key": "a",
+        "text": "Eğitim ve Öğretim Kurumlarına"
+      },
+      {
+        "key": "b",
+        "text": "Araştırma Kurumlarına"
+      },
+      {
+        "key": "c",
+        "text": "İzcilik Kuruluşlarına"
+      },
+      {
+        "key": "d",
+        "text": "Afet ve Acil Durum haberleşmesinde görev alanlara"
+      }
+    ],
+    "correctOption": "c"
+  },
+  {
+    "id": "regulations-057",
+    "number": 57,
+    "category": "regulations",
+    "prompt": "Yürürlükteki yönetmeliğe göre, Amatör Telsizcilik sınavları yılda en az kaç kez yapılır?",
+    "options": [
+      {
+        "key": "a",
+        "text": "1 kez"
+      },
+      {
+        "key": "b",
+        "text": "2 kez"
+      },
+      {
+        "key": "c",
+        "text": "3 kez"
+      },
+      {
+        "key": "d",
+        "text": "4 kez"
+      }
+    ],
+    "correctOption": "b"
+  },
+  {
+    "id": "regulations-058",
+    "number": 58,
+    "category": "regulations",
+    "prompt": "Yürürlükteki yönetmeliğe göre, Amatör Telsizcilik Belgesi kaç yılda bir yenilenir?",
+    "options": [
+      {
+        "key": "a",
+        "text": "5 yıl"
+      },
+      {
+        "key": "b",
+        "text": "10 yıl"
+      },
+      {
+        "key": "c",
+        "text": "3 yıl"
+      },
+      {
+        "key": "d",
+        "text": "Süresiz"
+      }
+    ],
+    "correctOption": "b"
+  },
+  {
+    "id": "regulations-059",
+    "number": 59,
+    "category": "regulations",
+    "prompt": "Yürürlükteki yönetmeliğe göre, aşağıdakilerden hangileri Amatör Telsizci olamazlar?",
+    "options": [
+      {
+        "key": "a",
+        "text": "Devlet memurları"
+      },
+      {
+        "key": "b",
+        "text": "Silahlı Kuvvetler personeli"
+      },
+      {
+        "key": "c",
+        "text": "12 yaşından küçük ve kamu hizmetlerinden yasaklı olanlar"
+      },
+      {
+        "key": "d",
+        "text": "Telsiz ithalatçı ve imalatçı firma sahipleri"
+      }
+    ],
+    "correctOption": "c"
+  },
+  {
+    "id": "regulations-060",
+    "number": 60,
+    "category": "regulations",
+    "prompt": "Türkiye, ITU’ ya göre hangi bölge içinde yer almaktadır?",
+    "options": [
+      {
+        "key": "a",
+        "text": "21"
+      },
+      {
+        "key": "b",
+        "text": "20"
+      },
+      {
+        "key": "c",
+        "text": "3"
+      },
+      {
+        "key": "d",
+        "text": "1"
+      }
+    ],
+    "correctOption": "b"
+  },
+  {
+    "id": "regulations-061",
+    "number": 61,
+    "category": "regulations",
+    "prompt": "Yasa ve yönetmeliklere uygun olarak sağlanan her türlü haberleşme hizmetini engelleyen, haberleşmede kesinti doğuran veya kalitelerini bozan her türlü yayın veya elektromanyetik etkiye ne denir?",
+    "options": [
+      {
+        "key": "a",
+        "text": "Distorsiyon"
+      },
+      {
+        "key": "b",
+        "text": "Emisyon"
+      },
+      {
+        "key": "c",
+        "text": "Enterferans"
+      },
+      {
+        "key": "d",
+        "text": "Vibrasyon"
+      }
+    ],
+    "correctOption": "c"
+  },
+  {
+    "id": "regulations-062",
+    "number": 62,
+    "category": "regulations",
+    "prompt": "Amatör Telsizcilik sınavı, aşağıdaki konulardan hangisini kapsamaz?",
+    "options": [
+      {
+        "key": "a",
+        "text": "Telsiz alıcı devreleri"
+      },
+      {
+        "key": "b",
+        "text": "Q kodlarının anlam ve kullanımlarını"
+      },
+      {
+        "key": "c",
+        "text": "Telsiz telefon ücret hesaplaması"
+      },
+      {
+        "key": "d",
+        "text": "Telsiz işletme kuralları"
+      }
+    ],
+    "correctOption": "c"
+  },
+  {
+    "id": "regulations-063",
+    "number": 63,
+    "category": "regulations",
+    "prompt": "Erzincan’da deprem afeti sırasında kurulan bir istasyonda hangi çağrı işareti kullanılmaz?",
+    "options": [
+      {
+        "key": "a",
+        "text": "TA9EQ"
+      },
+      {
+        "key": "b",
+        "text": "TA7EQ"
+      },
+      {
+        "key": "c",
+        "text": "TA7KA"
+      },
+      {
+        "key": "d",
+        "text": "YM7EQ"
+      }
+    ],
+    "correctOption": "a"
+  },
+  {
+    "id": "regulations-064",
+    "number": 64,
+    "category": "regulations",
+    "prompt": "Geçici olarak Almanya’dan ülkemize gelen ve Antalya’da telsiz haberleşmesi yapmak isteyen DL5YCQ çağrı işaretli A sınıfı bir amatör telsizci, haberleşmesinde hangi çağrı işaretini kullanır?",
+    "options": [
+      {
+        "key": "a",
+        "text": "DL5YCQ / TA4"
+      },
+      {
+        "key": "b",
+        "text": "TA4 / DL5YCQ"
+      },
+      {
+        "key": "c",
+        "text": "TA4YCQ"
+      },
+      {
+        "key": "d",
+        "text": "YM4 / DL5YCQ"
+      }
+    ],
+    "correctOption": "b"
+  },
+  {
+    "id": "regulations-065",
+    "number": 65,
+    "category": "regulations",
+    "prompt": "ITU tarafından Türkiye’ye tahsis edilmiş ve amatör telsiz haberleşmesinde kullanılan çağrı işareti ön ekleri aşağıdakilerden hangisidir?",
+    "options": [
+      {
+        "key": "a",
+        "text": "TC - TR - TK"
+      },
+      {
+        "key": "b",
+        "text": "TR - YL - TC"
+      },
+      {
+        "key": "c",
+        "text": "YM - TA - TB - TC"
+      },
+      {
+        "key": "d",
+        "text": "TU - YL - TR"
+      }
+    ],
+    "correctOption": "c"
+  },
+  {
+    "id": "regulations-066",
+    "number": 66,
+    "category": "regulations",
+    "prompt": "10450 - 10452 Mhz frekans band aralığını kullanma müsaadesi, hangi amatör telsizcilik belgesine verilmiştir?",
+    "options": [
+      {
+        "key": "a",
+        "text": "A sınıfı"
+      },
+      {
+        "key": "b",
+        "text": "B sınıfı"
+      },
+      {
+        "key": "c",
+        "text": "A ve B sınıfı"
+      },
+      {
+        "key": "d",
+        "text": "Hiçbiri"
+      }
+    ],
+    "correctOption": "c"
+  },
+  {
+    "id": "regulations-067",
+    "number": 67,
+    "category": "regulations",
+    "prompt": "Bir Amatör Telsiz İstasyonunda aşağıdaki faaliyetlerden hangisi yapılabilir?",
+    "options": [
+      {
+        "key": "a",
+        "text": "Amatör Telsiz İstasyonu vasıtasıyla müzik yayını yapılması"
+      },
+      {
+        "key": "b",
+        "text": "Radyo ve Televizyon yayınlarının doğrudan veya banttan yayınlanması"
+      },
+      {
+        "key": "c",
+        "text": "Olağanüstü hallerde yanlış veya yanıltıcı yayın yapılması"
+      },
+      {
+        "key": "d",
+        "text": "Amatör Telsiz Haberleşmesi"
+      }
+    ],
+    "correctOption": "d"
+  }
+]

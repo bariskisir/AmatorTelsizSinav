@@ -1,0 +1,4363 @@
+[
+  {
+    "id": "technical-001",
+    "number": 1,
+    "category": "technical",
+    "prompt": "Duran dalga oranı (SWR) aşağıdakilerden hangisi olamaz?",
+    "options": [
+      {
+        "key": "a",
+        "text": "0"
+      },
+      {
+        "key": "b",
+        "text": "1"
+      },
+      {
+        "key": "c",
+        "text": "10"
+      },
+      {
+        "key": "d",
+        "text": "Sonsuz"
+      }
+    ],
+    "correctOption": "a"
+  },
+  {
+    "id": "technical-002",
+    "number": 2,
+    "category": "technical",
+    "prompt": "Besleme hattı tiplerinden biri olan çıplak iki telli hat, izolatör çubukları ile sabit mesafede tutulurlar. İki tel arasındaki mesafe aşağıdakilerden hangisine bağlıdır?",
+    "options": [
+      {
+        "key": "a",
+        "text": "Karakteristik empedansa"
+      },
+      {
+        "key": "b",
+        "text": "Kullanılan telin direncine"
+      },
+      {
+        "key": "c",
+        "text": "Havadaki nem oranına"
+      },
+      {
+        "key": "d",
+        "text": "Hiçbirine"
+      }
+    ],
+    "correctOption": "a"
+  },
+  {
+    "id": "technical-003",
+    "number": 3,
+    "category": "technical",
+    "prompt": "1 W ve 1 Mohm ‘luk bir dirençten geçirilebilecek maksimum akım aşağıdakilerden hangisidir?",
+    "options": [
+      {
+        "key": "a",
+        "text": "10⁻⁶ A"
+      },
+      {
+        "key": "b",
+        "text": "10⁻³ A"
+      },
+      {
+        "key": "c",
+        "text": "0.1 mA"
+      },
+      {
+        "key": "d",
+        "text": "10⁻¹²A"
+      }
+    ],
+    "correctOption": "b"
+  },
+  {
+    "id": "technical-004",
+    "number": 4,
+    "category": "technical",
+    "prompt": "Yukarıdaki istasyon sisteminde, telsiz birimine geri dönen RF gücü ölçülmek istenirse, SWR metre hangi nokta arasına bağlanmalıdır?",
+    "options": [
+      {
+        "key": "a",
+        "text": "A"
+      },
+      {
+        "key": "b",
+        "text": "B"
+      },
+      {
+        "key": "c",
+        "text": "C"
+      },
+      {
+        "key": "d",
+        "text": "D"
+      }
+    ],
+    "correctOption": "a",
+    "image": "/diagrams/tech-q004.png"
+  },
+  {
+    "id": "technical-005",
+    "number": 5,
+    "category": "technical",
+    "prompt": "Yukarıdaki şekilde A ucundaki empedans kaç ohm’dur?",
+    "options": [
+      {
+        "key": "a",
+        "text": "Sıfır"
+      },
+      {
+        "key": "b",
+        "text": "50"
+      },
+      {
+        "key": "c",
+        "text": "150"
+      },
+      {
+        "key": "d",
+        "text": "Sonsuz"
+      }
+    ],
+    "correctOption": "d",
+    "image": "/diagrams/tech-q005.png"
+  },
+  {
+    "id": "technical-006",
+    "number": 6,
+    "category": "technical",
+    "prompt": "Girişine 10 kilohertz frekansında bir sinyal verilen bir frekans katlayıcıdan 120 Kilohertzlik bir çıkış isteniyorsa, aşağıdaki devrelerden hangisine ihtiyaç duyulur?",
+    "options": [
+      {
+        "key": "a",
+        "text": "Frekans dörtleyici"
+      },
+      {
+        "key": "b",
+        "text": "Bir frekans dörtleyici ve bir frekans ikileyici"
+      },
+      {
+        "key": "c",
+        "text": "Bir frekans üçleyici ve bir frekans ikileyici"
+      },
+      {
+        "key": "d",
+        "text": "Bir frekans dörtleyici ve bir frekans üçleyici"
+      }
+    ],
+    "correctOption": "d"
+  },
+  {
+    "id": "technical-007",
+    "number": 7,
+    "category": "technical",
+    "prompt": "SWR değerlerindeki düzensiz değişikliklerle ne gösteriliyor olabilir?",
+    "options": [
+      {
+        "key": "a",
+        "text": "Verici modüle ediliyor"
+      },
+      {
+        "key": "b",
+        "text": "Besleme hattı veya anteninizdeki gevşek bağlantı"
+      },
+      {
+        "key": "c",
+        "text": "Verici aşırı modüle ediliyor"
+      },
+      {
+        "key": "d",
+        "text": "Diğer istasyonlardan karışma sinyalinizi bozuyor"
+      }
+    ],
+    "correctOption": "b"
+  },
+  {
+    "id": "technical-008",
+    "number": 8,
+    "category": "technical",
+    "prompt": "Bir süperheterodin alıcı 880 Khz’e ayarlanmıştır. Alıcının ara frekansı 455 Khz olduğuna göre lokal osilatör frekansı aşağıdakilerden hangisidir?",
+    "options": [
+      {
+        "key": "a",
+        "text": "1335 Khz"
+      },
+      {
+        "key": "b",
+        "text": "1790 Khz"
+      },
+      {
+        "key": "c",
+        "text": "2000 Khz"
+      },
+      {
+        "key": "d",
+        "text": "880 Khz"
+      }
+    ],
+    "correctOption": "a"
+  },
+  {
+    "id": "technical-009",
+    "number": 9,
+    "category": "technical",
+    "prompt": "Bir SSB vericisinin çıkış katında hangi yükselteç türü kullanılır?",
+    "options": [
+      {
+        "key": "a",
+        "text": "A sınıfı"
+      },
+      {
+        "key": "b",
+        "text": "B sınıfı"
+      },
+      {
+        "key": "c",
+        "text": "C sınıfı"
+      },
+      {
+        "key": "d",
+        "text": "AB sınıfı"
+      }
+    ],
+    "correctOption": "a"
+  },
+  {
+    "id": "technical-010",
+    "number": 10,
+    "category": "technical",
+    "prompt": "455 Khz ara frekanslı bir alıcı, 3775 Khz’i dinlemek üzere ayarlanmıştır. Lokal osilatör frekansı sinyal frekansından büyük olduğunda bu alıcının hayal frekansı (image frequency) nedir?",
+    "options": [
+      {
+        "key": "a",
+        "text": "4685 Khz"
+      },
+      {
+        "key": "b",
+        "text": "3320 Khz"
+      },
+      {
+        "key": "c",
+        "text": "4230 Khz"
+      },
+      {
+        "key": "d",
+        "text": "2865 Khz"
+      }
+    ],
+    "correctOption": "a"
+  },
+  {
+    "id": "technical-011",
+    "number": 11,
+    "category": "technical",
+    "prompt": "Bir SSB vericisinin dengeli modülatör çıkışında aşağıdakilerden hangileri vardır?",
+    "options": [
+      {
+        "key": "a",
+        "text": "Tam taşıyıcı ve çift yan band"
+      },
+      {
+        "key": "b",
+        "text": "Tam taşıyıcı ve tek yan band"
+      },
+      {
+        "key": "c",
+        "text": "Sadece çift yan band"
+      },
+      {
+        "key": "d",
+        "text": "Sadece tek yan band"
+      }
+    ],
+    "correctOption": "c"
+  },
+  {
+    "id": "technical-012",
+    "number": 12,
+    "category": "technical",
+    "prompt": "Bir yarım dalga anteninin boyu 7.5 metredir. Bu antenin yaklaşık rezonans frekansı nedir?",
+    "options": [
+      {
+        "key": "a",
+        "text": "15 Mhz"
+      },
+      {
+        "key": "b",
+        "text": "20 Mhz"
+      },
+      {
+        "key": "c",
+        "text": "25 Mhz"
+      },
+      {
+        "key": "d",
+        "text": "30 Mhz"
+      }
+    ],
+    "correctOption": "b"
+  },
+  {
+    "id": "technical-013",
+    "number": 13,
+    "category": "technical",
+    "prompt": "Bir verici istasyonunun frekansı yerine bazen bir uzunluk verilir. Metre cinsinden verilen bu uzunluk aşağıdakilerden hangisinin ölçüsüdür?",
+    "options": [
+      {
+        "key": "a",
+        "text": "Elektromanyetik dalgaların yayılabileceği en uygun yüksekliğin"
+      },
+      {
+        "key": "b",
+        "text": "Yayın yapılan frekansa karşılık gelen dalga boyunun"
+      },
+      {
+        "key": "c",
+        "text": "Antenin yerden yüksekliğinin"
+      },
+      {
+        "key": "d",
+        "text": "Anteni vericiye bağlayan iletim hattının ideal boyunun"
+      }
+    ],
+    "correctOption": "b"
+  },
+  {
+    "id": "technical-014",
+    "number": 14,
+    "category": "technical",
+    "prompt": "10 Mhz’de rezonansa gelen çeyrek dalga bir antenin boyu yaklaşık olarak aşağıdakilerden hangisidir?",
+    "options": [
+      {
+        "key": "a",
+        "text": "7.5 m"
+      },
+      {
+        "key": "b",
+        "text": "15 m"
+      },
+      {
+        "key": "c",
+        "text": "20 m"
+      },
+      {
+        "key": "d",
+        "text": "30 m"
+      }
+    ],
+    "correctOption": "a"
+  },
+  {
+    "id": "technical-015",
+    "number": 15,
+    "category": "technical",
+    "prompt": "Şekildeki yayılım kalıbı, hangi anten tipine aittir?",
+    "options": [
+      {
+        "key": "a",
+        "text": "Yarım dalga dipol"
+      },
+      {
+        "key": "b",
+        "text": "Çeyrek dalga anten"
+      },
+      {
+        "key": "c",
+        "text": "8 şekli anten"
+      },
+      {
+        "key": "d",
+        "text": "Beam anten"
+      }
+    ],
+    "correctOption": "a",
+    "image": "/diagrams/tech-q015.png"
+  },
+  {
+    "id": "technical-016",
+    "number": 16,
+    "category": "technical",
+    "prompt": "Aşağıdaki antenlerden kazancı en yüksek olan hangisidir?",
+    "options": [
+      {
+        "key": "a",
+        "text": "İzotropik anten"
+      },
+      {
+        "key": "b",
+        "text": "Yatay dipol"
+      },
+      {
+        "key": "c",
+        "text": "Çeyrek dalga markoni"
+      },
+      {
+        "key": "d",
+        "text": "Yagi"
+      }
+    ],
+    "correctOption": "d"
+  },
+  {
+    "id": "technical-017",
+    "number": 17,
+    "category": "technical",
+    "prompt": "Aşağıdaki şekilde görülen antenin tipi nedir?",
+    "options": [
+      {
+        "key": "a",
+        "text": "END FED (dipten beslemeli)"
+      },
+      {
+        "key": "b",
+        "text": "Basit dipol"
+      },
+      {
+        "key": "c",
+        "text": "Cubical quad"
+      },
+      {
+        "key": "d",
+        "text": "Trap dipol (kapan dipol)"
+      }
+    ],
+    "correctOption": "d",
+    "image": "/diagrams/tech-q017.png"
+  },
+  {
+    "id": "technical-018",
+    "number": 18,
+    "category": "technical",
+    "prompt": "Trap (kapanlı) antenin kullanım avantajı nedir?",
+    "options": [
+      {
+        "key": "a",
+        "text": "Yönlü anten olması"
+      },
+      {
+        "key": "b",
+        "text": "Tam dalga anten olması"
+      },
+      {
+        "key": "c",
+        "text": "Çok bandda çalışabilmesi"
+      },
+      {
+        "key": "d",
+        "text": "Çok kazançlı olması"
+      }
+    ],
+    "correctOption": "c"
+  },
+  {
+    "id": "technical-019",
+    "number": 19,
+    "category": "technical",
+    "prompt": "Şehir merkezine konacak bir röle anteni için aşağıdakilerden hangisi uygundur?",
+    "options": [
+      {
+        "key": "a",
+        "text": "Yagi"
+      },
+      {
+        "key": "b",
+        "text": "Çeyrek dalga dikey"
+      },
+      {
+        "key": "c",
+        "text": "Yatay dipol"
+      },
+      {
+        "key": "d",
+        "text": "Hiçbiri"
+      }
+    ],
+    "correctOption": "b"
+  },
+  {
+    "id": "technical-020",
+    "number": 20,
+    "category": "technical",
+    "prompt": "Yukarıda çizimi yapılan direncin değeri ve toleransı aşağıdakilerden hangisidir?",
+    "options": [
+      {
+        "key": "a",
+        "text": "120 Ω, %5"
+      },
+      {
+        "key": "b",
+        "text": "120 KΩ, %10"
+      },
+      {
+        "key": "c",
+        "text": "10 Ω, %10"
+      },
+      {
+        "key": "d",
+        "text": "12 KΩ, %5"
+      }
+    ],
+    "correctOption": "d",
+    "image": "/diagrams/tech-q020.png"
+  },
+  {
+    "id": "technical-021",
+    "number": 21,
+    "category": "technical",
+    "prompt": "Paralel bağlı 12 pf, 15 pf ve 20 pf’lik üç kondansatörün toplam değeri (eşdeğer kapasitans) nedir?",
+    "options": [
+      {
+        "key": "a",
+        "text": "5 pf"
+      },
+      {
+        "key": "b",
+        "text": "47 pf"
+      },
+      {
+        "key": "c",
+        "text": "8 pf"
+      },
+      {
+        "key": "d",
+        "text": "56 pf"
+      }
+    ],
+    "correctOption": "b"
+  },
+  {
+    "id": "technical-022",
+    "number": 22,
+    "category": "technical",
+    "prompt": "İletim halinde olan bir germanyum diyod’un uçları arasındaki voltaj düşümü yaklaşık ne kadardır?",
+    "options": [
+      {
+        "key": "a",
+        "text": "0.3 V"
+      },
+      {
+        "key": "b",
+        "text": "0.6 V"
+      },
+      {
+        "key": "c",
+        "text": "0.7 V"
+      },
+      {
+        "key": "d",
+        "text": "1.3 V"
+      }
+    ],
+    "correctOption": "a"
+  },
+  {
+    "id": "technical-023",
+    "number": 23,
+    "category": "technical",
+    "prompt": "Aşağıdaki devrenin adı nedir?",
+    "options": [
+      {
+        "key": "a",
+        "text": "Basit bir alıcı"
+      },
+      {
+        "key": "b",
+        "text": "Basit bir verici"
+      },
+      {
+        "key": "c",
+        "text": "Doğrultucu"
+      },
+      {
+        "key": "d",
+        "text": "Basit bir alıcı-verici"
+      }
+    ],
+    "correctOption": "a",
+    "image": "/diagrams/tech-q023.png"
+  },
+  {
+    "id": "technical-024",
+    "number": 24,
+    "category": "technical",
+    "prompt": "Aşağıdaki elektronik parçalardan hangisi alternatif akımın endüksiyon yolu ile bir devreden başka bir devreye aktarılması prensibi ile çalışır?",
+    "options": [
+      {
+        "key": "a",
+        "text": "Kondansatörler"
+      },
+      {
+        "key": "b",
+        "text": "Transistörler"
+      },
+      {
+        "key": "c",
+        "text": "Transformatörler"
+      },
+      {
+        "key": "d",
+        "text": "Dirençler"
+      }
+    ],
+    "correctOption": "c"
+  },
+  {
+    "id": "technical-025",
+    "number": 25,
+    "category": "technical",
+    "prompt": "Şekilde görülen devrede I₂ akımının değeri nedir?",
+    "options": [
+      {
+        "key": "a",
+        "text": "1.25 A"
+      },
+      {
+        "key": "b",
+        "text": "1 A"
+      },
+      {
+        "key": "c",
+        "text": "2 A"
+      },
+      {
+        "key": "d",
+        "text": "0.5 A"
+      }
+    ],
+    "correctOption": "d",
+    "image": "/diagrams/tech-q025.png"
+  },
+  {
+    "id": "technical-026",
+    "number": 26,
+    "category": "technical",
+    "prompt": "Şekildeki devrede 27 ohm’luk dirençten geçen akımın değeri aşağıdakilerden hangisidir?",
+    "options": [
+      {
+        "key": "a",
+        "text": "0.5 A"
+      },
+      {
+        "key": "b",
+        "text": "0.6 A"
+      },
+      {
+        "key": "c",
+        "text": "0.3 A"
+      },
+      {
+        "key": "d",
+        "text": "0.1 A"
+      }
+    ],
+    "correctOption": "d",
+    "image": "/diagrams/tech-q026.png"
+  },
+  {
+    "id": "technical-027",
+    "number": 27,
+    "category": "technical",
+    "prompt": "Sinüs şeklindeki bir dalganın etkin (RMS) değeri 200 volt’tur. Bu gerilimin tepe değeri ne kadardır?",
+    "options": [
+      {
+        "key": "a",
+        "text": "200 volt"
+      },
+      {
+        "key": "b",
+        "text": "141 volt"
+      },
+      {
+        "key": "c",
+        "text": "282 volt"
+      },
+      {
+        "key": "d",
+        "text": "380 volt"
+      }
+    ],
+    "correctOption": "c"
+  },
+  {
+    "id": "technical-028",
+    "number": 28,
+    "category": "technical",
+    "prompt": "Aşağıdaki ses yükselteç devresinde, transistörün emiter ucuna bağlı RE direnci kısa devre edilirse:",
+    "options": [
+      {
+        "key": "a",
+        "text": "Kazanç azalır"
+      },
+      {
+        "key": "b",
+        "text": "Kazanç artar"
+      },
+      {
+        "key": "c",
+        "text": "Kazanç değişmez"
+      },
+      {
+        "key": "d",
+        "text": "Uğultu artar"
+      }
+    ],
+    "correctOption": "b",
+    "image": "/diagrams/tech-q028.png"
+  },
+  {
+    "id": "technical-029",
+    "number": 29,
+    "category": "technical",
+    "prompt": "Şekilde görülen devrede, 3 Ohm luk dirençte harcanan güç nedir?",
+    "options": [
+      {
+        "key": "a",
+        "text": "10 watt"
+      },
+      {
+        "key": "b",
+        "text": "1 watt"
+      },
+      {
+        "key": "c",
+        "text": "5 watt"
+      },
+      {
+        "key": "d",
+        "text": "3 watt"
+      }
+    ],
+    "correctOption": "d",
+    "image": "/diagrams/tech-q029.png"
+  },
+  {
+    "id": "technical-030",
+    "number": 30,
+    "category": "technical",
+    "prompt": "Bir güç kaynağının beslediği devrede yük akımı geniş sınırlar içinde hızla değişiyor ise, bu güç kaynağının çıkışında hangi tip filtre kullanılmalıdır?",
+    "options": [
+      {
+        "key": "a",
+        "text": "RC filtre"
+      },
+      {
+        "key": "b",
+        "text": "Kondansatör filtre"
+      },
+      {
+        "key": "c",
+        "text": "Girişi şok bobinli kondansatör filtre"
+      },
+      {
+        "key": "d",
+        "text": "Filtre kullanılmamalıdır"
+      }
+    ],
+    "correctOption": "c"
+  },
+  {
+    "id": "technical-031",
+    "number": 31,
+    "category": "technical",
+    "prompt": "Bir RF filtrede kullanılacak kondansatör aşağıdakilerden hangisidir?",
+    "options": [
+      {
+        "key": "a",
+        "text": "Alüminyum elektrolitik"
+      },
+      {
+        "key": "b",
+        "text": "Tantalyum elektrolitik"
+      },
+      {
+        "key": "c",
+        "text": "Seramik"
+      },
+      {
+        "key": "d",
+        "text": "Polikarbonat dielektrikli"
+      }
+    ],
+    "correctOption": "c"
+  },
+  {
+    "id": "technical-032",
+    "number": 32,
+    "category": "technical",
+    "prompt": "Bir yükselteçte çıkış gücü dBm cinsinden veriliyor. Aynı gücün Watt cinsinden değeri hesaplanırken alınan referans çarpan değeri aşağıdakilerden hangisidir?",
+    "options": [
+      {
+        "key": "a",
+        "text": "10 watt"
+      },
+      {
+        "key": "b",
+        "text": "1 watt"
+      },
+      {
+        "key": "c",
+        "text": "1 miliwatt"
+      },
+      {
+        "key": "d",
+        "text": "10 miliwatt"
+      }
+    ],
+    "correctOption": "c"
+  },
+  {
+    "id": "technical-033",
+    "number": 33,
+    "category": "technical",
+    "prompt": "Aşağıda gösterilen seri rezonans devresinin rezonans frekansı nedir?",
+    "options": [
+      {
+        "key": "a",
+        "text": "0.5 Mhz"
+      },
+      {
+        "key": "b",
+        "text": "1 Mhz"
+      },
+      {
+        "key": "c",
+        "text": "5 Mhz"
+      },
+      {
+        "key": "d",
+        "text": "0.01 Mhz"
+      }
+    ],
+    "correctOption": "a",
+    "image": "/diagrams/tech-q033.png"
+  },
+  {
+    "id": "technical-034",
+    "number": 34,
+    "category": "technical",
+    "prompt": "Aşağıda blok şeması görülen bir CW vericisinde maniple hangi bölümü kontrol etmelidir?",
+    "options": [
+      {
+        "key": "a",
+        "text": "A"
+      },
+      {
+        "key": "b",
+        "text": "B"
+      },
+      {
+        "key": "c",
+        "text": "C"
+      },
+      {
+        "key": "d",
+        "text": "D"
+      }
+    ],
+    "correctOption": "b",
+    "image": "/diagrams/tech-q034.png"
+  },
+  {
+    "id": "technical-035",
+    "number": 35,
+    "category": "technical",
+    "prompt": "Zener diyodun kullanılmasının ana amacı nedir?",
+    "options": [
+      {
+        "key": "a",
+        "text": "RF deteksiyonu"
+      },
+      {
+        "key": "b",
+        "text": "Kazanç elde etme"
+      },
+      {
+        "key": "c",
+        "text": "Gürültüyü azaltma"
+      },
+      {
+        "key": "d",
+        "text": "Sabit gerilim elde etme"
+      }
+    ],
+    "correctOption": "d"
+  },
+  {
+    "id": "technical-036",
+    "number": 36,
+    "category": "technical",
+    "prompt": "Toprak (yer) dalgaları hangi tür haberleşmede kullanılır?",
+    "options": [
+      {
+        "key": "a",
+        "text": "Yüksek frekans – kısa mesafe"
+      },
+      {
+        "key": "b",
+        "text": "Yüksek frekans – uzun mesafe"
+      },
+      {
+        "key": "c",
+        "text": "Alçak frekans – kısa mesafe"
+      },
+      {
+        "key": "d",
+        "text": "Alçak frekans – uzun mesafe"
+      }
+    ],
+    "correctOption": "d"
+  },
+  {
+    "id": "technical-037",
+    "number": 37,
+    "category": "technical",
+    "prompt": "Güneş lekelerinin ve buna bağlı patlamaların, yüksek frekans haberleşmesini etkilediği bilinmektedir. Bu etkinin periyodu ne kadardır?",
+    "options": [
+      {
+        "key": "a",
+        "text": "15 yıl"
+      },
+      {
+        "key": "b",
+        "text": "11 yıl"
+      },
+      {
+        "key": "c",
+        "text": "13 yıl"
+      },
+      {
+        "key": "d",
+        "text": "6 yıl"
+      }
+    ],
+    "correctOption": "b"
+  },
+  {
+    "id": "technical-038",
+    "number": 38,
+    "category": "technical",
+    "prompt": "Aşağıdakilerden hangisi geniş bandlı ve devamlı bir enterferans kaynağıdır?",
+    "options": [
+      {
+        "key": "a",
+        "text": "Bir elektrik anahtarı"
+      },
+      {
+        "key": "b",
+        "text": "Bir floresant lamba"
+      },
+      {
+        "key": "c",
+        "text": "Bir mikrodalga vericisi"
+      },
+      {
+        "key": "d",
+        "text": "Kollektör ve fırça teması zayıf bir elektrik motoru"
+      }
+    ],
+    "correctOption": "d"
+  },
+  {
+    "id": "technical-039",
+    "number": 39,
+    "category": "technical",
+    "prompt": "Fading olayı nasıl oluşur?",
+    "options": [
+      {
+        "key": "a",
+        "text": "Atlama bölgesinde sinyal alınmaması durumunda"
+      },
+      {
+        "key": "b",
+        "text": "Verici antenden binlerce km uzaklıkta sinyal alınmaması durumunda"
+      },
+      {
+        "key": "c",
+        "text": "Çok atlamalı çeşitli dalgaların, birbirlerini bazen yok ederek, bazen de kuvvetlendirerek aynı noktaya erişmeleri halinde"
+      },
+      {
+        "key": "d",
+        "text": "Tek atlamalı sinyalin diğerine nazaran kuvvetli olması nedeni ile"
+      }
+    ],
+    "correctOption": "c"
+  },
+  {
+    "id": "technical-040",
+    "number": 40,
+    "category": "technical",
+    "prompt": "Aşağıdaki verici çıkış kat tiplerinden hangisinde nispeten daha çok harmonik üretilir?",
+    "options": [
+      {
+        "key": "a",
+        "text": "C sınıfı"
+      },
+      {
+        "key": "b",
+        "text": "B sınıfı"
+      },
+      {
+        "key": "c",
+        "text": "AB sınıfı"
+      },
+      {
+        "key": "d",
+        "text": "A sınıfı"
+      }
+    ],
+    "correctOption": "a"
+  },
+  {
+    "id": "technical-041",
+    "number": 41,
+    "category": "technical",
+    "prompt": "Geniş bandlı bir güç kuvvetlendirici çıkışında aşağıdakilerden hangisi kullanılır?",
+    "options": [
+      {
+        "key": "a",
+        "text": "Yüksek geçiren filtre"
+      },
+      {
+        "key": "b",
+        "text": "Alçak geçiren filtre"
+      },
+      {
+        "key": "c",
+        "text": "Dirençli bastırıcı"
+      },
+      {
+        "key": "d",
+        "text": "Şebeke filtresi"
+      }
+    ],
+    "correctOption": "b"
+  },
+  {
+    "id": "technical-042",
+    "number": 42,
+    "category": "technical",
+    "prompt": "Çıkışında band geçiren filtre ile donatılmış bir VHF verici:",
+    "options": [
+      {
+        "key": "a",
+        "text": "Üretilen tüm frekansları keser."
+      },
+      {
+        "key": "b",
+        "text": "Üretilen tüm harmonikleri geçirir."
+      },
+      {
+        "key": "c",
+        "text": "Üretilen tüm alt harmonikleri geçirir."
+      },
+      {
+        "key": "d",
+        "text": "Sadece istenilen frekansları en az kayıpla geçirir."
+      }
+    ],
+    "correctOption": "d"
+  },
+  {
+    "id": "technical-043",
+    "number": 43,
+    "category": "technical",
+    "prompt": "Bir amatör telsizcinin komşusu, telsiz istasyonunun müzik setine yaptığı enterferanstan şikâyetçidir. Mümkün olan çözüm aşağıdakilerden hangisi olabilir?",
+    "options": [
+      {
+        "key": "a",
+        "text": "Verici çıkışına ferrit filtre konulması."
+      },
+      {
+        "key": "b",
+        "text": "Verici çıkış uçları arasına bir kondansatör bağlanması."
+      },
+      {
+        "key": "c",
+        "text": "Müzik setinin hoparlör bağlantılarının ekranlı kablo ile yapılması"
+      },
+      {
+        "key": "d",
+        "text": "Vericinin çıkışının çıplak iki telli hat ile yapılması."
+      }
+    ],
+    "correctOption": "c"
+  },
+  {
+    "id": "technical-044",
+    "number": 44,
+    "category": "technical",
+    "prompt": "RF akımları ile çalışan bir elektronik cihaz:",
+    "options": [
+      {
+        "key": "a",
+        "text": "Topraklanmamalıdır"
+      },
+      {
+        "key": "b",
+        "text": "Batarya ile beslenmelidir"
+      },
+      {
+        "key": "c",
+        "text": "Mümkün olduğunca iyi ekranlanmalıdır"
+      },
+      {
+        "key": "d",
+        "text": "Hepsi"
+      }
+    ],
+    "correctOption": "c"
+  },
+  {
+    "id": "technical-045",
+    "number": 45,
+    "category": "technical",
+    "prompt": "144 Mhz’in üçüncü harmoniği aşağıdaki bandlardan hangisine düşer?",
+    "options": [
+      {
+        "key": "a",
+        "text": "UHF Bandı"
+      },
+      {
+        "key": "b",
+        "text": "FM broadcast"
+      },
+      {
+        "key": "c",
+        "text": "Hava bandı"
+      },
+      {
+        "key": "d",
+        "text": "SHF bandı"
+      }
+    ],
+    "correctOption": "a"
+  },
+  {
+    "id": "technical-046",
+    "number": 46,
+    "category": "technical",
+    "prompt": "Sinüs şeklinde bir dalganın efektif (RMS) değeri 12 volttur. Tepeden tepeye değeri aşağıdakilerden hangisidir?",
+    "options": [
+      {
+        "key": "a",
+        "text": "16.97 V"
+      },
+      {
+        "key": "b",
+        "text": "24 V"
+      },
+      {
+        "key": "c",
+        "text": "33.9 V"
+      },
+      {
+        "key": "d",
+        "text": "36.4 V"
+      }
+    ],
+    "correctOption": "a"
+  },
+  {
+    "id": "technical-047",
+    "number": 47,
+    "category": "technical",
+    "prompt": "AGC katının işlevi aşağıdakilerden hangisidir?",
+    "options": [
+      {
+        "key": "a",
+        "text": "Amplifikatör güç kontrolü"
+      },
+      {
+        "key": "b",
+        "text": "Alt-geçirgen doğrulma"
+      },
+      {
+        "key": "c",
+        "text": "Otomatik çıkış kontrolü"
+      },
+      {
+        "key": "d",
+        "text": "Otomatik kazanç kontrolü"
+      }
+    ],
+    "correctOption": "d"
+  },
+  {
+    "id": "technical-048",
+    "number": 48,
+    "category": "technical",
+    "prompt": "Bir çıkış katının aşırı sürülmesi:",
+    "options": [
+      {
+        "key": "a",
+        "text": "Yüksek SWR’ ye neden olur"
+      },
+      {
+        "key": "b",
+        "text": "Çıkış gücünü arttırır"
+      },
+      {
+        "key": "c",
+        "text": "Yüksek seviyeli harmonik üretir"
+      },
+      {
+        "key": "d",
+        "text": "Çıkış transistörünü yakar"
+      }
+    ],
+    "correctOption": "c"
+  },
+  {
+    "id": "technical-049",
+    "number": 49,
+    "category": "technical",
+    "prompt": "Bir FM sinyalinin güçlendirilmesi sırasında kullanılacak en etkili güçlendirici sınıfı aşağıdakilerden hangisidir?",
+    "options": [
+      {
+        "key": "a",
+        "text": "A sınıfı"
+      },
+      {
+        "key": "b",
+        "text": "AB sınıfı"
+      },
+      {
+        "key": "c",
+        "text": "B sınıfı"
+      },
+      {
+        "key": "d",
+        "text": "C sınıfı"
+      }
+    ],
+    "correctOption": "d"
+  },
+  {
+    "id": "technical-050",
+    "number": 50,
+    "category": "technical",
+    "prompt": "Bir yapay yük üzerine uygulanan RF akımı ölçülmek istenirse, aşağıdaki ampermetre tiplerinden hangisi kullanılır?",
+    "options": [
+      {
+        "key": "a",
+        "text": "Hareketli bobinli"
+      },
+      {
+        "key": "b",
+        "text": "50 Hz’e ayarlı, demir göbekli"
+      },
+      {
+        "key": "c",
+        "text": "Thermocouple cihazlı"
+      },
+      {
+        "key": "d",
+        "text": "Hiçbiri"
+      }
+    ],
+    "correctOption": "c"
+  },
+  {
+    "id": "technical-051",
+    "number": 51,
+    "category": "technical",
+    "prompt": "Bir akortlu devrenin rezonans frekansı aşağıdaki cihazlardan hangisi ile bulunur?",
+    "options": [
+      {
+        "key": "a",
+        "text": "DC Voltmetre"
+      },
+      {
+        "key": "b",
+        "text": "Grid-dip metre"
+      },
+      {
+        "key": "c",
+        "text": "Sayısal frekans metre"
+      },
+      {
+        "key": "d",
+        "text": "Ohm-metre"
+      }
+    ],
+    "correctOption": "b"
+  },
+  {
+    "id": "technical-052",
+    "number": 52,
+    "category": "technical",
+    "prompt": "Bir thermocouple elemanı ile:",
+    "options": [
+      {
+        "key": "a",
+        "text": "Direnç ölçülür"
+      },
+      {
+        "key": "b",
+        "text": "Sıcaklık ölçülür"
+      },
+      {
+        "key": "c",
+        "text": "Elektrik alanı ölçülür"
+      },
+      {
+        "key": "d",
+        "text": "Manyetik alan ölçülür"
+      }
+    ],
+    "correctOption": "b"
+  },
+  {
+    "id": "technical-053",
+    "number": 53,
+    "category": "technical",
+    "prompt": "Harici antenler daima tercih edilir, çünkü:",
+    "options": [
+      {
+        "key": "a",
+        "text": "Daha az harmonik üretirler"
+      },
+      {
+        "key": "b",
+        "text": "Yayılımları daha azdır"
+      },
+      {
+        "key": "c",
+        "text": "Yayılımları daha çoktur"
+      },
+      {
+        "key": "d",
+        "text": "Daha geniş bandlı çalışırlar"
+      }
+    ],
+    "correctOption": "c"
+  },
+  {
+    "id": "technical-054",
+    "number": 54,
+    "category": "technical",
+    "prompt": "Mili (m) kısaltması aşağıdakilerden hangisine eş değerdedir?",
+    "options": [
+      {
+        "key": "a",
+        "text": "1000000"
+      },
+      {
+        "key": "b",
+        "text": "10"
+      },
+      {
+        "key": "c",
+        "text": "1/1000"
+      },
+      {
+        "key": "d",
+        "text": "1000"
+      }
+    ],
+    "correctOption": "c"
+  },
+  {
+    "id": "technical-055",
+    "number": 55,
+    "category": "technical",
+    "prompt": "Bir tümleşik devre:",
+    "options": [
+      {
+        "key": "a",
+        "text": "Pasif bir elemandır"
+      },
+      {
+        "key": "b",
+        "text": "Bir kondansatör takımıdır"
+      },
+      {
+        "key": "c",
+        "text": "Birçok aktif ve pasif elemanın birleşmesinden oluşur"
+      },
+      {
+        "key": "d",
+        "text": "Tek bir aktif elemandır"
+      }
+    ],
+    "correctOption": "c"
+  },
+  {
+    "id": "technical-056",
+    "number": 56,
+    "category": "technical",
+    "prompt": "Bir CW vericisinin çıkış gücü 100 watt’tır. Bu değer aşağıdakilerden hangisine eşittir?",
+    "options": [
+      {
+        "key": "a",
+        "text": "10 dBW"
+      },
+      {
+        "key": "b",
+        "text": "20 dBW"
+      },
+      {
+        "key": "c",
+        "text": "22 dBW"
+      },
+      {
+        "key": "d",
+        "text": "26 dBW"
+      }
+    ],
+    "correctOption": "b"
+  },
+  {
+    "id": "technical-057",
+    "number": 57,
+    "category": "technical",
+    "prompt": "Verici çıkışına bağlanmış bir koaksiyel kablonun diğer ucu açık devre olursa, bu noktadaki voltaj:",
+    "options": [
+      {
+        "key": "a",
+        "text": "Yüksek bir değere çıkabilir"
+      },
+      {
+        "key": "b",
+        "text": "Daima sıfır olur"
+      },
+      {
+        "key": "c",
+        "text": "Verici çıkışına eşit olur"
+      },
+      {
+        "key": "d",
+        "text": "Doğru akıma döner"
+      }
+    ],
+    "correctOption": "a"
+  },
+  {
+    "id": "technical-058",
+    "number": 58,
+    "category": "technical",
+    "prompt": "QUAD antenin bir kenarı:",
+    "options": [
+      {
+        "key": "a",
+        "text": "Çeyrek dalgadır"
+      },
+      {
+        "key": "b",
+        "text": "Yarım dalgadır"
+      },
+      {
+        "key": "c",
+        "text": "5/8 dalgadır"
+      },
+      {
+        "key": "d",
+        "text": "Tam dalgadır"
+      }
+    ],
+    "correctOption": "a"
+  },
+  {
+    "id": "technical-059",
+    "number": 59,
+    "category": "technical",
+    "prompt": "10 Mhz’de yayın yapan bir telsiz verici anteninin boyu λ / 4 (çeyrek) dalga boyuna göre kaç cm olması gerekir?",
+    "options": [
+      {
+        "key": "a",
+        "text": "30 cm"
+      },
+      {
+        "key": "b",
+        "text": "300 cm"
+      },
+      {
+        "key": "c",
+        "text": "250 cm"
+      },
+      {
+        "key": "d",
+        "text": "750 cm"
+      }
+    ],
+    "correctOption": "d"
+  },
+  {
+    "id": "technical-060",
+    "number": 60,
+    "category": "technical",
+    "prompt": "Bir osiloskop’ un dikey (Y) girişi neyi gösterir?",
+    "options": [
+      {
+        "key": "a",
+        "text": "Voltaj"
+      },
+      {
+        "key": "b",
+        "text": "Kapasite"
+      },
+      {
+        "key": "c",
+        "text": "Reaktans"
+      },
+      {
+        "key": "d",
+        "text": "Zaman"
+      }
+    ],
+    "correctOption": "a"
+  },
+  {
+    "id": "technical-061",
+    "number": 61,
+    "category": "technical",
+    "prompt": "Bir amatör telsizcinin cihazı, kendisinin ve komşusunun telefonunu enterfere etmektedir. Her iki telefonda aynı model olduğuna göre, enterferansın oluşma sebebi en yüksek olasılıkla aşağıdakilerden hangisidir?",
+    "options": [
+      {
+        "key": "a",
+        "text": "Elektrik şebeke hatlarının RF taşıması"
+      },
+      {
+        "key": "b",
+        "text": "Direk telefon cihazının içyapısı ve telefon kablajı"
+      },
+      {
+        "key": "c",
+        "text": "Vericinin lokal osilatörü"
+      },
+      {
+        "key": "d",
+        "text": "Vericinin AGC’sinin ayarsız olması"
+      }
+    ],
+    "correctOption": "b"
+  },
+  {
+    "id": "technical-062",
+    "number": 62,
+    "category": "technical",
+    "prompt": "4700 ohm’ luk bir direncin toleransı %10’dur. Direncin gerçek değeri aşağıdaki sınırların hangisinin içindedir?",
+    "options": [
+      {
+        "key": "a",
+        "text": "4230 – 5170 ohm"
+      },
+      {
+        "key": "b",
+        "text": "4653 – 4747 ohm"
+      },
+      {
+        "key": "c",
+        "text": "4230 – 4747 ohm"
+      },
+      {
+        "key": "d",
+        "text": "4653 – 5170 ohm"
+      }
+    ],
+    "correctOption": "a"
+  },
+  {
+    "id": "technical-063",
+    "number": 63,
+    "category": "technical",
+    "prompt": "Aşağıdaki şekilde görülen devre:",
+    "options": [
+      {
+        "key": "a",
+        "text": "Güç doğrultucusudur"
+      },
+      {
+        "key": "b",
+        "text": "Bir FM diskriminatörüdür"
+      },
+      {
+        "key": "c",
+        "text": "Bir varaktör tunerdir"
+      },
+      {
+        "key": "d",
+        "text": "A.M. dedektördür"
+      }
+    ],
+    "correctOption": "d",
+    "image": "/diagrams/tech-q063.png"
+  },
+  {
+    "id": "technical-064",
+    "number": 64,
+    "category": "technical",
+    "prompt": "Aşağıdaki şekilde A ve B noktaları arasındaki voltaj ne kadardır?",
+    "options": [
+      {
+        "key": "a",
+        "text": "2.2 volt"
+      },
+      {
+        "key": "b",
+        "text": "5 volt"
+      },
+      {
+        "key": "c",
+        "text": "8 volt"
+      },
+      {
+        "key": "d",
+        "text": "5.6 volt"
+      }
+    ],
+    "correctOption": "b",
+    "image": "/diagrams/tech-q064.png"
+  },
+  {
+    "id": "technical-065",
+    "number": 65,
+    "category": "technical",
+    "prompt": "Bir vericinin çıkış empedansı 50 ohmdur. En yüksek güç aktarımı için yük direnci ne olmalıdır?",
+    "options": [
+      {
+        "key": "a",
+        "text": "50 ohm"
+      },
+      {
+        "key": "b",
+        "text": "75 ohm"
+      },
+      {
+        "key": "c",
+        "text": "100 ohm"
+      },
+      {
+        "key": "d",
+        "text": "150 ohm"
+      }
+    ],
+    "correctOption": "a"
+  },
+  {
+    "id": "technical-066",
+    "number": 66,
+    "category": "technical",
+    "prompt": "1mH lik bir bobin, 1uF lık bir kondansatör ile paralel bağlanmıştır. Devrenin rezonans frekansı nedir?",
+    "options": [
+      {
+        "key": "a",
+        "text": "0.5033 Khz"
+      },
+      {
+        "key": "b",
+        "text": "0.5033 Mhz"
+      },
+      {
+        "key": "c",
+        "text": "5.033 Khz"
+      },
+      {
+        "key": "d",
+        "text": "5.033 Mhz"
+      }
+    ],
+    "correctOption": "b"
+  },
+  {
+    "id": "technical-067",
+    "number": 67,
+    "category": "technical",
+    "prompt": "3.73 Mhz deki bir vericinin ikinci harmoniği nedir?",
+    "options": [
+      {
+        "key": "a",
+        "text": "1.865 Mhz"
+      },
+      {
+        "key": "b",
+        "text": "7.46 Mhz"
+      },
+      {
+        "key": "c",
+        "text": "10.19 Mhz"
+      },
+      {
+        "key": "d",
+        "text": "Hiçbiri"
+      }
+    ],
+    "correctOption": "b"
+  },
+  {
+    "id": "technical-068",
+    "number": 68,
+    "category": "technical",
+    "prompt": "SSB yayınlarını elde etmek için kullanılan metod hangisidir?",
+    "options": [
+      {
+        "key": "a",
+        "text": "Faz kaydırma metodu."
+      },
+      {
+        "key": "b",
+        "text": "Filtre metodu."
+      },
+      {
+        "key": "c",
+        "text": "a ve b nin ikiside kullanılır."
+      },
+      {
+        "key": "d",
+        "text": "a ve b nin hiçbiri kullanılmaz."
+      }
+    ],
+    "correctOption": "c"
+  },
+  {
+    "id": "technical-069",
+    "number": 69,
+    "category": "technical",
+    "prompt": "300 ohm’luk bir verici antenini alıcımıza 75 ohm değerinde bir koaksiyel kablo ile bağlamak istiyoruz. Araya konulması gereken balun’un sargı oranı ne olmalıdır?",
+    "options": [
+      {
+        "key": "a",
+        "text": "1:1"
+      },
+      {
+        "key": "b",
+        "text": "1:2"
+      },
+      {
+        "key": "c",
+        "text": "1:4"
+      },
+      {
+        "key": "d",
+        "text": "1:16"
+      }
+    ],
+    "correctOption": "b"
+  },
+  {
+    "id": "technical-070",
+    "number": 70,
+    "category": "technical",
+    "prompt": "12,5 V luk bir besleme kaynağı, çıkış gücü 90 Watt olan bir güç amplifikatörüne bağlanmıştır. Besleme kaynağından 16 A çekilmektedir. Bu amplifikatörün verimi nedir?",
+    "options": [
+      {
+        "key": "a",
+        "text": "%45"
+      },
+      {
+        "key": "b",
+        "text": "%55"
+      },
+      {
+        "key": "c",
+        "text": "%100"
+      },
+      {
+        "key": "d",
+        "text": "%222"
+      }
+    ],
+    "correctOption": "a"
+  },
+  {
+    "id": "technical-071",
+    "number": 71,
+    "category": "technical",
+    "prompt": "Yukarıdaki devrenin A ve B uçları arasındaki toplam bobin değeri nedir?",
+    "options": [
+      {
+        "key": "a",
+        "text": "1.33 H"
+      },
+      {
+        "key": "b",
+        "text": "3 H"
+      },
+      {
+        "key": "c",
+        "text": "3.5 H"
+      },
+      {
+        "key": "d",
+        "text": "6 H"
+      }
+    ],
+    "correctOption": "b",
+    "image": "/diagrams/tech-q071.png"
+  },
+  {
+    "id": "technical-072",
+    "number": 72,
+    "category": "technical",
+    "prompt": "Üç farklı değerde kondansatör paralel bağlandığında toplam kapasite ne olur?",
+    "options": [
+      {
+        "key": "a",
+        "text": "En yüksek değerli kapasiteden daha büyük."
+      },
+      {
+        "key": "b",
+        "text": "Üçünün aritmetiksel ortalaması."
+      },
+      {
+        "key": "c",
+        "text": "En düşük değerli kapasiteden daha küçük."
+      },
+      {
+        "key": "d",
+        "text": "En yüksek ve düşük kapasiteli kondansatörler arasında herhangi bir değer."
+      }
+    ],
+    "correctOption": "a"
+  },
+  {
+    "id": "technical-073",
+    "number": 73,
+    "category": "technical",
+    "prompt": "Aşağıdakilerden hangisi yüksek geçirgen filtredir?",
+    "options": [
+      {
+        "key": "a",
+        "text": "",
+        "image": "/diagrams/tech-q073-a.png"
+      },
+      {
+        "key": "b",
+        "text": "",
+        "image": "/diagrams/tech-q073-b.png"
+      },
+      {
+        "key": "c",
+        "text": "",
+        "image": "/diagrams/tech-q073-c.png"
+      },
+      {
+        "key": "d",
+        "text": "",
+        "image": "/diagrams/tech-q073-d.png"
+      }
+    ],
+    "correctOption": "b"
+  },
+  {
+    "id": "technical-074",
+    "number": 74,
+    "category": "technical",
+    "prompt": "10 uF lık iki kondansatör 10V, 1 Khz lik bir besleme kaynağına paralel bağlanmıştır. Akım ve gerilim arasındaki faz farkı ne kadardır?",
+    "options": [
+      {
+        "key": "a",
+        "text": "0 derece"
+      },
+      {
+        "key": "b",
+        "text": "45 derece"
+      },
+      {
+        "key": "c",
+        "text": "60 derece"
+      },
+      {
+        "key": "d",
+        "text": "90 derece"
+      }
+    ],
+    "correctOption": "d"
+  },
+  {
+    "id": "technical-075",
+    "number": 75,
+    "category": "technical",
+    "prompt": "Aşağıdakilerden hangi filtre HF vericinin çıkışındaki harmonikleri minimuma indirir?",
+    "options": [
+      {
+        "key": "a",
+        "text": "",
+        "image": "/diagrams/tech-q075-a.png"
+      },
+      {
+        "key": "b",
+        "text": "",
+        "image": "/diagrams/tech-q075-b.png"
+      },
+      {
+        "key": "c",
+        "text": "",
+        "image": "/diagrams/tech-q075-c.png"
+      },
+      {
+        "key": "d",
+        "text": "",
+        "image": "/diagrams/tech-q075-d.png"
+      }
+    ],
+    "correctOption": "b"
+  },
+  {
+    "id": "technical-076",
+    "number": 76,
+    "category": "technical",
+    "prompt": "Aşağıdaki devrelerden hangisi bir mikrofon devresinde bant genişliğini minimum yapmak için kullanılan bir alçak geçiren filtredir?",
+    "options": [
+      {
+        "key": "a",
+        "text": "",
+        "image": "/diagrams/tech-q076-a.png"
+      },
+      {
+        "key": "b",
+        "text": "",
+        "image": "/diagrams/tech-q076-b.png"
+      },
+      {
+        "key": "c",
+        "text": "",
+        "image": "/diagrams/tech-q076-c.png"
+      },
+      {
+        "key": "d",
+        "text": "",
+        "image": "/diagrams/tech-q076-d.png"
+      }
+    ],
+    "correctOption": "a"
+  },
+  {
+    "id": "technical-077",
+    "number": 77,
+    "category": "technical",
+    "prompt": "Aşağıda bir amplifikatör devresi görülmektedir. R2 ve C1 üzerinde akıp D noktasına ulaşan akım hangisidir?",
+    "options": [
+      {
+        "key": "a",
+        "text": "A transistörünün çıkış akımıdır"
+      },
+      {
+        "key": "b",
+        "text": "Negatif geri besleme akımıdır"
+      },
+      {
+        "key": "c",
+        "text": "Yükseltecin giriş akımıdır"
+      },
+      {
+        "key": "d",
+        "text": "Pozitif geri besleme akımıdır"
+      }
+    ],
+    "correctOption": "b",
+    "image": "/diagrams/tech-q077.png"
+  },
+  {
+    "id": "technical-078",
+    "number": 78,
+    "category": "technical",
+    "prompt": "Aşağıdaki modülasyon çeşitlerinden hangisi genlik modülasyonu değildir?",
+    "options": [
+      {
+        "key": "a",
+        "text": "Seri modülasyon"
+      },
+      {
+        "key": "b",
+        "text": "Transformatör modülasyonu"
+      },
+      {
+        "key": "c",
+        "text": "Şok modülasyonu"
+      },
+      {
+        "key": "d",
+        "text": "Reaktans modülasyonu"
+      }
+    ],
+    "correctOption": "d"
+  },
+  {
+    "id": "technical-079",
+    "number": 79,
+    "category": "technical",
+    "prompt": "Şekilde görülen sinyal hakkında ne söylenebilir?",
+    "options": [
+      {
+        "key": "a",
+        "text": "% 100 modülelidir"
+      },
+      {
+        "key": "b",
+        "text": "% 50 modülelidir"
+      },
+      {
+        "key": "c",
+        "text": "Modülasyon yüzdesi çok düşüktür"
+      },
+      {
+        "key": "d",
+        "text": "Aşırı modüleli sinyaldir"
+      }
+    ],
+    "correctOption": "d",
+    "image": "/diagrams/tech-q079.png"
+  },
+  {
+    "id": "technical-080",
+    "number": 80,
+    "category": "technical",
+    "prompt": "Yarım dalga dipol antenin fiziki uzunluğu 81 m. olduğuna göre vericinin yayın frekansı aşağıdakilerden hangisidir?",
+    "options": [
+      {
+        "key": "a",
+        "text": "672 Khz"
+      },
+      {
+        "key": "b",
+        "text": "1.8 Mhz"
+      },
+      {
+        "key": "c",
+        "text": "879 Khz"
+      },
+      {
+        "key": "d",
+        "text": "760 Khz"
+      }
+    ],
+    "correctOption": "b"
+  },
+  {
+    "id": "technical-081",
+    "number": 81,
+    "category": "technical",
+    "prompt": "Şekildeki dedektör devresinin Eo çıkışında elde edilecek esas işaret üzerindeki dalgalanmayı önlemek için aşağıdaki elemanlardan hangisinin seçimi çok önemlidir?",
+    "options": [
+      {
+        "key": "a",
+        "text": "Cₚkapasitesi"
+      },
+      {
+        "key": "b",
+        "text": "C kapasitesi"
+      },
+      {
+        "key": "c",
+        "text": "Cₛ kapasitesi"
+      },
+      {
+        "key": "d",
+        "text": "C kapasitesi ve R direnci"
+      }
+    ],
+    "correctOption": "d",
+    "image": "/diagrams/tech-q081.png"
+  },
+  {
+    "id": "technical-082",
+    "number": 82,
+    "category": "technical",
+    "prompt": "Şekildeki devrede köprünün üst ucu (+) ise, ilk yarı dönüşte aşağıdakilerden hangisi doğrudur?",
+    "options": [
+      {
+        "key": "a",
+        "text": "D₃ve D₄iletimdedir"
+      },
+      {
+        "key": "b",
+        "text": "D₂ve D₃iletimdedir"
+      },
+      {
+        "key": "c",
+        "text": "D₁ve D₃iletimdedir"
+      },
+      {
+        "key": "d",
+        "text": "Her dönüşte RL üzerindeki akımın yönü değişir"
+      }
+    ],
+    "correctOption": "b",
+    "image": "/diagrams/tech-q082.png"
+  },
+  {
+    "id": "technical-083",
+    "number": 83,
+    "category": "technical",
+    "prompt": "Yukarıdaki devrede V2 voltajının değeri nedir? ( I₁= 5A, R= 50Ω, n₂/ n₁= 10 )",
+    "options": [
+      {
+        "key": "a",
+        "text": "100 V"
+      },
+      {
+        "key": "b",
+        "text": "50 V"
+      },
+      {
+        "key": "c",
+        "text": "25 V"
+      },
+      {
+        "key": "d",
+        "text": "12,5 V"
+      }
+    ],
+    "correctOption": "c",
+    "image": "/diagrams/tech-q083.png"
+  },
+  {
+    "id": "technical-084",
+    "number": 84,
+    "category": "technical",
+    "prompt": "Şekildeki dalga sisteminde A ve B noktaları arasındaki uzaklık 6 metredir. C noktasından dakikada 7800 dalga geçtiğine göre dalganın yayılma hızı nedir?",
+    "options": [
+      {
+        "key": "a",
+        "text": "780 m/s"
+      },
+      {
+        "key": "b",
+        "text": "130 m/s"
+      },
+      {
+        "key": "c",
+        "text": "1300 m/s"
+      },
+      {
+        "key": "d",
+        "text": "468 m/s"
+      }
+    ],
+    "correctOption": "a",
+    "image": "/diagrams/tech-q084.png"
+  },
+  {
+    "id": "technical-085",
+    "number": 85,
+    "category": "technical",
+    "prompt": "Bir kondansatörün değeri yalıtkan maddenin dielektrik sabiti ile hesaplanır. Mikanın dielektrik sabiti 6, kâğıdın ise 2 dir. Mika ve kâğıt dielektrikli kondansatörler hangi değerler bölgesinde kullanılır?",
+    "options": [
+      {
+        "key": "a",
+        "text": "0.001 - 1 F"
+      },
+      {
+        "key": "b",
+        "text": "0.001 - 1 μF"
+      },
+      {
+        "key": "c",
+        "text": "0.001 - 1 pF"
+      },
+      {
+        "key": "d",
+        "text": "0.001 - 1 nF"
+      }
+    ],
+    "correctOption": "d"
+  },
+  {
+    "id": "technical-086",
+    "number": 86,
+    "category": "technical",
+    "prompt": "5 Khz’lik bir giriş verilen frekans çoğaltıcıdan 60 Khz’lik bir çıkış istenirse, aşağıdaki katlardan hangisine ihtiyaç duyulur?",
+    "options": [
+      {
+        "key": "a",
+        "text": "2 frekans ikileyici ve 1 üçleyici"
+      },
+      {
+        "key": "b",
+        "text": "2 frekans dörtleyici"
+      },
+      {
+        "key": "c",
+        "text": "1 frekans dörtleyici ve 1 ikileyici"
+      },
+      {
+        "key": "d",
+        "text": "1 frekans dörtleyici"
+      }
+    ],
+    "correctOption": "a"
+  },
+  {
+    "id": "technical-087",
+    "number": 87,
+    "category": "technical",
+    "prompt": "İyonosferde, yaz aylarında en düşük iyonizasyon derecesine sahip tabaka aşağıdakilerden hangisidir?",
+    "options": [
+      {
+        "key": "a",
+        "text": "F₂ tabakası"
+      },
+      {
+        "key": "b",
+        "text": "F₁ tabakası"
+      },
+      {
+        "key": "c",
+        "text": "E tabakası"
+      },
+      {
+        "key": "d",
+        "text": "D tabakası"
+      }
+    ],
+    "correctOption": "d"
+  },
+  {
+    "id": "technical-088",
+    "number": 88,
+    "category": "technical",
+    "prompt": "Şekildeki devrede r ve R bilinmeyen dirençlerdir. A ampermetresinin sıfır göstermesi için R’nin değeri ne olmalıdır?",
+    "options": [
+      {
+        "key": "a",
+        "text": "3 ohm"
+      },
+      {
+        "key": "b",
+        "text": "32 ohm"
+      },
+      {
+        "key": "c",
+        "text": "6 ohm"
+      },
+      {
+        "key": "d",
+        "text": "2,5 ohm"
+      }
+    ],
+    "correctOption": "b",
+    "image": "/diagrams/tech-q088.png"
+  },
+  {
+    "id": "technical-089",
+    "number": 89,
+    "category": "technical",
+    "prompt": "Şekilde görülen devrede C1 / C2 = 1 / 2 ve Ceş = 9 / 10 μF olduğuna göre, C1 ve C2'yi bulunuz.",
+    "options": [
+      {
+        "key": "a",
+        "text": "4 ve 8 μF"
+      },
+      {
+        "key": "b",
+        "text": "3 ve 6 μF"
+      },
+      {
+        "key": "c",
+        "text": "1 ve 2 μF"
+      },
+      {
+        "key": "d",
+        "text": "6 ve 12 μF"
+      }
+    ],
+    "correctOption": "b",
+    "image": "/diagrams/tech-q089.png"
+  },
+  {
+    "id": "technical-090",
+    "number": 90,
+    "category": "technical",
+    "prompt": "Şekilde görülen değişken direncin (R) değeri kaça ayarlanmalıdır ki 5 ohm’luk dirençteki güç 20 Watt olsun?",
+    "options": [
+      {
+        "key": "a",
+        "text": "16 ohm"
+      },
+      {
+        "key": "b",
+        "text": "10 ohm"
+      },
+      {
+        "key": "c",
+        "text": "20 ohm"
+      },
+      {
+        "key": "d",
+        "text": "32 ohm"
+      }
+    ],
+    "correctOption": "a",
+    "image": "/diagrams/tech-q090.png"
+  },
+  {
+    "id": "technical-091",
+    "number": 91,
+    "category": "technical",
+    "prompt": "Hangi tip antenler dörtlü, kısa dalga ve çanaktır?",
+    "options": [
+      {
+        "key": "a",
+        "text": "1985’ten sonra icat edilen antenler"
+      },
+      {
+        "key": "b",
+        "text": "Döngü antenler"
+      },
+      {
+        "key": "c",
+        "text": "Yönlü veya yönlendirilmiş antenler"
+      },
+      {
+        "key": "d",
+        "text": "Amatör telsiz istasyonları için izin verilmeyen antenler"
+      }
+    ],
+    "correctOption": "c"
+  },
+  {
+    "id": "technical-092",
+    "number": 92,
+    "category": "technical",
+    "prompt": "VHF II bandında (88-108 Mhz) yayın yapabilmek veya dinlemek için kullanılacak olan bir dipol antenin fiziki uzunluğu nedir? ( f= 98 Mhz alınız)",
+    "options": [
+      {
+        "key": "a",
+        "text": "145,4 cm"
+      },
+      {
+        "key": "b",
+        "text": "160,9 cm"
+      },
+      {
+        "key": "c",
+        "text": "170,9 cm"
+      },
+      {
+        "key": "d",
+        "text": "106,9 cm"
+      }
+    ],
+    "correctOption": "a"
+  },
+  {
+    "id": "technical-093",
+    "number": 93,
+    "category": "technical",
+    "prompt": "Taşıyıcı frekansı 7 Mhz olan bir AM istasyon yayınında ses frekansının 7 Khz olması durumunda, yan bant frekanslarının değerlerini hesaplayınız?",
+    "options": [
+      {
+        "key": "a",
+        "text": "7207 – 7193 Khz"
+      },
+      {
+        "key": "b",
+        "text": "7707 – 7693 Khz"
+      },
+      {
+        "key": "c",
+        "text": "7507 – 7493 Khz"
+      },
+      {
+        "key": "d",
+        "text": "7007 – 6993 Khz"
+      }
+    ],
+    "correctOption": "d"
+  },
+  {
+    "id": "technical-094",
+    "number": 94,
+    "category": "technical",
+    "prompt": "3000 Khz üzerinden yayın yapan bir istasyon, ara frekansı 350 Khz olan bir alıcıda hayal olarak duyulmaktadır. Dinlenmesi istenen istasyonunun frekansı aşağıdakilerden hangisidir?",
+    "options": [
+      {
+        "key": "a",
+        "text": "3450 Khz"
+      },
+      {
+        "key": "b",
+        "text": "3700 Khz"
+      },
+      {
+        "key": "c",
+        "text": "2300 Khz"
+      },
+      {
+        "key": "d",
+        "text": "3350 Khz"
+      }
+    ],
+    "correctOption": "c"
+  },
+  {
+    "id": "technical-095",
+    "number": 95,
+    "category": "technical",
+    "prompt": "Bir telsiz alıcısının seçiciliği:",
+    "options": [
+      {
+        "key": "a",
+        "text": "Ayarlandığı frekansın dışındaki frekanslarda alış kabiliyetidir."
+      },
+      {
+        "key": "b",
+        "text": "Ayarlandığı frekansın dışındaki frekansları almama kabiliyetidir."
+      },
+      {
+        "key": "c",
+        "text": "Isıya karşı duyarlılığıdır."
+      },
+      {
+        "key": "d",
+        "text": "Çarpmaya karşı duyarlılığıdır."
+      }
+    ],
+    "correctOption": "b"
+  },
+  {
+    "id": "technical-096",
+    "number": 96,
+    "category": "technical",
+    "prompt": "SSB verici blok şemasında X ile işaretli kat aşağıdakilerden hangisidir?",
+    "options": [
+      {
+        "key": "a",
+        "text": "Dengeli modülatör"
+      },
+      {
+        "key": "b",
+        "text": "Kenar band filitre"
+      },
+      {
+        "key": "c",
+        "text": "Taşıyıcı dalga osilatörü"
+      },
+      {
+        "key": "d",
+        "text": "Konvertör"
+      }
+    ],
+    "correctOption": "a",
+    "image": "/diagrams/tech-q096.png"
+  },
+  {
+    "id": "technical-097",
+    "number": 97,
+    "category": "technical",
+    "prompt": "Bir paralel rezonans devresinde rezonans halinde devreden geçen toplam akım:",
+    "options": [
+      {
+        "key": "a",
+        "text": "Minimum’dur"
+      },
+      {
+        "key": "b",
+        "text": "Maksimum’dur"
+      },
+      {
+        "key": "c",
+        "text": "Endüktif’tir"
+      },
+      {
+        "key": "d",
+        "text": "Kapasitif’tir"
+      }
+    ],
+    "correctOption": "a",
+    "image": "/diagrams/tech-q097.png"
+  },
+  {
+    "id": "technical-098",
+    "number": 98,
+    "category": "technical",
+    "prompt": "50 Ohm’luk bir yük direnci, devamlı dalga vericisinin çıkışına bağlanmıştır. Aşağıdaki şekilde görüldüğü gibi devredeki ampermetre 1,2 A okunduğuna göre göndermecin çıkış gücü kaç Watt’tır?",
+    "options": [
+      {
+        "key": "a",
+        "text": "60 W"
+      },
+      {
+        "key": "b",
+        "text": "42 W"
+      },
+      {
+        "key": "c",
+        "text": "72 W"
+      },
+      {
+        "key": "d",
+        "text": "50 W"
+      }
+    ],
+    "correctOption": "c",
+    "image": "/diagrams/tech-q098.png"
+  },
+  {
+    "id": "technical-099",
+    "number": 99,
+    "category": "technical",
+    "prompt": "Aşağıdaki devrede toplam akım I kaç amperdir?",
+    "options": [
+      {
+        "key": "a",
+        "text": "1 A"
+      },
+      {
+        "key": "b",
+        "text": "1,5 A"
+      },
+      {
+        "key": "c",
+        "text": "3 A"
+      },
+      {
+        "key": "d",
+        "text": "4 A"
+      }
+    ],
+    "correctOption": "c",
+    "image": "/diagrams/tech-q099.png"
+  },
+  {
+    "id": "technical-100",
+    "number": 100,
+    "category": "technical",
+    "prompt": "Bir SWR ölçerdeki hangi değer, anten ve besleme hattı arasında mükemmel bir empedans uyumunu gösterir?",
+    "options": [
+      {
+        "key": "a",
+        "text": "1’e 2"
+      },
+      {
+        "key": "b",
+        "text": "3’e 1"
+      },
+      {
+        "key": "c",
+        "text": "1’e 1"
+      },
+      {
+        "key": "d",
+        "text": "1’e 10"
+      }
+    ],
+    "correctOption": "c"
+  },
+  {
+    "id": "technical-101",
+    "number": 101,
+    "category": "technical",
+    "prompt": "Gündüz ve gece HF bandında çalışırken frekans seçiminde genel olarak aşağıdakilerden hangisine uyulur?",
+    "options": [
+      {
+        "key": "a",
+        "text": "Gece alçak, gündüz yüksek frekans kullanılır"
+      },
+      {
+        "key": "b",
+        "text": "Gece yüksek, gündüz alçak frekans kullanılır"
+      },
+      {
+        "key": "c",
+        "text": "Gece, gündüz frekansının yarısı kullanılır"
+      },
+      {
+        "key": "d",
+        "text": "Gündüz, gece frekansının yarısı kullanılır"
+      }
+    ],
+    "correctOption": "a"
+  },
+  {
+    "id": "technical-102",
+    "number": 102,
+    "category": "technical",
+    "prompt": "Taşıyıcı dalganın frekansı bir ses frekans sinyalinin genliğine bağlı olarak değişirse bu modülasyon:",
+    "options": [
+      {
+        "key": "a",
+        "text": "Genlik modülasyonudur"
+      },
+      {
+        "key": "b",
+        "text": "Frekans modülasyonudur"
+      },
+      {
+        "key": "c",
+        "text": "Pals modülasyonudur"
+      },
+      {
+        "key": "d",
+        "text": "Diversite modülasyonudur"
+      }
+    ],
+    "correctOption": "b"
+  },
+  {
+    "id": "technical-103",
+    "number": 103,
+    "category": "technical",
+    "prompt": "Aşağıda verilen çıkış akımı hangi yükselteçlere aittir?",
+    "options": [
+      {
+        "key": "a",
+        "text": "(I) A sınıfı (II) B sınıfı (III) AB sınıfı (IV) C sınıfı"
+      },
+      {
+        "key": "b",
+        "text": "(I) A sınıfı (II) AB sınıfı (III) B sınıfı (IV) C sınıfı"
+      },
+      {
+        "key": "c",
+        "text": "(I) C sınıfı (II) AB sınıfı (III) B sınıfı (IV) A sınıfı"
+      },
+      {
+        "key": "d",
+        "text": "(I) A sınıfı (II) C sınıfı (III) B sınıfı (IV) AB sınıfı"
+      }
+    ],
+    "correctOption": "a",
+    "image": "/diagrams/tech-q103.png"
+  },
+  {
+    "id": "technical-104",
+    "number": 104,
+    "category": "technical",
+    "prompt": "Üç elemanlı Yagi anteninde bulunan elemanların, en uzundan en kısaya göre sıralanış şekli aşağıdakilerden hangisidir?",
+    "options": [
+      {
+        "key": "a",
+        "text": "Yansıtıcı, Dipol, Yönlendirici"
+      },
+      {
+        "key": "b",
+        "text": "Dipol, Yansıtıcı, Yönlendirici"
+      },
+      {
+        "key": "c",
+        "text": "Yönlendirici, Dipol, Yansıtıcı"
+      },
+      {
+        "key": "d",
+        "text": "Yansıtıcı, Yönlendirici, Dipol"
+      }
+    ],
+    "correctOption": "a"
+  },
+  {
+    "id": "technical-105",
+    "number": 105,
+    "category": "technical",
+    "prompt": "Aşağıdaki şekli verilmiş genlik bindiriminin modülasyon endeksi kaçtır?",
+    "options": [
+      {
+        "key": "a",
+        "text": "2"
+      },
+      {
+        "key": "b",
+        "text": "1"
+      },
+      {
+        "key": "c",
+        "text": "0.5"
+      },
+      {
+        "key": "d",
+        "text": "1.75"
+      }
+    ],
+    "correctOption": "c",
+    "image": "/diagrams/tech-q105.png"
+  },
+  {
+    "id": "technical-106",
+    "number": 106,
+    "category": "technical",
+    "prompt": "R ohm’luk bir direnç üzerine frekans modülasyonunun oluşturacağı güç hangi formülle ifade edilir? ( Ac taşıyıcı genliği)",
+    "options": [
+      {
+        "key": "a",
+        "text": "(Ac)² / 2R"
+      },
+      {
+        "key": "b",
+        "text": "(Ac)² / 4R"
+      },
+      {
+        "key": "c",
+        "text": "Ac / 2R²"
+      },
+      {
+        "key": "d",
+        "text": "Ac(rms) / R"
+      }
+    ],
+    "correctOption": "a"
+  },
+  {
+    "id": "technical-107",
+    "number": 107,
+    "category": "technical",
+    "prompt": "Aşağıdakilerden hangisi doğrudur?",
+    "options": [
+      {
+        "key": "a",
+        "text": "FM’de taşıyıcı frekans modüle eden sinyalin frekansından büyüktür"
+      },
+      {
+        "key": "b",
+        "text": "FM’de çıkış katı lineer olmalıdır"
+      },
+      {
+        "key": "c",
+        "text": "Modüle eden sinyalin genliğine göre taşıyıcı frekansı değişiyorsa genlik modülasyonudur"
+      },
+      {
+        "key": "d",
+        "text": "FM’de modüle eden sinyalin frekansı taşıyıcı frekansından büyük olmak zorundadır"
+      }
+    ],
+    "correctOption": "a"
+  },
+  {
+    "id": "technical-108",
+    "number": 108,
+    "category": "technical",
+    "prompt": "0.2 H endüktansa sahip olan bir şok bobininin 100 Hz’deki reaktansı yaklaşık olarak kaçtır?",
+    "options": [
+      {
+        "key": "a",
+        "text": "1.250 ohm"
+      },
+      {
+        "key": "b",
+        "text": "400 ohm"
+      },
+      {
+        "key": "c",
+        "text": "125 ohm"
+      },
+      {
+        "key": "d",
+        "text": "40 ohm"
+      }
+    ],
+    "correctOption": "c"
+  },
+  {
+    "id": "technical-109",
+    "number": 109,
+    "category": "technical",
+    "prompt": "Aşağıdaki devrede AC kazancı arttırmak için ne yapmalıdır?",
+    "options": [
+      {
+        "key": "a",
+        "text": "Rc’nin değerini azaltmak"
+      },
+      {
+        "key": "b",
+        "text": "Re’nin değerini arttırmak"
+      },
+      {
+        "key": "c",
+        "text": "Rc’ye paralel bir kapasite bağlamak"
+      },
+      {
+        "key": "d",
+        "text": "Re’ye paralel bir kapasite bağlamak"
+      }
+    ],
+    "correctOption": "d",
+    "image": "/diagrams/tech-q109.png"
+  },
+  {
+    "id": "technical-110",
+    "number": 110,
+    "category": "technical",
+    "prompt": "0.1 H’lik bir bobinin tel direnci 10 ohm’dur. 50 Hz’de bu bobinin eşdeğer empedansı nedir?",
+    "options": [
+      {
+        "key": "a",
+        "text": "32.97 ohm"
+      },
+      {
+        "key": "b",
+        "text": "3297 ohm"
+      },
+      {
+        "key": "c",
+        "text": "1000 ohm"
+      },
+      {
+        "key": "d",
+        "text": "10 ohm"
+      }
+    ],
+    "correctOption": "a"
+  },
+  {
+    "id": "technical-111",
+    "number": 111,
+    "category": "technical",
+    "prompt": "Dengeli modülatör çıkışında: (SSB vericide)",
+    "options": [
+      {
+        "key": "a",
+        "text": "Tam taşıyıcı ve iki yan band vardır"
+      },
+      {
+        "key": "b",
+        "text": "Tam taşıyıcı ve tek yan band vardır"
+      },
+      {
+        "key": "c",
+        "text": "Bastırılmış taşıyıcı ve iki yan band vardır"
+      },
+      {
+        "key": "d",
+        "text": "Taşıyıcı yoktur ve tek yan band vardır"
+      }
+    ],
+    "correctOption": "c"
+  },
+  {
+    "id": "technical-112",
+    "number": 112,
+    "category": "technical",
+    "prompt": "Şekilde λ/2 uzunluğunda bir katlanmış dipol görünmektedir. Çubuk çapı her yerde aynı olduğuna göre, A ve B uçlarından görünen empedans nedir?",
+    "options": [
+      {
+        "key": "a",
+        "text": "75 ohm"
+      },
+      {
+        "key": "b",
+        "text": "50 ohm"
+      },
+      {
+        "key": "c",
+        "text": "600 ohm"
+      },
+      {
+        "key": "d",
+        "text": "300 ohm"
+      }
+    ],
+    "correctOption": "d",
+    "image": "/diagrams/tech-q112.png"
+  },
+  {
+    "id": "technical-113",
+    "number": 113,
+    "category": "technical",
+    "prompt": "Şekildeki devreden geçen akım kaç Amperdir?",
+    "options": [
+      {
+        "key": "a",
+        "text": "0,50 A"
+      },
+      {
+        "key": "b",
+        "text": "0,75 A"
+      },
+      {
+        "key": "c",
+        "text": "0,25 A"
+      },
+      {
+        "key": "d",
+        "text": "1,25 A"
+      }
+    ],
+    "correctOption": "c",
+    "image": "/diagrams/tech-q113.png"
+  },
+  {
+    "id": "technical-114",
+    "number": 114,
+    "category": "technical",
+    "prompt": "Şekilde görülen devre elemanı aşağıdakilerden hangisidir?",
+    "options": [
+      {
+        "key": "a",
+        "text": "Zener diyot"
+      },
+      {
+        "key": "b",
+        "text": "Triyak"
+      },
+      {
+        "key": "c",
+        "text": "Tünel diyot"
+      },
+      {
+        "key": "d",
+        "text": "Kapasitif diyot"
+      }
+    ],
+    "correctOption": "b",
+    "image": "/diagrams/tech-q114.png"
+  },
+  {
+    "id": "technical-115",
+    "number": 115,
+    "category": "technical",
+    "prompt": "Aşağıdakilerden hangisi merkez beslemeli yarım dalga dipol antendeki gerilim ve akım diyagramıdır?",
+    "options": [
+      {
+        "key": "a",
+        "text": "",
+        "image": "/diagrams/tech-q115-a.png"
+      },
+      {
+        "key": "b",
+        "text": "",
+        "image": "/diagrams/tech-q115-b.png"
+      },
+      {
+        "key": "c",
+        "text": "",
+        "image": "/diagrams/tech-q115-c.png"
+      },
+      {
+        "key": "d",
+        "text": "",
+        "image": "/diagrams/tech-q115-d.png"
+      }
+    ],
+    "correctOption": "c"
+  },
+  {
+    "id": "technical-116",
+    "number": 116,
+    "category": "technical",
+    "prompt": "Şekildeki devrede her birinin iç direnci 1ohm ve emk’sı 6 volt olan özdeş üreteçler bulunmaktadır. Devrede 15 ohm’luk dirençten geçen akım şiddeti kaç amperdir?",
+    "options": [
+      {
+        "key": "a",
+        "text": "1 A"
+      },
+      {
+        "key": "b",
+        "text": "2 A"
+      },
+      {
+        "key": "c",
+        "text": "3 A"
+      },
+      {
+        "key": "d",
+        "text": "4 A"
+      }
+    ],
+    "correctOption": "c",
+    "image": "/diagrams/tech-q116.png"
+  },
+  {
+    "id": "technical-117",
+    "number": 117,
+    "category": "technical",
+    "prompt": "Radyo ufku ne demektir?",
+    "options": [
+      {
+        "key": "a",
+        "text": "İki nokta arasındaki radyo sinyallerinin yerin eğimi tarafından bloklandığı nokta"
+      },
+      {
+        "key": "b",
+        "text": "Yerden yatay olarak monte edilmiş antene kadar olan mesafe"
+      },
+      {
+        "key": "c",
+        "text": "Anten kulenizin tabanında dururken görebileceğiniz en uzak nokta"
+      },
+      {
+        "key": "d",
+        "text": "Yer yüzeyinde iki nokta arasındaki en kısa mesafe"
+      }
+    ],
+    "correctOption": "a"
+  },
+  {
+    "id": "technical-118",
+    "number": 118,
+    "category": "technical",
+    "prompt": "15 pf’lık kondansatör ile oluşturulan seri rezonans devresinde frekans 28.2 Mhz’e ayarlanmıştır. L sabit olmak üzere rezonans frekansını 14.100 Mhz’e indirmek için mevcut kondansatöre kaç pf’lık kondansatör, ne şekilde bağlanmalıdır?",
+    "options": [
+      {
+        "key": "a",
+        "text": "45 pf, seri"
+      },
+      {
+        "key": "b",
+        "text": "45 pf, paralel"
+      },
+      {
+        "key": "c",
+        "text": "60 pf, seri"
+      },
+      {
+        "key": "d",
+        "text": "60 pf, paralel"
+      }
+    ],
+    "correctOption": "b"
+  },
+  {
+    "id": "technical-119",
+    "number": 119,
+    "category": "technical",
+    "prompt": "λ dalga boyu uzunluğunun metre değeri, f frekansının Hertz değeri ise, bir radyo dalgasının dalga boyu uzunluğunu veren formül aşağıdakilerden hangisidir?",
+    "options": [
+      {
+        "key": "a",
+        "text": "3×10⁶ / f"
+      },
+      {
+        "key": "b",
+        "text": "3×10⁸ / f"
+      },
+      {
+        "key": "c",
+        "text": "3×10¹⁰ / f"
+      },
+      {
+        "key": "d",
+        "text": "3×10⁵ / f"
+      }
+    ],
+    "correctOption": "b"
+  },
+  {
+    "id": "technical-120",
+    "number": 120,
+    "category": "technical",
+    "prompt": "λ /2 dipol antenin fiziksel boyu, hesaplanan elektriksel dalga boyundan yaklaşık % 5 daha küçüktür. Bunun sebebi aşağıdakilerden hangisidir?",
+    "options": [
+      {
+        "key": "a",
+        "text": "Uzayı yüksek dielektrik sabitindendir."
+      },
+      {
+        "key": "b",
+        "text": "Antenin empedansının rezistif olması içindir."
+      },
+      {
+        "key": "c",
+        "text": "Atmosferin oksijen içermesindendir."
+      },
+      {
+        "key": "d",
+        "text": "Hattaki yayınım hızı uzaydaki yayınım hızından düşüktür."
+      }
+    ],
+    "correctOption": "b"
+  },
+  {
+    "id": "technical-121",
+    "number": 121,
+    "category": "technical",
+    "prompt": "Merkezden beslemeli yarım dalga dipol antenin empedansı kaç Ω’dur?",
+    "options": [
+      {
+        "key": "a",
+        "text": "37 Ω"
+      },
+      {
+        "key": "b",
+        "text": "50 Ω"
+      },
+      {
+        "key": "c",
+        "text": "73 Ω"
+      },
+      {
+        "key": "d",
+        "text": "300 Ω"
+      }
+    ],
+    "correctOption": "c"
+  },
+  {
+    "id": "technical-122",
+    "number": 122,
+    "category": "technical",
+    "prompt": "Şekildeki devrede 4 Ω’luk direncinin uçlarındaki gerilim kaç volt’tur?",
+    "options": [
+      {
+        "key": "a",
+        "text": "50 V"
+      },
+      {
+        "key": "b",
+        "text": "60 V"
+      },
+      {
+        "key": "c",
+        "text": "70 V"
+      },
+      {
+        "key": "d",
+        "text": "80 V"
+      }
+    ],
+    "correctOption": "a",
+    "image": "/diagrams/tech-q122.png"
+  },
+  {
+    "id": "technical-123",
+    "number": 123,
+    "category": "technical",
+    "prompt": "Bir vericinin çıkış gücü 100 Watt’tır. Bu vericiye; kazancı 11 dB olan bir anten, 1dB kaybı olan koaksiyel kablo ile bağlandığında anten çıkış gücü (ERP) kaç watt’tır?",
+    "options": [
+      {
+        "key": "a",
+        "text": "11 W"
+      },
+      {
+        "key": "b",
+        "text": "1,1 W"
+      },
+      {
+        "key": "c",
+        "text": "1000 W"
+      },
+      {
+        "key": "d",
+        "text": "2000 W"
+      }
+    ],
+    "correctOption": "c"
+  },
+  {
+    "id": "technical-124",
+    "number": 124,
+    "category": "technical",
+    "prompt": "Şekildeki devre aşağıdakilerden hangisidir?",
+    "options": [
+      {
+        "key": "a",
+        "text": "Elektrostatik akort devresi"
+      },
+      {
+        "key": "b",
+        "text": "Kapasitif akort devresi"
+      },
+      {
+        "key": "c",
+        "text": "Magnetik kuplajlı akort devresi"
+      },
+      {
+        "key": "d",
+        "text": "Rezistif akort devresi"
+      }
+    ],
+    "correctOption": "c",
+    "image": "/diagrams/tech-q124.png"
+  },
+  {
+    "id": "technical-125",
+    "number": 125,
+    "category": "technical",
+    "prompt": "Şekildeki devre aşağıdakilerden hangisidir?",
+    "options": [
+      {
+        "key": "a",
+        "text": "Ses amplifikatör devresi"
+      },
+      {
+        "key": "b",
+        "text": "RF amplifikatör devresi"
+      },
+      {
+        "key": "c",
+        "text": "Bir mikser devresidir"
+      },
+      {
+        "key": "d",
+        "text": "BFO devresidir"
+      }
+    ],
+    "correctOption": "a",
+    "image": "/diagrams/tech-q125.png"
+  },
+  {
+    "id": "technical-126",
+    "number": 126,
+    "category": "technical",
+    "prompt": "Yukarıdaki semboller ile gösterilen transistörlerin sırası ile dizilimi aşağıdakilerden hangisidir?",
+    "options": [
+      {
+        "key": "a",
+        "text": "PNP, NPN, FET, MOSFET"
+      },
+      {
+        "key": "b",
+        "text": "NPN, PNP, FET, MOSFET"
+      },
+      {
+        "key": "c",
+        "text": "NPN, PNP, MOSFET, FET"
+      },
+      {
+        "key": "d",
+        "text": "NPN, FET, MOSFET, PNP"
+      }
+    ],
+    "correctOption": "b",
+    "image": "/diagrams/tech-q126.png"
+  },
+  {
+    "id": "technical-127",
+    "number": 127,
+    "category": "technical",
+    "prompt": "VHF ve UHF radyo sinyalleri hangi tür radyasyondur?",
+    "options": [
+      {
+        "key": "a",
+        "text": "Gama radyasyonu"
+      },
+      {
+        "key": "b",
+        "text": "İyonlaştırıcı radyasyon"
+      },
+      {
+        "key": "c",
+        "text": "Alfa radyasyonu"
+      },
+      {
+        "key": "d",
+        "text": "İyonlaştırıcı olmayan radyasyon"
+      }
+    ],
+    "correctOption": "d"
+  },
+  {
+    "id": "technical-128",
+    "number": 128,
+    "category": "technical",
+    "prompt": "Siz iletim yapıyorken birisi kaza ile anteninize dokunursa ne olabilir?",
+    "options": [
+      {
+        "key": "a",
+        "text": "Antene dokunmak televizyon karışımına neden olabilir"
+      },
+      {
+        "key": "b",
+        "text": "Ağrılı bir RF yanık yarası alabilirler"
+      },
+      {
+        "key": "c",
+        "text": "Ne söylediğinizi duyabilirler"
+      },
+      {
+        "key": "d",
+        "text": "Hiçbiri"
+      }
+    ],
+    "correctOption": "b"
+  },
+  {
+    "id": "technical-129",
+    "number": 129,
+    "category": "technical",
+    "prompt": "Şekildeki RLC devresinin empedansını bulunuz?",
+    "options": [
+      {
+        "key": "a",
+        "text": "32 Ω"
+      },
+      {
+        "key": "b",
+        "text": "0.33 Ω"
+      },
+      {
+        "key": "c",
+        "text": "13 Ω"
+      },
+      {
+        "key": "d",
+        "text": "14 Ω"
+      }
+    ],
+    "correctOption": "c",
+    "image": "/diagrams/tech-q129.png"
+  },
+  {
+    "id": "technical-130",
+    "number": 130,
+    "category": "technical",
+    "prompt": "Gece boyunca iyonosferde kaç f tabakası bulunur?",
+    "options": [
+      {
+        "key": "a",
+        "text": "1"
+      },
+      {
+        "key": "b",
+        "text": "2"
+      },
+      {
+        "key": "c",
+        "text": "3"
+      },
+      {
+        "key": "d",
+        "text": "4"
+      }
+    ],
+    "correctOption": "a"
+  },
+  {
+    "id": "technical-131",
+    "number": 131,
+    "category": "technical",
+    "prompt": "Bir amplifikatör devresinin girişindeki sinyal değeri 500 mW, çıkışındaki sinyal değeri 50 W ise bu devrenin güç kazancı kaç dB’ dir?",
+    "options": [
+      {
+        "key": "a",
+        "text": "0,5 dB"
+      },
+      {
+        "key": "b",
+        "text": "5 dB"
+      },
+      {
+        "key": "c",
+        "text": "20 dB"
+      },
+      {
+        "key": "d",
+        "text": "100 dB"
+      }
+    ],
+    "correctOption": "c"
+  },
+  {
+    "id": "technical-132",
+    "number": 132,
+    "category": "technical",
+    "prompt": "Bir bobinin değeri 100 mH’dir. Bu bobin 220V gerilim altında 50 Hz’lik bir frekansta ne kadar Reaktans gösterir. (π=3)",
+    "options": [
+      {
+        "key": "a",
+        "text": "10 ohm"
+      },
+      {
+        "key": "b",
+        "text": "20 ohm"
+      },
+      {
+        "key": "c",
+        "text": "30 ohm"
+      },
+      {
+        "key": "d",
+        "text": "50 ohm"
+      }
+    ],
+    "correctOption": "c"
+  },
+  {
+    "id": "technical-133",
+    "number": 133,
+    "category": "technical",
+    "prompt": "Yukarıdaki şekilde görülen devre MOSFET mikser devresidir. Bu devrede L₁ve C₁’in ayarı ile aşağıdakilerden hangisi ayarlanır?",
+    "options": [
+      {
+        "key": "a",
+        "text": "RF sinyal frekansı"
+      },
+      {
+        "key": "b",
+        "text": "Ara frekansı ( IF )"
+      },
+      {
+        "key": "c",
+        "text": "Osilatör frekansı"
+      },
+      {
+        "key": "d",
+        "text": "Hayal frekansı"
+      }
+    ],
+    "correctOption": "b",
+    "image": "/diagrams/tech-q133.png"
+  },
+  {
+    "id": "technical-134",
+    "number": 134,
+    "category": "technical",
+    "prompt": "Aşağıdakilerden hangisi bir Genlik Modülasyonlu (AM) verici katlarından değildir?",
+    "options": [
+      {
+        "key": "a",
+        "text": "Osilatör katı"
+      },
+      {
+        "key": "b",
+        "text": "Modülatör katı"
+      },
+      {
+        "key": "c",
+        "text": "RF Amp. katı"
+      },
+      {
+        "key": "d",
+        "text": "Linear Amp. Katı"
+      }
+    ],
+    "correctOption": "d"
+  },
+  {
+    "id": "technical-135",
+    "number": 135,
+    "category": "technical",
+    "prompt": "Aşağıdaki şekilde görülen filtre devresi için aşağıdakilerden hangisi doğrudur?",
+    "options": [
+      {
+        "key": "a",
+        "text": "Alçak geçiren filtre"
+      },
+      {
+        "key": "b",
+        "text": "Band geçiren filtre"
+      },
+      {
+        "key": "c",
+        "text": "Yüksek geçiren filtre"
+      },
+      {
+        "key": "d",
+        "text": "Aktif filtredir"
+      }
+    ],
+    "correctOption": "c",
+    "image": "/diagrams/tech-q135.png"
+  },
+  {
+    "id": "technical-136",
+    "number": 136,
+    "category": "technical",
+    "prompt": "Zener diyodun kullanılmasının ana amacı nedir?",
+    "options": [
+      {
+        "key": "a",
+        "text": "RF deteksiyonu"
+      },
+      {
+        "key": "b",
+        "text": "Kazanç elde etme"
+      },
+      {
+        "key": "c",
+        "text": "Gürültüyü azaltma"
+      },
+      {
+        "key": "d",
+        "text": "Sabit gerilim elde etme"
+      }
+    ],
+    "correctOption": "d"
+  },
+  {
+    "id": "technical-137",
+    "number": 137,
+    "category": "technical",
+    "prompt": "Varaktör diyot ne tip diyottur?",
+    "options": [
+      {
+        "key": "a",
+        "text": "Değişken voltaj değerleri ile kapasite değerini değiştiren diyottur."
+      },
+      {
+        "key": "b",
+        "text": "Voltaj regülatör devrelerinde kullanılır."
+      },
+      {
+        "key": "c",
+        "text": "Osilatör akımı kararlığını sağlamak için kullanılır."
+      },
+      {
+        "key": "d",
+        "text": "Üç yönlü olup kontrol devrelerinde kullanılır."
+      }
+    ],
+    "correctOption": "a"
+  },
+  {
+    "id": "technical-138",
+    "number": 138,
+    "category": "technical",
+    "prompt": "Silisyumdan yapılmış bir transistör devresinde “Beyz-Emiter” gerilim değeri nedir?",
+    "options": [
+      {
+        "key": "a",
+        "text": "0.2 V"
+      },
+      {
+        "key": "b",
+        "text": "0.7 V"
+      },
+      {
+        "key": "c",
+        "text": "0.5 V"
+      },
+      {
+        "key": "d",
+        "text": "1 V"
+      }
+    ],
+    "correctOption": "b"
+  },
+  {
+    "id": "technical-139",
+    "number": 139,
+    "category": "technical",
+    "prompt": "Aşağıdakilerden hangileri transistörün elemanlarıdır? I- Emiter II- Gate III- Kollektör IV- Konnektör V- Beyz VI- Osilatör",
+    "options": [
+      {
+        "key": "a",
+        "text": "I-III-V"
+      },
+      {
+        "key": "b",
+        "text": "I-II-IV"
+      },
+      {
+        "key": "c",
+        "text": "II-VI"
+      },
+      {
+        "key": "d",
+        "text": "II-III-V"
+      }
+    ],
+    "correctOption": "a"
+  },
+  {
+    "id": "technical-140",
+    "number": 140,
+    "category": "technical",
+    "prompt": "Elektronik devrelerde “Phase Locked Loop” (PLL) devresi hangi amaçla kullanılır?",
+    "options": [
+      {
+        "key": "a",
+        "text": "Dengeli modülatör"
+      },
+      {
+        "key": "b",
+        "text": "Frekans sentezleme"
+      },
+      {
+        "key": "c",
+        "text": "Faz sınırlayıcı"
+      },
+      {
+        "key": "d",
+        "text": "Demodülatör"
+      }
+    ],
+    "correctOption": "b"
+  },
+  {
+    "id": "technical-141",
+    "number": 141,
+    "category": "technical",
+    "prompt": "Şekildeki devrede akım kazancı 10 olduğuna göre, transistörü doyuma götüren en küçük Beyz akımının değeri nedir?",
+    "options": [
+      {
+        "key": "a",
+        "text": "0.5 mA"
+      },
+      {
+        "key": "b",
+        "text": "0.05 mA"
+      },
+      {
+        "key": "c",
+        "text": "5 mA"
+      },
+      {
+        "key": "d",
+        "text": "20"
+      }
+    ],
+    "correctOption": "a",
+    "image": "/diagrams/tech-q141.png"
+  },
+  {
+    "id": "technical-142",
+    "number": 142,
+    "category": "technical",
+    "prompt": "Şekildeki devrenin çıkışındaki gerilim ve akım değeri nedir? (Diyot eşik değeri 0.5V)",
+    "options": [
+      {
+        "key": "a",
+        "text": "6 V, 5 ma"
+      },
+      {
+        "key": "b",
+        "text": "5 V, 5 ma"
+      },
+      {
+        "key": "c",
+        "text": "5 V, 1 ma"
+      },
+      {
+        "key": "d",
+        "text": "12 V, 5 ma"
+      }
+    ],
+    "correctOption": "c",
+    "image": "/diagrams/tech-q142.png"
+  },
+  {
+    "id": "technical-143",
+    "number": 143,
+    "category": "technical",
+    "prompt": "Şekildeki işlemsel amplifikatörde gerilim kazancı neye eşittir?",
+    "options": [
+      {
+        "key": "a",
+        "text": "A = R1+R2"
+      },
+      {
+        "key": "b",
+        "text": "A = R2 / R1"
+      },
+      {
+        "key": "c",
+        "text": "A = - R1 / R2"
+      },
+      {
+        "key": "d",
+        "text": "A = - R2 / R1"
+      }
+    ],
+    "correctOption": "d",
+    "image": "/diagrams/tech-q143.png"
+  },
+  {
+    "id": "technical-144",
+    "number": 144,
+    "category": "technical",
+    "prompt": "Maksimum 10 Amp. ölçebilen bir Ampermetre ile 50 Amp. akım ölçülmek isteniyor. Ampermetrenin iç direnci 20 ohm olduğuna göre yapılması gereken işlem nedir?",
+    "options": [
+      {
+        "key": "a",
+        "text": "10 Ω luk direnç seri bağlanır."
+      },
+      {
+        "key": "b",
+        "text": "10 Ω luk direnç paralel bağlanır."
+      },
+      {
+        "key": "c",
+        "text": "15 Ω luk direnç seri bağlanır."
+      },
+      {
+        "key": "d",
+        "text": "5 Ω luk direnç paralel bağlanır."
+      }
+    ],
+    "correctOption": "d"
+  },
+  {
+    "id": "technical-145",
+    "number": 145,
+    "category": "technical",
+    "prompt": "Ara frekans (IF) değeri 10.5Mhz olan bir süperheterodin alıcı 20-27 Mhz bandında çalışmaktadır. Bu cihazın osilatör frekans aralığı nedir?",
+    "options": [
+      {
+        "key": "a",
+        "text": "30.5 – 37.5 Mhz"
+      },
+      {
+        "key": "b",
+        "text": "20.5 – 27.5 Mhz"
+      },
+      {
+        "key": "c",
+        "text": "41 – 48 Mhz"
+      },
+      {
+        "key": "d",
+        "text": "20 – 27 Mhz"
+      }
+    ],
+    "correctOption": "a"
+  },
+  {
+    "id": "technical-146",
+    "number": 146,
+    "category": "technical",
+    "prompt": "Kapasitif diyotların kapasite değeri hangi parametreye göre değişir?",
+    "options": [
+      {
+        "key": "a",
+        "text": "Gerilim"
+      },
+      {
+        "key": "b",
+        "text": "Akım"
+      },
+      {
+        "key": "c",
+        "text": "Frekans"
+      },
+      {
+        "key": "d",
+        "text": "Güç"
+      }
+    ],
+    "correctOption": "a"
+  },
+  {
+    "id": "technical-147",
+    "number": 147,
+    "category": "technical",
+    "prompt": "Bir radyo dalgasının dalga boyunun frekansı ile nasıl bir ilişkisi vardır?",
+    "options": [
+      {
+        "key": "a",
+        "text": "Frekans arttıkça dalga boyu uzar"
+      },
+      {
+        "key": "b",
+        "text": "Frekans arttıkça dalga boyu kısalır"
+      },
+      {
+        "key": "c",
+        "text": "Frekans ile dalga boyu arasında ilişki yoktur"
+      },
+      {
+        "key": "d",
+        "text": "Dalga boyu, sinyalin bant genişliğine bağlıdır"
+      }
+    ],
+    "correctOption": "b"
+  },
+  {
+    "id": "technical-148",
+    "number": 148,
+    "category": "technical",
+    "prompt": "Frekansı metre olarak dalga boyuna çeviren formül aşağıdakilerden hangisidir?",
+    "options": [
+      {
+        "key": "a",
+        "text": "Metre olarak dalga boyu, 300’le çarpılmış Hertz birimindeki frekansa eşittir"
+      },
+      {
+        "key": "b",
+        "text": "Metre olarak dalga boyu, Hertz birimindeki frekansın 300’e bölünmesine eşittir"
+      },
+      {
+        "key": "c",
+        "text": "Metre olarak dalga boyu, Megahertz birimindeki frekansın 300’e bölünmesine eşittir"
+      },
+      {
+        "key": "d",
+        "text": "Metre olarak dalga boyu, 300’ün Megahertz birimindeki frekansa bölünmesine eşittir"
+      }
+    ],
+    "correctOption": "d"
+  },
+  {
+    "id": "technical-149",
+    "number": 149,
+    "category": "technical",
+    "prompt": "Alternatif bir akımı, düşük voltajlı doğru bir akıma dönüştürmek için hangi cihaz kullanılır?",
+    "options": [
+      {
+        "key": "a",
+        "text": "İnverter"
+      },
+      {
+        "key": "b",
+        "text": "Kompresör"
+      },
+      {
+        "key": "c",
+        "text": "Güç kaynağı"
+      },
+      {
+        "key": "d",
+        "text": "Demodulator"
+      }
+    ],
+    "correctOption": "c"
+  },
+  {
+    "id": "technical-150",
+    "number": 150,
+    "category": "technical",
+    "prompt": "Her bataryanın aynı fiziksel büyüklüğe sahip olduğunu farz ederek, bir el telsizi ile birlikte kullanıldığında aşağıda listelenmiş batarya tiplerinden hangisi en uzun ömrü sağlar?",
+    "options": [
+      {
+        "key": "a",
+        "text": "Kurşun - asit"
+      },
+      {
+        "key": "b",
+        "text": "Alkalin"
+      },
+      {
+        "key": "c",
+        "text": "Nikel-kadmiyum"
+      },
+      {
+        "key": "d",
+        "text": "Lityum-iyon"
+      }
+    ],
+    "correctOption": "d"
+  },
+  {
+    "id": "technical-151",
+    "number": 151,
+    "category": "technical",
+    "prompt": "Bir bataryadan mümkün olan en fazla enerjiyi elde etmenin en iyi yolu aşağıdakilerden hangisidir?",
+    "options": [
+      {
+        "key": "a",
+        "text": "Bataryadan mümkün olan en hızlı biçimde akım çekmek"
+      },
+      {
+        "key": "b",
+        "text": "Bataryadan gereken en düşük oranda akım çekmek"
+      },
+      {
+        "key": "c",
+        "text": "Batarya ½ şarj seviyesine ulaştığında, kutupları değiştirmek"
+      },
+      {
+        "key": "d",
+        "text": "Bataryayı mümkün olduğunca sık şarj etmek"
+      }
+    ],
+    "correctOption": "b"
+  },
+  {
+    "id": "technical-152",
+    "number": 152,
+    "category": "technical",
+    "prompt": "Aşağıdaki ölçme birimlerinden hangisi RF radyasyonuna maruz kalmayı ölçmek için kullanılır?",
+    "options": [
+      {
+        "key": "a",
+        "text": "Santimetre kare başına milivatt"
+      },
+      {
+        "key": "b",
+        "text": "Metre kare başına megaohm"
+      },
+      {
+        "key": "c",
+        "text": "Foot (ayak) başına mikrofarad"
+      },
+      {
+        "key": "d",
+        "text": "Saniye başına megahertz"
+      }
+    ],
+    "correctOption": "a"
+  },
+  {
+    "id": "technical-153",
+    "number": 153,
+    "category": "technical",
+    "prompt": "2 ohm’ luk bir rezistansın içinden 0.5 amperlik bir akım geçerse, voltaj değeri ne olur?",
+    "options": [
+      {
+        "key": "a",
+        "text": "1 volt"
+      },
+      {
+        "key": "b",
+        "text": "0.25 volt"
+      },
+      {
+        "key": "c",
+        "text": "2.5 volt"
+      },
+      {
+        "key": "d",
+        "text": "1.5 volt"
+      }
+    ],
+    "correctOption": "a"
+  },
+  {
+    "id": "technical-154",
+    "number": 154,
+    "category": "technical",
+    "prompt": "10 ohm’ luk bir rezistansın içinden 2 amperlik bir akım geçerse, voltaj değeri ne olur?",
+    "options": [
+      {
+        "key": "a",
+        "text": "20 volt"
+      },
+      {
+        "key": "b",
+        "text": "0.2 volt"
+      },
+      {
+        "key": "c",
+        "text": "12 volt"
+      },
+      {
+        "key": "d",
+        "text": "8 volt"
+      }
+    ],
+    "correctOption": "a"
+  },
+  {
+    "id": "technical-155",
+    "number": 155,
+    "category": "technical",
+    "prompt": "100 ohm’ luk bir rezistansın uçlarındaki gerilim 200 V olduğuna göre, rezistansın içinden geçen akım nedir?",
+    "options": [
+      {
+        "key": "a",
+        "text": "20.000 amper"
+      },
+      {
+        "key": "b",
+        "text": "0.5 amper"
+      },
+      {
+        "key": "c",
+        "text": "2 amper"
+      },
+      {
+        "key": "d",
+        "text": "100 amper"
+      }
+    ],
+    "correctOption": "c"
+  },
+  {
+    "id": "technical-156",
+    "number": 156,
+    "category": "technical",
+    "prompt": "24 ohm’ luk bir rezistansın uçlarındaki gerilim 240 V olduğuna göre, rezistansın içinden geçen akım nedir?",
+    "options": [
+      {
+        "key": "a",
+        "text": "24.000 amper"
+      },
+      {
+        "key": "b",
+        "text": "0.1 amper"
+      },
+      {
+        "key": "c",
+        "text": "10 amper"
+      },
+      {
+        "key": "d",
+        "text": "216 amper"
+      }
+    ],
+    "correctOption": "c"
+  },
+  {
+    "id": "technical-157",
+    "number": 157,
+    "category": "technical",
+    "prompt": "Bir DC devresindeki elektrik gücünü ölçmek için hangi formül kullanılır?",
+    "options": [
+      {
+        "key": "a",
+        "text": "Güç (P), voltajın (E) akım (I) ile çarpımına eşittir"
+      },
+      {
+        "key": "b",
+        "text": "Güç (P), voltajın (E) akıma (I) bölünmesine eşittir"
+      },
+      {
+        "key": "c",
+        "text": "Güç (P), voltajdan (E) akımın (I) çıkarılmasına eşittir"
+      },
+      {
+        "key": "d",
+        "text": "Güç (P), voltaja (E) akımın (I) eklenmesine eşittir"
+      }
+    ],
+    "correctOption": "a"
+  },
+  {
+    "id": "technical-158",
+    "number": 158,
+    "category": "technical",
+    "prompt": "13.8 DC volt’ luk bir voltaj ve 10 amperlik bir akım ne kadarlık bir güç anlamına gelir?",
+    "options": [
+      {
+        "key": "a",
+        "text": "138 watt"
+      },
+      {
+        "key": "b",
+        "text": "0.7 watt"
+      },
+      {
+        "key": "c",
+        "text": "23.8 watt"
+      },
+      {
+        "key": "d",
+        "text": "3.8 watt"
+      }
+    ],
+    "correctOption": "a"
+  },
+  {
+    "id": "technical-159",
+    "number": 159,
+    "category": "technical",
+    "prompt": "Voltajın 120 volt DC ve akımın 2.5 amper olduğu bir devrede ne kadarlık bir güç kullanılmıştır?",
+    "options": [
+      {
+        "key": "a",
+        "text": "1440 watt"
+      },
+      {
+        "key": "b",
+        "text": "300 watt"
+      },
+      {
+        "key": "c",
+        "text": "48 watt"
+      },
+      {
+        "key": "d",
+        "text": "30 watt"
+      }
+    ],
+    "correctOption": "b"
+  },
+  {
+    "id": "technical-160",
+    "number": 160,
+    "category": "technical",
+    "prompt": "Gönderim yaparken, vericiniz tarafından kaç watt çekildiğini nasıl belirlersiniz?",
+    "options": [
+      {
+        "key": "a",
+        "text": "DC voltajını ölçün ve bunu 60 Hz’e bölün"
+      },
+      {
+        "key": "b",
+        "text": "Elektrik fişindeki sigortayı, hangi büyüklükte olduğunu görmek için kontrol edin"
+      },
+      {
+        "key": "c",
+        "text": "Vericideki AC voltajını ölçün ve gönderim yaptığınızda çekilen akımla çarpın"
+      },
+      {
+        "key": "d",
+        "text": "Vericideki DC voltajını ölçün ve gönderim yaptığınızda çekilen akımla çarpın"
+      }
+    ],
+    "correctOption": "d"
+  },
+  {
+    "id": "technical-161",
+    "number": 161,
+    "category": "technical",
+    "prompt": "Kaç mili amper, 1.5 ampere eşittir?",
+    "options": [
+      {
+        "key": "a",
+        "text": "15 miliamper"
+      },
+      {
+        "key": "b",
+        "text": "150 miliamper"
+      },
+      {
+        "key": "c",
+        "text": "1500 miliamper"
+      },
+      {
+        "key": "d",
+        "text": "15000 miliamper"
+      }
+    ],
+    "correctOption": "c"
+  },
+  {
+    "id": "technical-162",
+    "number": 162,
+    "category": "technical",
+    "prompt": "1.500.000 Hertz’de salınan bir telsiz sinyalinin frekansını belirlemenin bir diğer yolu nedir?",
+    "options": [
+      {
+        "key": "a",
+        "text": "1500 Khz"
+      },
+      {
+        "key": "b",
+        "text": "1500 Mhz"
+      },
+      {
+        "key": "c",
+        "text": "15 Ghz"
+      },
+      {
+        "key": "d",
+        "text": "150 Khz"
+      }
+    ],
+    "correctOption": "a"
+  },
+  {
+    "id": "technical-163",
+    "number": 163,
+    "category": "technical",
+    "prompt": "Genel anlamıyla, duran dalga oranı (SWR) nedir?",
+    "options": [
+      {
+        "key": "a",
+        "text": "Bir gücün bir vericiyle ne kadar iyi eşleştiğinin ölçümüdür"
+      },
+      {
+        "key": "b",
+        "text": "Bir besleme hattında yüksek empedansın alçak empedansa oranıdır"
+      },
+      {
+        "key": "c",
+        "text": "Verici etkinlik oranı"
+      },
+      {
+        "key": "d",
+        "text": "İstasyon yer bağlantınızın kalitesinin bir göstergesidir"
+      }
+    ],
+    "correctOption": "a"
+  },
+  {
+    "id": "technical-164",
+    "number": 164,
+    "category": "technical",
+    "prompt": "Bir mikrovolt kaç volttur?",
+    "options": [
+      {
+        "key": "a",
+        "text": "Bir volt’un milyonda biri"
+      },
+      {
+        "key": "b",
+        "text": "1 milyon volt"
+      },
+      {
+        "key": "c",
+        "text": "1000 kilovat"
+      },
+      {
+        "key": "d",
+        "text": "Bir volt’un binde biri"
+      }
+    ],
+    "correctOption": "a"
+  },
+  {
+    "id": "technical-165",
+    "number": 165,
+    "category": "technical",
+    "prompt": "Yönlendirilmiş anten nedir?",
+    "options": [
+      {
+        "key": "a",
+        "text": "Metal profillerden yapılmış bir anten"
+      },
+      {
+        "key": "b",
+        "text": "Tüm yönlerde eşit derecede gönderen ve alan bir anten"
+      },
+      {
+        "key": "c",
+        "text": "Bir yöndeki sinyallere odaklanmış bir anten"
+      },
+      {
+        "key": "d",
+        "text": "Alınan sinyallerin fazını tersine çeviren bir anten"
+      }
+    ],
+    "correctOption": "c"
+  },
+  {
+    "id": "technical-166",
+    "number": 166,
+    "category": "technical",
+    "prompt": "Gürültülü bir bölgede, sinyalleri almanıza yardımcı olması için sıradan bir hoparlör yerine ne kullanabilirsiniz?",
+    "options": [
+      {
+        "key": "a",
+        "text": "Bir video ekranı"
+      },
+      {
+        "key": "b",
+        "text": "Bir alçak geçitli süzgeç"
+      },
+      {
+        "key": "c",
+        "text": "Bir kulaklık seti"
+      },
+      {
+        "key": "d",
+        "text": "Bir mikrofon vinci"
+      }
+    ],
+    "correctOption": "c"
+  },
+  {
+    "id": "technical-167",
+    "number": 167,
+    "category": "technical",
+    "prompt": "Haberleşme teçhizatı için ayarlı bir güç kaynağı kullanmanın sebebi nedir?",
+    "options": [
+      {
+        "key": "a",
+        "text": "Teçhizatı voltaj dalgalanmalarından korumak"
+      },
+      {
+        "key": "b",
+        "text": "Aşırı akımdan korumak"
+      },
+      {
+        "key": "c",
+        "text": "Sigorta veya devre kesicisi gücü ayarlar"
+      },
+      {
+        "key": "d",
+        "text": "Ayarlı kaynaklar daha ucuzdur"
+      }
+    ],
+    "correctOption": "a"
+  },
+  {
+    "id": "technical-168",
+    "number": 168,
+    "category": "technical",
+    "prompt": "Parazit yayınları azaltmak için filtre nereye yerleştirilmelidir?",
+    "options": [
+      {
+        "key": "a",
+        "text": "Vericiye"
+      },
+      {
+        "key": "b",
+        "text": "Alıcıya"
+      },
+      {
+        "key": "c",
+        "text": "Güç kaynağı istasyonuna"
+      },
+      {
+        "key": "d",
+        "text": "Mikrofona"
+      }
+    ],
+    "correctOption": "a"
+  },
+  {
+    "id": "technical-169",
+    "number": 169,
+    "category": "technical",
+    "prompt": "Yarım dalgalı çift kutup antenin fiziksel boyutu çalışma frekansıyla nasıl değişir?",
+    "options": [
+      {
+        "key": "a",
+        "text": "Frekans arttığında daha uzun olur"
+      },
+      {
+        "key": "b",
+        "text": "Daha fazla güç işlemek zorunda olduğundan daha büyük yapılmalıdır"
+      },
+      {
+        "key": "c",
+        "text": "Frekans arttığında daha kısa olur"
+      },
+      {
+        "key": "d",
+        "text": "Frekans azaldığında daha kısa olur"
+      }
+    ],
+    "correctOption": "c"
+  },
+  {
+    "id": "technical-170",
+    "number": 170,
+    "category": "technical",
+    "prompt": "Hangi yayım türü en dar band genişliğine sahiptir?",
+    "options": [
+      {
+        "key": "a",
+        "text": "FM ses"
+      },
+      {
+        "key": "b",
+        "text": "SSB ses"
+      },
+      {
+        "key": "c",
+        "text": "CW"
+      },
+      {
+        "key": "d",
+        "text": "Yavaş taramalı TV"
+      }
+    ],
+    "correctOption": "c"
+  },
+  {
+    "id": "technical-171",
+    "number": 171,
+    "category": "technical",
+    "prompt": "Tek yan bantlı ses sinyalinin yaklaşık bant genişliği nedir?",
+    "options": [
+      {
+        "key": "a",
+        "text": "1 Khz"
+      },
+      {
+        "key": "b",
+        "text": "2 Khz"
+      },
+      {
+        "key": "c",
+        "text": "3 ve 6 Khz arası"
+      },
+      {
+        "key": "d",
+        "text": "2 ve 3 Khz arası"
+      }
+    ],
+    "correctOption": "d"
+  },
+  {
+    "id": "technical-172",
+    "number": 172,
+    "category": "technical",
+    "prompt": "Mobil olarak çalıştırıldığında iyi bir verim sunan ve kolayca kurulup kaldırılabilen anten türü hangisidir?",
+    "options": [
+      {
+        "key": "a",
+        "text": "Mikrodalga anten"
+      },
+      {
+        "key": "b",
+        "text": "Dörtlü anten"
+      },
+      {
+        "key": "c",
+        "text": "Yürüyen dalga anteni"
+      },
+      {
+        "key": "d",
+        "text": "Mıknatıslı dikey anten"
+      }
+    ],
+    "correctOption": "d"
+  }
+]

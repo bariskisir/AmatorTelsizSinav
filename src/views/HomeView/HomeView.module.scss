@@ -1,0 +1,549 @@
+@use '../../styles/tokens' as *;
+@use '../../styles/mixins' as *;
+
+.page {
+  display: flex;
+  flex-direction: column;
+  gap: $space-6;
+}
+
+.hero {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: $space-4;
+  padding-bottom: $space-5;
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.heroCopy {
+  display: flex;
+  flex-direction: column;
+  gap: $space-2;
+  max-width: 60ch;
+}
+
+.title {
+  font-size: $text-xl;
+  font-weight: 700;
+  line-height: 1.25;
+
+  @include below($bp-sm) {
+    font-size: $text-lg;
+  }
+}
+
+.lead {
+  font-size: $text-sm;
+  color: var(--text-secondary);
+  line-height: 1.55;
+}
+
+.heroActions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: $space-2;
+}
+
+.primaryButton {
+  display: inline-flex;
+  align-items: center;
+  gap: $space-2;
+  height: 38px;
+  padding: 0 $space-4;
+  border-radius: $radius-md;
+  background-color: var(--accent);
+  color: var(--accent-ink);
+  font-size: $text-sm;
+  font-weight: 600;
+  @include interactive-surface;
+  @include focus-ring;
+
+  &:hover {
+    background-color: var(--accent-hover);
+  }
+}
+
+.secondaryButton {
+  display: inline-flex;
+  align-items: center;
+  height: 38px;
+  padding: 0 $space-4;
+  border-radius: $radius-md;
+  border: 1px solid var(--border-strong);
+  background-color: var(--bg-surface);
+  color: var(--text-primary);
+  font-size: $text-sm;
+  font-weight: 500;
+  @include interactive-surface;
+  @include focus-ring;
+
+  &:hover {
+    background-color: var(--bg-elevated);
+  }
+}
+
+.resumeBar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: $space-4;
+  padding: $space-4 $space-5;
+  border-radius: $radius-lg;
+  border: 1px solid var(--accent-border);
+  background-color: var(--accent-soft);
+}
+
+.resumeInfo {
+  display: flex;
+  align-items: center;
+  gap: $space-3;
+}
+
+.resumeDot {
+  width: 9px;
+  height: 9px;
+  border-radius: $radius-full;
+  background-color: var(--accent);
+  flex-shrink: 0;
+}
+
+.resumeTitle {
+  font-size: $text-sm;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.resumeMeta {
+  font-size: $text-xs;
+  color: var(--text-secondary);
+  margin-top: 2px;
+  @include tabular-nums;
+}
+
+.resumeActions {
+  display: flex;
+  align-items: center;
+  gap: $space-2;
+}
+
+.resumeButton {
+  height: 36px;
+  padding: 0 $space-4;
+  border-radius: $radius-md;
+  background-color: var(--accent);
+  color: var(--accent-ink);
+  font-size: $text-sm;
+  font-weight: 600;
+  @include interactive-surface;
+  @include focus-ring;
+
+  &:hover {
+    background-color: var(--accent-hover);
+  }
+}
+
+.discardButton {
+  height: 36px;
+  padding: 0 $space-3;
+  border-radius: $radius-md;
+  border: 1px solid var(--border-strong);
+  background-color: var(--bg-surface);
+  color: var(--text-secondary);
+  font-size: $text-xs;
+  font-weight: 500;
+  @include interactive-surface;
+  @include focus-ring;
+
+  &:hover {
+    color: var(--text-primary);
+    background-color: var(--bg-elevated);
+  }
+}
+
+.section {
+  display: flex;
+  flex-direction: column;
+  gap: $space-4;
+}
+
+.sectionHeader {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: $space-3;
+}
+
+.sectionTitle {
+  font-size: $text-lg;
+  font-weight: 600;
+}
+
+.sectionMeta {
+  font-size: $text-xs;
+  color: var(--text-muted);
+  @include tabular-nums;
+}
+
+.bankTable {
+  display: flex;
+  flex-direction: column;
+  border: 1px solid var(--border-subtle);
+  border-radius: $radius-lg;
+  background-color: var(--bg-surface);
+  overflow: hidden;
+}
+
+.bankRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: $space-4;
+  width: 100%;
+  padding: $space-3 $space-4;
+  text-align: left;
+  border-bottom: 1px solid var(--border-subtle);
+  @include interactive-surface;
+  @include focus-ring;
+
+  &:last-child {
+    border-bottom: none;
+  }
+
+  &:hover {
+    background-color: var(--bg-elevated);
+
+    .bankArrow {
+      color: var(--accent);
+      transform: translateX(3px);
+    }
+  }
+
+  @include below($bp-md) {
+    flex-direction: column;
+    align-items: stretch;
+    gap: $space-3;
+    padding: $space-3 $space-4;
+  }
+}
+
+.bankMain {
+  display: flex;
+  align-items: flex-start;
+  gap: $space-3;
+  min-width: 0;
+  flex: 1;
+}
+
+.bankCode {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 44px;
+  height: 28px;
+  padding: 0 $space-2;
+  border-radius: $radius-sm;
+  background-color: var(--bg-elevated);
+  border: 1px solid var(--border-subtle);
+  color: var(--accent);
+  font-size: $text-xs;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  flex-shrink: 0;
+  @include tabular-nums;
+}
+
+.bankText {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  min-width: 0;
+}
+
+.bankName {
+  font-size: $text-base;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.bankDesc {
+  font-size: $text-sm;
+  color: var(--text-secondary);
+  line-height: 1.45;
+}
+
+.bankStats {
+  display: flex;
+  align-items: center;
+  gap: $space-5;
+  flex-shrink: 0;
+
+  @include below($bp-md) {
+    justify-content: space-between;
+    gap: $space-3;
+  }
+}
+
+.bankProgressGroup {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  width: 175px;
+
+  @include below($bp-md) {
+    flex: 1;
+    width: auto;
+  }
+}
+
+.bankProgressMeta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: $space-2;
+  font-size: $text-xs;
+  color: var(--text-secondary);
+  @include tabular-nums;
+}
+
+.accuracy {
+  color: var(--success);
+  font-weight: 600;
+}
+
+.progressTrack {
+  height: 5px;
+  border-radius: $radius-full;
+  background-color: var(--bg-subtle);
+  border: 1px solid var(--border-subtle);
+  overflow: hidden;
+}
+
+.progressFill {
+  height: 100%;
+  border-radius: $radius-full;
+  background-color: var(--accent);
+}
+
+.bankQuota {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  min-width: 64px;
+  font-size: $text-xs;
+  font-weight: 600;
+  color: var(--text-primary);
+  @include tabular-nums;
+}
+
+.quotaSub {
+  color: var(--text-muted);
+  font-weight: 400;
+}
+
+.bankArrow {
+  color: var(--text-muted);
+  transition:
+    transform $duration-fast $ease-out,
+    color $duration-fast $ease-out;
+}
+
+.bottomSplit {
+  display: grid;
+  grid-template-columns: 1.15fr 0.85fr;
+  gap: $space-5;
+
+  @include below($bp-md) {
+    grid-template-columns: 1fr;
+  }
+}
+
+.panel {
+  display: flex;
+  flex-direction: column;
+  gap: $space-4;
+  padding: $space-5;
+  border: 1px solid var(--border-subtle);
+  border-radius: $radius-lg;
+  background-color: var(--bg-surface);
+}
+
+.emptyHistory {
+  padding: $space-5 0;
+  display: flex;
+  flex-direction: column;
+  gap: $space-1;
+}
+
+.emptyTitle {
+  font-size: $text-sm;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.emptyHint {
+  font-size: $text-sm;
+  color: var(--text-muted);
+  line-height: 1.5;
+}
+
+.historyList {
+  display: flex;
+  flex-direction: column;
+}
+
+.historyRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: $space-3;
+  padding: $space-3 0;
+  border-bottom: 1px solid var(--border-subtle);
+
+  &:first-child {
+    padding-top: 0;
+  }
+
+  &:last-child {
+    padding-bottom: 0;
+    border-bottom: none;
+  }
+}
+
+.historyLeft {
+  display: flex;
+  align-items: center;
+  gap: $space-2;
+}
+
+.historyScore {
+  font-size: $text-md;
+  font-weight: 700;
+  min-width: 34px;
+  @include tabular-nums;
+}
+
+.licenseTag {
+  font-size: $text-xs;
+  font-weight: 600;
+  padding: 2px 8px;
+  border-radius: $radius-sm;
+}
+
+.licenseA {
+  background-color: var(--success-soft);
+  color: var(--success);
+}
+
+.licenseB {
+  background-color: var(--accent-soft);
+  color: var(--accent);
+}
+
+.licenseNone {
+  background-color: var(--danger-soft);
+  color: var(--danger);
+}
+
+.historyMeta {
+  display: flex;
+  align-items: center;
+  gap: $space-3;
+  font-size: $text-xs;
+  color: var(--text-muted);
+  @include tabular-nums;
+
+  @include below($bp-sm) {
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 2px;
+  }
+}
+
+.historyDuration {
+  color: var(--text-secondary);
+}
+
+.reviewLink {
+  font-size: $text-xs;
+  font-weight: 600;
+  color: var(--accent);
+  padding: $space-1 $space-2;
+  border-radius: $radius-sm;
+  @include interactive-surface;
+  @include focus-ring;
+
+  &:hover {
+    background-color: var(--accent-soft);
+  }
+}
+
+.summaryText {
+  font-size: $text-sm;
+  color: var(--text-secondary);
+  line-height: 1.6;
+}
+
+.distributionBar {
+  display: flex;
+  height: 8px;
+  border-radius: $radius-full;
+  overflow: hidden;
+  gap: 3px;
+}
+
+.segOperating {
+  background-color: var(--accent);
+}
+
+.segTechnical {
+  background-color: var(--success);
+}
+
+.segRegulations {
+  background-color: var(--text-secondary);
+}
+
+.distributionLegend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: $space-4;
+}
+
+.distItem {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: $text-xs;
+  @include tabular-nums;
+}
+
+.distCode {
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.distValues {
+  color: var(--text-secondary);
+}
+
+.guideLink {
+  margin-top: auto;
+  align-self: flex-start;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: $text-sm;
+  font-weight: 600;
+  color: var(--accent);
+  padding: $space-1 0;
+  border-radius: $radius-sm;
+  @include focus-ring;
+
+  &:hover {
+    text-decoration: underline;
+  }
+}

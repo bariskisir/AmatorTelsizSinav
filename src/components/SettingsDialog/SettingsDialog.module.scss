@@ -1,0 +1,256 @@
+@use '../../styles/tokens' as *;
+@use '../../styles/mixins' as *;
+
+.dialog {
+  margin: auto;
+  padding: 0;
+  border: 1px solid var(--border-strong);
+  border-radius: $radius-lg;
+  background-color: var(--bg-surface);
+  color: var(--text-primary);
+  width: min(92vw, 410px);
+  max-height: 86dvh;
+  overflow: hidden;
+  box-shadow: var(--shadow-lg);
+
+  &[open] {
+    display: flex;
+    flex-direction: column;
+  }
+
+  &::backdrop {
+    background-color: var(--backdrop);
+  }
+}
+
+.container {
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+  max-height: 86dvh;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: $space-3 $space-4;
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.title {
+  font-size: $text-base;
+  font-weight: 600;
+}
+
+.closeButton {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 28px;
+  border-radius: $radius-sm;
+  color: var(--text-secondary);
+  @include interactive-surface;
+  @include focus-ring;
+
+  &:hover {
+    color: var(--text-primary);
+    background-color: var(--bg-elevated);
+  }
+}
+
+.body {
+  padding: $space-4;
+  display: flex;
+  flex-direction: column;
+  gap: $space-4;
+  overflow-y: auto;
+}
+
+.section {
+  display: flex;
+  flex-direction: column;
+  gap: $space-3;
+
+  & + & {
+    padding-top: $space-3;
+    border-top: 1px solid var(--border-subtle);
+  }
+}
+
+.sectionHeading {
+  font-size: $text-xs;
+  font-weight: 600;
+  color: var(--text-muted);
+}
+
+.settingRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: $space-3;
+}
+
+.inlineControls {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: $space-3;
+
+  @include below($bp-sm) {
+    grid-template-columns: 1fr;
+  }
+}
+
+.inlineGroup {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 6px;
+}
+
+.settingCopy {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.settingLabel {
+  font-size: $text-sm;
+  font-weight: 500;
+  color: var(--text-primary);
+  cursor: pointer;
+  line-height: 1.35;
+}
+
+.settingDesc {
+  font-size: $text-xs;
+  color: var(--text-muted);
+  line-height: 1.35;
+}
+
+.switch {
+  position: relative;
+  width: 40px;
+  height: 22px;
+  border-radius: $radius-full;
+  background-color: var(--bg-elevated);
+  border: 1px solid var(--border-strong);
+  flex-shrink: 0;
+  @include interactive-surface;
+  @include focus-ring;
+}
+
+.switchOn {
+  background-color: var(--accent);
+  border-color: var(--accent);
+}
+
+.switchThumb {
+  position: absolute;
+  top: 2px;
+  left: 2px;
+  width: 16px;
+  height: 16px;
+  border-radius: $radius-full;
+  background-color: var(--text-primary);
+  transition: transform $duration-fast $ease-out;
+}
+
+.switchOn .switchThumb {
+  transform: translateX(18px);
+  background-color: var(--accent-ink);
+}
+
+.segmented {
+  display: inline-flex;
+  padding: 2px;
+  border-radius: $radius-md;
+  background-color: var(--bg-subtle);
+  border: 1px solid var(--border-subtle);
+}
+
+.segment {
+  padding: 4px 10px;
+  border-radius: $radius-sm;
+  font-size: $text-xs;
+  font-weight: 500;
+  color: var(--text-secondary);
+  @include interactive-surface;
+  @include focus-ring;
+
+  &:hover {
+    color: var(--text-primary);
+  }
+}
+
+.segmentActive {
+  background-color: var(--bg-elevated);
+  color: var(--text-primary);
+  font-weight: 600;
+}
+
+.dataSummary {
+  font-size: $text-xs;
+  color: var(--text-secondary);
+}
+
+.dangerButton {
+  align-self: flex-start;
+  padding: 6px 12px;
+  border-radius: $radius-md;
+  border: 1px solid var(--danger-border);
+  background-color: var(--danger-soft);
+  color: var(--danger);
+  font-size: $text-xs;
+  font-weight: 500;
+  @include interactive-surface;
+  @include focus-ring;
+
+  &:not(:disabled):hover {
+    background-color: var(--danger);
+    color: #ffffff;
+  }
+}
+
+.confirmBox {
+  display: flex;
+  flex-direction: column;
+  gap: $space-2;
+  padding: $space-3;
+  border-radius: $radius-md;
+  border: 1px solid var(--danger-border);
+  background-color: var(--danger-soft);
+}
+
+.confirmText {
+  font-size: $text-xs;
+  color: var(--text-primary);
+  line-height: 1.4;
+}
+
+.confirmActions {
+  display: flex;
+  gap: $space-2;
+}
+
+.confirmDanger {
+  padding: 5px 10px;
+  border-radius: $radius-sm;
+  background-color: var(--danger);
+  color: #ffffff;
+  font-size: $text-xs;
+  font-weight: 600;
+  @include focus-ring;
+}
+
+.confirmCancel {
+  padding: 5px 10px;
+  border-radius: $radius-sm;
+  border: 1px solid var(--border-strong);
+  background-color: var(--bg-surface);
+  color: var(--text-primary);
+  font-size: $text-xs;
+  font-weight: 500;
+  @include focus-ring;
+}

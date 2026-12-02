@@ -1,0 +1,3777 @@
+[
+  {
+    "id": "operating-001",
+    "number": 1,
+    "category": "operating",
+    "prompt": "Greenwich’te tarih 12 Haziran 2006 Salı ve saat 23:30 iken 25 derece doğu boylamında bir yerde tarih ve saat nedir?",
+    "options": [
+      {
+        "key": "a",
+        "text": "12 Haziran 2006 Salı, saat 21:30"
+      },
+      {
+        "key": "b",
+        "text": "11 Haziran 2006 Salı, saat 20:30"
+      },
+      {
+        "key": "c",
+        "text": "13 Haziran 2006 Çarşamba, saat 01:10"
+      },
+      {
+        "key": "d",
+        "text": "12 Haziran 2006 Salı, saat 01:20"
+      }
+    ],
+    "correctOption": "c"
+  },
+  {
+    "id": "operating-002",
+    "number": 2,
+    "category": "operating",
+    "prompt": "RST raporunda okunabilirlik karşı istasyona 5 olarak bildirildiğinde ne anlam ifade eder?",
+    "options": [
+      {
+        "key": "a",
+        "text": "Kısmen okunuyor."
+      },
+      {
+        "key": "b",
+        "text": "Zor okunuyor"
+      },
+      {
+        "key": "c",
+        "text": "Mükemmel okunuyor"
+      },
+      {
+        "key": "d",
+        "text": "Hiçbiri"
+      }
+    ],
+    "correctOption": "c"
+  },
+  {
+    "id": "operating-003",
+    "number": 3,
+    "category": "operating",
+    "prompt": "Herhangi bir amatör bantta dinleme yaparken karşı taraftan “Burası TA2CP” gibi bir çağrı duyduğunuzda bu çağrının aşağıdaki merkezlerden hangisinden yapıldığını anlarsınız?",
+    "options": [
+      {
+        "key": "a",
+        "text": "Ankara"
+      },
+      {
+        "key": "b",
+        "text": "Aydın"
+      },
+      {
+        "key": "c",
+        "text": "Adana"
+      },
+      {
+        "key": "d",
+        "text": "Artvin"
+      }
+    ],
+    "correctOption": "a"
+  },
+  {
+    "id": "operating-004",
+    "number": 4,
+    "category": "operating",
+    "prompt": "Telsiz-telgraf haberleşmesinde QTR kısaltması aşağıdaki sorulardan hangisini ifade eder?",
+    "options": [
+      {
+        "key": "a",
+        "text": "Hangi bölgedensiniz?"
+      },
+      {
+        "key": "b",
+        "text": "Saatiniz tam olarak kaçtır?"
+      },
+      {
+        "key": "c",
+        "text": "Bana çağrı adınızı verir misiniz?"
+      },
+      {
+        "key": "d",
+        "text": "Nasıl anten kullanıyorsunuz?"
+      }
+    ],
+    "correctOption": "b"
+  },
+  {
+    "id": "operating-005",
+    "number": 5,
+    "category": "operating",
+    "prompt": "Amatörlerin belirli zamanlarda yaptıkları yarışmaların (CONTEST) gayesi nedir?",
+    "options": [
+      {
+        "key": "a",
+        "text": "Amatörlerin hoşça vakit geçirmeleri"
+      },
+      {
+        "key": "b",
+        "text": "En kısa zamanda mümkün olduğu kadar çok istasyonla QSO yapmak"
+      },
+      {
+        "key": "c",
+        "text": "Amatörlerin cihazları ile ilgili bilgi alışverişi"
+      },
+      {
+        "key": "d",
+        "text": "QTH locater saptaması"
+      }
+    ],
+    "correctOption": "b"
+  },
+  {
+    "id": "operating-006",
+    "number": 6,
+    "category": "operating",
+    "prompt": "Amatör telsiz çalışmalarında CW kısaltmasının anlamı nedir?",
+    "options": [
+      {
+        "key": "a",
+        "text": "Frekansın dalga boyu"
+      },
+      {
+        "key": "b",
+        "text": "Geriye dönen güç"
+      },
+      {
+        "key": "c",
+        "text": "Çıkıştaki kazanç"
+      },
+      {
+        "key": "d",
+        "text": "Devamlı dalga"
+      }
+    ],
+    "correctOption": "d"
+  },
+  {
+    "id": "operating-007",
+    "number": 7,
+    "category": "operating",
+    "prompt": "Pile-up (yığılma) terimi radyo amatörlüğünde ne anlama gelir?",
+    "options": [
+      {
+        "key": "a",
+        "text": "Radyo amatörünün çıkış yaptığı yerin iyi durumda olduğu"
+      },
+      {
+        "key": "b",
+        "text": "Çağrı yapan bir amatörün o frekanstaki diğer amatörler tarafından QSO yağmuruna tutulması"
+      },
+      {
+        "key": "c",
+        "text": "Çağrıyı alan istasyonun karşı istasyona cevap vermeme durumu"
+      },
+      {
+        "key": "d",
+        "text": "Hiçbiri"
+      }
+    ],
+    "correctOption": "b"
+  },
+  {
+    "id": "operating-008",
+    "number": 8,
+    "category": "operating",
+    "prompt": "Radyo haberleşmesi yapılırken kullanılan kısaltmalardan AR kısaltması neyi ifade eder?",
+    "options": [
+      {
+        "key": "a",
+        "text": "Yayın tekrarı"
+      },
+      {
+        "key": "b",
+        "text": "Yayın başlangıcı"
+      },
+      {
+        "key": "c",
+        "text": "Yayın sonu"
+      },
+      {
+        "key": "d",
+        "text": "Genel yayın"
+      }
+    ],
+    "correctOption": "c"
+  },
+  {
+    "id": "operating-009",
+    "number": 9,
+    "category": "operating",
+    "prompt": "Radyo haberleşmesi yapılırken kullanılan kısaltmalardan CQ kısaltması ne amaçla kullanılır?",
+    "options": [
+      {
+        "key": "a",
+        "text": "Yakında bulunabilecek istasyonları uyarmak için"
+      },
+      {
+        "key": "b",
+        "text": "Bütün istasyonlara genel çağrı yapmak için"
+      },
+      {
+        "key": "c",
+        "text": "Yalnızca bir istasyona çağrı için"
+      },
+      {
+        "key": "d",
+        "text": "Karşıdaki istasyonla görüşmeyi tekrarlamak için"
+      }
+    ],
+    "correctOption": "b"
+  },
+  {
+    "id": "operating-010",
+    "number": 10,
+    "category": "operating",
+    "prompt": "IARU Region-1 düzenlemesine göre aşağıdaki frekanslardan hangisinde FM modunda haberleşme yapılması hatalı olur?",
+    "options": [
+      {
+        "key": "a",
+        "text": "144.425 Mhz"
+      },
+      {
+        "key": "b",
+        "text": "144.010 Mhz"
+      },
+      {
+        "key": "c",
+        "text": "145.775 Mhz"
+      },
+      {
+        "key": "d",
+        "text": "145.250 Mhz"
+      }
+    ],
+    "correctOption": "b"
+  },
+  {
+    "id": "operating-011",
+    "number": 11,
+    "category": "operating",
+    "prompt": "Amatör tekrarlayıcı (Repeater / Röle) istasyonları ne amaçla kullanılır?",
+    "options": [
+      {
+        "key": "a",
+        "text": "İyonosferik açılımların izlenmesine olanak sağlamak amacıyla"
+      },
+      {
+        "key": "b",
+        "text": "Direkt haberleşme yapabilen istasyonların haberleşmesi için"
+      },
+      {
+        "key": "c",
+        "text": "İki ayrı frekans kullanımının haberleşmeye getirdiği esneklikten faydalanmak amacıyla"
+      },
+      {
+        "key": "d",
+        "text": "Doğrudan haberleşme sağlayamayan istasyonların haberleşmesini sağlamak amacıyla"
+      }
+    ],
+    "correctOption": "d"
+  },
+  {
+    "id": "operating-012",
+    "number": 12,
+    "category": "operating",
+    "prompt": "Genel olarak herhangi bir frekans üzerinde göndermeye geçmeden önce hangi Q kodu kullanılır?",
+    "options": [
+      {
+        "key": "a",
+        "text": "QRU"
+      },
+      {
+        "key": "b",
+        "text": "QRV"
+      },
+      {
+        "key": "c",
+        "text": "QRT"
+      },
+      {
+        "key": "d",
+        "text": "QRZ"
+      }
+    ],
+    "correctOption": "b"
+  },
+  {
+    "id": "operating-013",
+    "number": 13,
+    "category": "operating",
+    "prompt": "144.0 – 144.1 Mhz’ de sınırlandırılmış bantta hangi yayın modlarına izin verilir?",
+    "options": [
+      {
+        "key": "a",
+        "text": "Yalnızca CW"
+      },
+      {
+        "key": "b",
+        "text": "CW ve RTTY"
+      },
+      {
+        "key": "c",
+        "text": "Yalnızca SSB"
+      },
+      {
+        "key": "d",
+        "text": "CW ve SSB"
+      }
+    ],
+    "correctOption": "a"
+  },
+  {
+    "id": "operating-014",
+    "number": 14,
+    "category": "operating",
+    "prompt": "Bir telsiz operatörü CW modunda gönderme yaparken aşağıdakilerden hangisine dikkat etmelidir?",
+    "options": [
+      {
+        "key": "a",
+        "text": "Haberi kendi becerisine göre bir hızla gönderir"
+      },
+      {
+        "key": "b",
+        "text": "Uluslar arası kurala göre 18 grup üzerinden gönderir"
+      },
+      {
+        "key": "c",
+        "text": "Ortalama 12 grup üzerinden gönderir"
+      },
+      {
+        "key": "d",
+        "text": "Karşısındaki operatörün alma becerisine göre gönderir"
+      }
+    ],
+    "correctOption": "d"
+  },
+  {
+    "id": "operating-015",
+    "number": 15,
+    "category": "operating",
+    "prompt": "QRS kodunun anlamı nedir?",
+    "options": [
+      {
+        "key": "a",
+        "text": "Daha yavaş gönderiniz"
+      },
+      {
+        "key": "b",
+        "text": "Daha hızlı gönderiniz"
+      },
+      {
+        "key": "c",
+        "text": "RST raporu gönderiniz"
+      },
+      {
+        "key": "d",
+        "text": "İstediğiniz şekilde gönderiniz"
+      }
+    ],
+    "correctOption": "a"
+  },
+  {
+    "id": "operating-016",
+    "number": 16,
+    "category": "operating",
+    "prompt": "Uluslararası fonetik alfabeye göre AE6JTK’nın hecelemesi ne şekilde yapılır?",
+    "options": [
+      {
+        "key": "a",
+        "text": "Alpha, Echo, Six, Juliet, Ticket, Kilo"
+      },
+      {
+        "key": "b",
+        "text": "Alpha, Echo, Seven, January, Tango, Kilo"
+      },
+      {
+        "key": "c",
+        "text": "Alpha, Echo, Six, Juliet, Tango, Kilo"
+      },
+      {
+        "key": "d",
+        "text": "Alpha, Echo, Six, January, Ticket, Kilo"
+      }
+    ],
+    "correctOption": "c"
+  },
+  {
+    "id": "operating-017",
+    "number": 17,
+    "category": "operating",
+    "prompt": "Telsiz telefon haberleşmesinde uluslararası kurallara göre tehlike anında yapılan çağrı aşağıdakilerden hangisi ile başlamaktadır?",
+    "options": [
+      {
+        "key": "a",
+        "text": "Mayday"
+      },
+      {
+        "key": "b",
+        "text": "SOS"
+      },
+      {
+        "key": "c",
+        "text": "Help"
+      },
+      {
+        "key": "d",
+        "text": "CQ"
+      }
+    ],
+    "correctOption": "a"
+  },
+  {
+    "id": "operating-018",
+    "number": 18,
+    "category": "operating",
+    "prompt": "Uluslararası amatör radyo haberleşmelerinde hangi uluslararası saat sistemi kullanılır?",
+    "options": [
+      {
+        "key": "a",
+        "text": "USC"
+      },
+      {
+        "key": "b",
+        "text": "EST"
+      },
+      {
+        "key": "c",
+        "text": "UTC"
+      },
+      {
+        "key": "d",
+        "text": "Yerel saat"
+      }
+    ],
+    "correctOption": "c"
+  },
+  {
+    "id": "operating-019",
+    "number": 19,
+    "category": "operating",
+    "prompt": "Simplex çalışma sisteminde, aynı anda:",
+    "options": [
+      {
+        "key": "a",
+        "text": "Tek frekans kullanılır, haberleşme çift yönlüdür"
+      },
+      {
+        "key": "b",
+        "text": "Tek frekans kullanılır, haberleşme tek yönlüdür"
+      },
+      {
+        "key": "c",
+        "text": "Çift frekans kullanılır, haberleşme tek yönlüdür"
+      },
+      {
+        "key": "d",
+        "text": "Çift frekans kullanılır, haberleşme çift yönlüdür"
+      }
+    ],
+    "correctOption": "b"
+  },
+  {
+    "id": "operating-020",
+    "number": 20,
+    "category": "operating",
+    "prompt": "Yaklaşık 5000 mil uzaklıkta radyo iletişimi yapmadan önce anten yönünün bulunmasında hangi harita türü kullanılmaktadır?",
+    "options": [
+      {
+        "key": "a",
+        "text": "Dünya haritası"
+      },
+      {
+        "key": "b",
+        "text": "Azimut haritası"
+      },
+      {
+        "key": "c",
+        "text": "Topografik harita"
+      },
+      {
+        "key": "d",
+        "text": "Merkatör haritası"
+      }
+    ],
+    "correctOption": "b"
+  },
+  {
+    "id": "operating-021",
+    "number": 21,
+    "category": "operating",
+    "prompt": "Verici çıkış test ve kontrolleri sırasında, havada gereksiz karıştırmalara sebep olmamak için ne kullanılır?",
+    "options": [
+      {
+        "key": "a",
+        "text": "Rezonanslı anten"
+      },
+      {
+        "key": "b",
+        "text": "Rezonanssız anten"
+      },
+      {
+        "key": "c",
+        "text": "Suni anten (Dummy Load)"
+      },
+      {
+        "key": "d",
+        "text": "Kullanılmayan bir frekans"
+      }
+    ],
+    "correctOption": "c"
+  },
+  {
+    "id": "operating-022",
+    "number": 22,
+    "category": "operating",
+    "prompt": "Türkiye’deki amatörlere ait QSL kartlarında yazılı bulunan “IARU ZONE 20” ifadesi ne anlama gelmektedir?",
+    "options": [
+      {
+        "key": "a",
+        "text": "Türkiye’nin üyelik sırasını"
+      },
+      {
+        "key": "b",
+        "text": "Türkiye’nin başarı sıralamasındaki yerini"
+      },
+      {
+        "key": "c",
+        "text": "Türkiye’nin bölge numarasını"
+      },
+      {
+        "key": "d",
+        "text": "Türkiye’nin üyelik kodunu"
+      }
+    ],
+    "correctOption": "c"
+  },
+  {
+    "id": "operating-023",
+    "number": 23,
+    "category": "operating",
+    "prompt": "Telsiz telgraf haberleşmesinde QRX kısaltması aşağıdaki sorulardan hangisini anlatır?",
+    "options": [
+      {
+        "key": "a",
+        "text": "Göndermeye başlayabilir miyim"
+      },
+      {
+        "key": "b",
+        "text": "Mesajınız var mı"
+      },
+      {
+        "key": "c",
+        "text": "Meşgul müsünüz"
+      },
+      {
+        "key": "d",
+        "text": "Beni tekrar ne zaman arayacaksınız"
+      }
+    ],
+    "correctOption": "d"
+  },
+  {
+    "id": "operating-024",
+    "number": 24,
+    "category": "operating",
+    "prompt": "TA2EX/3 çağrı işareti aşağıdakilerden hangisini ifade eder?",
+    "options": [
+      {
+        "key": "a",
+        "text": "Adalarda çalışan bir amatörün çağrı işaretini"
+      },
+      {
+        "key": "b",
+        "text": "2.Bölgeden 3.Bölgeye geçen amatör telsizcinin çağrı işaretidir"
+      },
+      {
+        "key": "c",
+        "text": "B lisansı ile A lisanslı istasyonda çalışan amatörün çağrı işaretini"
+      },
+      {
+        "key": "d",
+        "text": "Hiçbiri"
+      }
+    ],
+    "correctOption": "b"
+  },
+  {
+    "id": "operating-025",
+    "number": 25,
+    "category": "operating",
+    "prompt": "Telsiz telgraf haberleşmesinde “beni duyabiliyor musunuz?” sorusu aşağıdaki kısaltmalardan hangisiyle ifade edilir?",
+    "options": [
+      {
+        "key": "a",
+        "text": "QSK"
+      },
+      {
+        "key": "b",
+        "text": "QRK"
+      },
+      {
+        "key": "c",
+        "text": "QBD"
+      },
+      {
+        "key": "d",
+        "text": "QSA"
+      }
+    ],
+    "correctOption": "a"
+  },
+  {
+    "id": "operating-026",
+    "number": 26,
+    "category": "operating",
+    "prompt": "Broadcast teriminin anlamı aşağıdakilerden hangisidir?",
+    "options": [
+      {
+        "key": "a",
+        "text": "Tek yönlü radyo yayınıdır"
+      },
+      {
+        "key": "b",
+        "text": "Sayısal veri iletişimi ile telsiz telgraf haberleşmesidir"
+      },
+      {
+        "key": "c",
+        "text": "İki radyo istasyonunun karşılıklı konuşması ile ilgili radyo yayınıdır"
+      },
+      {
+        "key": "d",
+        "text": "İstasyon programlarının otomatik olarak yeniden gönderilmesi olayıdır"
+      }
+    ],
+    "correctOption": "a"
+  },
+  {
+    "id": "operating-027",
+    "number": 27,
+    "category": "operating",
+    "prompt": "Radyo sinyallerinin yayılmasında kullanılan kritik açı aşağıdakilerden hangisidir?",
+    "options": [
+      {
+        "key": "a",
+        "text": "Belirli iyonosfer şartlarında bir radyo dalgasının dünyaya dönen en alçak açısıdır"
+      },
+      {
+        "key": "b",
+        "text": "Belirli iyonosfer şartlarında bir radyo dalgasının dünyaya dönen en yüksek açısıdır"
+      },
+      {
+        "key": "c",
+        "text": "Temas sağlanması istenen DX istasyonun pusula yönünden 180 derece ters yönüdür"
+      },
+      {
+        "key": "d",
+        "text": "Temas sağlanması istenen DX istasyonun pusula yönündeki açısıdır"
+      }
+    ],
+    "correctOption": "b"
+  },
+  {
+    "id": "operating-028",
+    "number": 28,
+    "category": "operating",
+    "prompt": "Çağrı işaretinin başında DL olan bir istasyon hangi ülkeye aittir?",
+    "options": [
+      {
+        "key": "a",
+        "text": "Danimarka"
+      },
+      {
+        "key": "b",
+        "text": "Dominik"
+      },
+      {
+        "key": "c",
+        "text": "Almanya"
+      },
+      {
+        "key": "d",
+        "text": "Arjantin"
+      }
+    ],
+    "correctOption": "c"
+  },
+  {
+    "id": "operating-029",
+    "number": 29,
+    "category": "operating",
+    "prompt": "Amatör telsiz telgraf haberleşmesi için istasyon açıldığında yapılacak ilk işlem:",
+    "options": [
+      {
+        "key": "a",
+        "text": "Amatör bandda hemen çağrı yapmaktır"
+      },
+      {
+        "key": "b",
+        "text": "Bir süre mors alma pratiği yaparak göndermeye geçmektir"
+      },
+      {
+        "key": "c",
+        "text": "Çalışılacak bandda kısa bir süre dinleme yaparak haberleşme koşullarının uygun olup olmadığını tespit etmek ve bandda çalışan istasyon bulunup bulunmadığına bakmaktır"
+      },
+      {
+        "key": "d",
+        "text": "Bir seri V harfi göndererek karşı istasyonun alıcısını ayarlamasını sağlamaktır"
+      }
+    ],
+    "correctOption": "c"
+  },
+  {
+    "id": "operating-030",
+    "number": 30,
+    "category": "operating",
+    "prompt": "Bir telsiz telefon konuşmasında SEVEN ( yedi rakamı) kelimesinin hecelenmesi nasıldır?",
+    "options": [
+      {
+        "key": "a",
+        "text": "Sierra - Echo - Victor - Echo - November"
+      },
+      {
+        "key": "b",
+        "text": "Spain - Europa - Victor - Europa - November"
+      },
+      {
+        "key": "c",
+        "text": "Sugar - Europa - Very - Europa - November"
+      },
+      {
+        "key": "d",
+        "text": "Sierra - Echo - Very - Echo - November"
+      }
+    ],
+    "correctOption": "a"
+  },
+  {
+    "id": "operating-031",
+    "number": 31,
+    "category": "operating",
+    "prompt": "Telsiz haberleşmesinde kullanılan kısaltmalardan biri olan CL neyi ifade eder?",
+    "options": [
+      {
+        "key": "a",
+        "text": "İstasyon haberleşmeye hazır"
+      },
+      {
+        "key": "b",
+        "text": "Görüşmeyi onaylıyorum"
+      },
+      {
+        "key": "c",
+        "text": "Görüşmeyi kesiyorum"
+      },
+      {
+        "key": "d",
+        "text": "İstasyonumu kapatıyorum"
+      }
+    ],
+    "correctOption": "d"
+  },
+  {
+    "id": "operating-032",
+    "number": 32,
+    "category": "operating",
+    "prompt": "Telsiz telgraf haberleşmesinde “istasyonunuzun tam olarak yeri neresidir” sorusu aşağıdaki kısaltmalardan hangisi ile sorulur?",
+    "options": [
+      {
+        "key": "a",
+        "text": "QSB"
+      },
+      {
+        "key": "b",
+        "text": "QSO"
+      },
+      {
+        "key": "c",
+        "text": "QTH"
+      },
+      {
+        "key": "d",
+        "text": "QRO"
+      }
+    ],
+    "correctOption": "c"
+  },
+  {
+    "id": "operating-033",
+    "number": 33,
+    "category": "operating",
+    "prompt": "RTTY kısaltması neyi ifade eder?",
+    "options": [
+      {
+        "key": "a",
+        "text": "Telsiz telefonu"
+      },
+      {
+        "key": "b",
+        "text": "Radyo teletype’e"
+      },
+      {
+        "key": "c",
+        "text": "Radyo televizyonu"
+      },
+      {
+        "key": "d",
+        "text": "Hiçbiri"
+      }
+    ],
+    "correctOption": "b"
+  },
+  {
+    "id": "operating-034",
+    "number": 34,
+    "category": "operating",
+    "prompt": "QSL kartları ne için kullanılır?",
+    "options": [
+      {
+        "key": "a",
+        "text": "Amatörün ülkesindeki doğal güzellikleri tanıtmak için"
+      },
+      {
+        "key": "b",
+        "text": "Amatör istasyonun reklamı amacı ile"
+      },
+      {
+        "key": "c",
+        "text": "Karşı taraftaki amatöre jest için"
+      },
+      {
+        "key": "d",
+        "text": "Yapılan bir görüşme (QSO) sonunda görüşmeyi onaylamak amacı ile"
+      }
+    ],
+    "correctOption": "d"
+  },
+  {
+    "id": "operating-035",
+    "number": 35,
+    "category": "operating",
+    "prompt": "Amatör telsizciler tarafından kullanılan telgraf kodu hangisidir?",
+    "options": [
+      {
+        "key": "a",
+        "text": "AMTOR telgraf kodu"
+      },
+      {
+        "key": "b",
+        "text": "BAUD"
+      },
+      {
+        "key": "c",
+        "text": "Uluslararası mors kodu"
+      },
+      {
+        "key": "d",
+        "text": "ASCII kodu"
+      }
+    ],
+    "correctOption": "c"
+  },
+  {
+    "id": "operating-036",
+    "number": 36,
+    "category": "operating",
+    "prompt": "Aşağıdakilerden hangisi bir transmisyon hattı çeşididir?",
+    "options": [
+      {
+        "key": "a",
+        "text": "Tek telli hatlar"
+      },
+      {
+        "key": "b",
+        "text": "İki telli paralel hatlar"
+      },
+      {
+        "key": "c",
+        "text": "Koaksiyel hatlar"
+      },
+      {
+        "key": "d",
+        "text": "Hepsi"
+      }
+    ],
+    "correctOption": "d"
+  },
+  {
+    "id": "operating-037",
+    "number": 37,
+    "category": "operating",
+    "prompt": "20 m amatör bandı hangi frekans aralığındadır?",
+    "options": [
+      {
+        "key": "a",
+        "text": "21.300 - 21.700 Mhz"
+      },
+      {
+        "key": "b",
+        "text": "21.000 - 21.450 Mhz"
+      },
+      {
+        "key": "c",
+        "text": "14.000 - 14.350 Mhz"
+      },
+      {
+        "key": "d",
+        "text": "14.050 - 14.225 Mhz"
+      }
+    ],
+    "correctOption": "c"
+  },
+  {
+    "id": "operating-038",
+    "number": 38,
+    "category": "operating",
+    "prompt": "Herhangi bir alıcının S metre’sinde okunan değer neyi belirler?",
+    "options": [
+      {
+        "key": "a",
+        "text": "VFO voltajını"
+      },
+      {
+        "key": "b",
+        "text": "Süperheterodin çalışma seviyesini"
+      },
+      {
+        "key": "c",
+        "text": "Alıcı antenine gelen sinyal seviyesini"
+      },
+      {
+        "key": "d",
+        "text": "Squelch ayarını"
+      }
+    ],
+    "correctOption": "c"
+  },
+  {
+    "id": "operating-039",
+    "number": 39,
+    "category": "operating",
+    "prompt": "Bir elektromağnetik dalganın polarizasyonu aşağıdakilerden hangisine bağlıdır?",
+    "options": [
+      {
+        "key": "a",
+        "text": "Vericinin yönüne"
+      },
+      {
+        "key": "b",
+        "text": "Propagasyon yönüne"
+      },
+      {
+        "key": "c",
+        "text": "Verici anteninin toprağa göre açısına"
+      },
+      {
+        "key": "d",
+        "text": "Hiçbiri"
+      }
+    ],
+    "correctOption": "c"
+  },
+  {
+    "id": "operating-040",
+    "number": 40,
+    "category": "operating",
+    "prompt": "İstenmeyen radyasyonların ayarlanmış bir antenden yayılma riskini minimum yapabilmek için ne yapılmalıdır?",
+    "options": [
+      {
+        "key": "a",
+        "text": "Yüksek SWR oranı sağlamak"
+      },
+      {
+        "key": "b",
+        "text": "Filtre veya zayıflatıcı kullanmak"
+      },
+      {
+        "key": "c",
+        "text": "Besleme kaynağı voltajını denetlemek"
+      },
+      {
+        "key": "d",
+        "text": "Çok bandlı anten kullanmak"
+      }
+    ],
+    "correctOption": "b"
+  },
+  {
+    "id": "operating-041",
+    "number": 41,
+    "category": "operating",
+    "prompt": "435 Mhz de bir yagi anten, UHF TV antenine doğru çevrilmiştir. Bunun neticesinde TV de:",
+    "options": [
+      {
+        "key": "a",
+        "text": "435 Mhz de alma güçlüğü doğar"
+      },
+      {
+        "key": "b",
+        "text": "RF giriş katında aşırı yükleme olur"
+      },
+      {
+        "key": "c",
+        "text": "435 Mhz de osilasyon başlar"
+      },
+      {
+        "key": "d",
+        "text": "TV anteninin elemanları hasar görür"
+      }
+    ],
+    "correctOption": "b"
+  },
+  {
+    "id": "operating-042",
+    "number": 42,
+    "category": "operating",
+    "prompt": "HF çalışması, yakınındaki bir TV alıcısını enterfere edebilir. Enterferensa neden olan sinyaller aşağıdakilerden hangisiyle TV ye ulaşır?",
+    "options": [
+      {
+        "key": "a",
+        "text": "Toprak yoluyla"
+      },
+      {
+        "key": "b",
+        "text": "Vericinin besleme kaynağı vasıtasıyla"
+      },
+      {
+        "key": "c",
+        "text": "Verici frekansının polarizasyonu yoluyla"
+      },
+      {
+        "key": "d",
+        "text": "TV anteni kablosunun ekranı ve/veya IF katı yoluyla"
+      }
+    ],
+    "correctOption": "d"
+  },
+  {
+    "id": "operating-043",
+    "number": 43,
+    "category": "operating",
+    "prompt": "CQ Çağrısı yapılırken aşağıdakilerden hangisi uygulanır?",
+    "options": [
+      {
+        "key": "a",
+        "text": "Zayıf bir istasyonun çalıştığı frekansta çağrı yapmak"
+      },
+      {
+        "key": "b",
+        "text": "Daima CW kullanmak"
+      },
+      {
+        "key": "c",
+        "text": "Sadece uzak istasyonlara çağrı yapmak"
+      },
+      {
+        "key": "d",
+        "text": "Çağrıya başlamadan önce frekansın boş olup olmadığını kontrol etmek"
+      }
+    ],
+    "correctOption": "b"
+  },
+  {
+    "id": "operating-044",
+    "number": 44,
+    "category": "operating",
+    "prompt": "Aşağıdakilerden hangisi rahat ve net okunabilen bir sinyal seviyesini ifade eder?",
+    "options": [
+      {
+        "key": "a",
+        "text": "R1"
+      },
+      {
+        "key": "b",
+        "text": "R5"
+      },
+      {
+        "key": "c",
+        "text": "S9"
+      },
+      {
+        "key": "d",
+        "text": "T9"
+      }
+    ],
+    "correctOption": "b"
+  },
+  {
+    "id": "operating-045",
+    "number": 45,
+    "category": "operating",
+    "prompt": "Enterferans riskini azaltmak için, bir UHF TV anteni, kısa dalga verici anteninden ne kadar uzağa yerleştirilmelidir?",
+    "options": [
+      {
+        "key": "a",
+        "text": "Mümkün olduğunca uzağa"
+      },
+      {
+        "key": "b",
+        "text": "Mümkün olduğunca yakına"
+      },
+      {
+        "key": "c",
+        "text": "1.098 m uzaklığa"
+      },
+      {
+        "key": "d",
+        "text": "432 Mhz’ in yarım dalga boyu uzağına"
+      }
+    ],
+    "correctOption": "a"
+  },
+  {
+    "id": "operating-046",
+    "number": 46,
+    "category": "operating",
+    "prompt": "Amatör bandda dinleme halinde iken karşıdan TA5A gibi bir çağrı işareti duyulduğunda, bu çağrı işareti aşağıdaki illerin hangisinden yapılmış olabilir?",
+    "options": [
+      {
+        "key": "a",
+        "text": "Ankara"
+      },
+      {
+        "key": "b",
+        "text": "Adana"
+      },
+      {
+        "key": "c",
+        "text": "Mardin"
+      },
+      {
+        "key": "d",
+        "text": "Trabzon"
+      }
+    ],
+    "correctOption": "b"
+  },
+  {
+    "id": "operating-047",
+    "number": 47,
+    "category": "operating",
+    "prompt": "Amatör bandda dinleme halinde iken karşıdan TA7AC gibi bir çağrı işareti duyulduğunda bu çağrı işareti aşağıdaki illerin hangisinden yapılmış olabilir?",
+    "options": [
+      {
+        "key": "a",
+        "text": "Şırnak"
+      },
+      {
+        "key": "b",
+        "text": "Erzincan"
+      },
+      {
+        "key": "c",
+        "text": "Bingöl"
+      },
+      {
+        "key": "d",
+        "text": "Denizli"
+      }
+    ],
+    "correctOption": "b"
+  },
+  {
+    "id": "operating-048",
+    "number": 48,
+    "category": "operating",
+    "prompt": "Greenwich’te 20 Ekim saat 23:00 iken 40 derece doğu boylamında tarih ve saat kaçtır?",
+    "options": [
+      {
+        "key": "a",
+        "text": "20 Ekim saat 11:10"
+      },
+      {
+        "key": "b",
+        "text": "20 Ekim saat 00:40"
+      },
+      {
+        "key": "c",
+        "text": "21 Ekim saat 01:40"
+      },
+      {
+        "key": "d",
+        "text": "21 Ekim saat 11:10"
+      }
+    ],
+    "correctOption": "c"
+  },
+  {
+    "id": "operating-049",
+    "number": 49,
+    "category": "operating",
+    "prompt": "30 derece doğu boylamında bulunan bir ülkede saat 22:00 iken 30 derece batı boylamında bulunan bir başka ülkede saat kaç olur?",
+    "options": [
+      {
+        "key": "a",
+        "text": "Aynı gün 14:00"
+      },
+      {
+        "key": "b",
+        "text": "Aynı gün 18:00"
+      },
+      {
+        "key": "c",
+        "text": "Ertesi gün 06:00"
+      },
+      {
+        "key": "d",
+        "text": "Ertesi gün 14:00"
+      }
+    ],
+    "correctOption": "b"
+  },
+  {
+    "id": "operating-050",
+    "number": 50,
+    "category": "operating",
+    "prompt": "Aşağıdaki frekanslardan hangisinde SSB haberleşmesi yapılabilir?",
+    "options": [
+      {
+        "key": "a",
+        "text": "14010 Khz"
+      },
+      {
+        "key": "b",
+        "text": "7010 Khz"
+      },
+      {
+        "key": "c",
+        "text": "14250 Khz"
+      },
+      {
+        "key": "d",
+        "text": "21035 Khz"
+      }
+    ],
+    "correctOption": "c"
+  },
+  {
+    "id": "operating-051",
+    "number": 51,
+    "category": "operating",
+    "prompt": "Frekansı değiştirdiğinizi belirtmek için kullanılan “Q” sinyali hangisidir?",
+    "options": [
+      {
+        "key": "a",
+        "text": "QRU"
+      },
+      {
+        "key": "b",
+        "text": "QSY"
+      },
+      {
+        "key": "c",
+        "text": "QSL"
+      },
+      {
+        "key": "d",
+        "text": "QRZ"
+      }
+    ],
+    "correctOption": "b"
+  },
+  {
+    "id": "operating-052",
+    "number": 52,
+    "category": "operating",
+    "prompt": "Eğer başka bir istasyonla konuşuyorken bir acil durum çağrısı duymuşsanız, ne yapmalısınız?",
+    "options": [
+      {
+        "key": "a",
+        "text": "Frekansın kullanımda olduğunu çağrı istasyonuna söyleyiniz"
+      },
+      {
+        "key": "b",
+        "text": "Çağrı istasyonunu en yakın acil durum ağ frekansına yönlendiriniz"
+      },
+      {
+        "key": "c",
+        "text": "Çağrıyı görmezden geliniz ve konuşmanıza devam ediniz"
+      },
+      {
+        "key": "d",
+        "text": "Derhal konuşmayı bırakınız ve acil duruma cevap veriniz"
+      }
+    ],
+    "correctOption": "d"
+  },
+  {
+    "id": "operating-053",
+    "number": 53,
+    "category": "operating",
+    "prompt": "Aşağıdakilerden hangisi sadece uzak mesafe istasyonlarında genel bir çağrıdır?",
+    "options": [
+      {
+        "key": "a",
+        "text": "CQ CQ CQ de TA2KA TA2KA TA2KA k"
+      },
+      {
+        "key": "b",
+        "text": "TA2R de TA2KA TA2KA kn"
+      },
+      {
+        "key": "c",
+        "text": "CQ DL CQ DL CQ DL de TA2KA TA2KA TA2KA k"
+      },
+      {
+        "key": "d",
+        "text": "CQ DX CQ DX CQ DX de TA2KA TA2KA TA2KA"
+      }
+    ],
+    "correctOption": "d"
+  },
+  {
+    "id": "operating-054",
+    "number": 54,
+    "category": "operating",
+    "prompt": "“CQ contest CQ contest this is TA2KA” gibi bir çağrı hangi anlama gelir?",
+    "options": [
+      {
+        "key": "a",
+        "text": "TA2KA genel çağrı yapıyor"
+      },
+      {
+        "key": "b",
+        "text": "TA2KA test yapıyor"
+      },
+      {
+        "key": "c",
+        "text": "TA2KA yarışma istasyonlarına genel çağrı yapıyor"
+      },
+      {
+        "key": "d",
+        "text": "TA2KA deprem duyurusu yapıyor"
+      }
+    ],
+    "correctOption": "c"
+  },
+  {
+    "id": "operating-055",
+    "number": 55,
+    "category": "operating",
+    "prompt": "TB3CTR’nin milli fonetik alfabeye göre hecelemesi ne şekilde yapılır?",
+    "options": [
+      {
+        "key": "a",
+        "text": "Tokat - Bolu - Üç - Çankırı - Tekirdağ - Rize"
+      },
+      {
+        "key": "b",
+        "text": "Trabzon - Bursa - Üç - Ceyhan - Trabzon - Rize"
+      },
+      {
+        "key": "c",
+        "text": "Tekirdağ - Bolu - Üç - Çankırı - Tekirdağ - Rize"
+      },
+      {
+        "key": "d",
+        "text": "Tunceli - Bursa - Üç - Ceyhan - Trabzon - Rize"
+      }
+    ],
+    "correctOption": "b"
+  },
+  {
+    "id": "operating-056",
+    "number": 56,
+    "category": "operating",
+    "prompt": "YM2ZIP milli fonetik alfabeye göre hecelenmesi nasıl olur?",
+    "options": [
+      {
+        "key": "a",
+        "text": "Yalova - Manisa - İki - Zonguldak - İzmir - Pazar"
+      },
+      {
+        "key": "b",
+        "text": "Yankee - Muğla - Two - Zulu - India - Papa"
+      },
+      {
+        "key": "c",
+        "text": "Yozgat - Mardin - İki - Zonguldak - İzmir - Papa"
+      },
+      {
+        "key": "d",
+        "text": "Yalova - Muş - İki - Zonguldak - İzmir - Pazar"
+      }
+    ],
+    "correctOption": "a"
+  },
+  {
+    "id": "operating-057",
+    "number": 57,
+    "category": "operating",
+    "prompt": "VHF bandında haberleşme için elektromanyetik dalgaların yayılımı hangi şekilde gerçekleşir?",
+    "options": [
+      {
+        "key": "a",
+        "text": "Yer dalgaları ile"
+      },
+      {
+        "key": "b",
+        "text": "İyonosfer yansıma ile"
+      },
+      {
+        "key": "c",
+        "text": "Direkt dalgalar ile"
+      },
+      {
+        "key": "d",
+        "text": "Troposferik yansıma ile"
+      }
+    ],
+    "correctOption": "c"
+  },
+  {
+    "id": "operating-058",
+    "number": 58,
+    "category": "operating",
+    "prompt": "Crossband ne anlama gelir?",
+    "options": [
+      {
+        "key": "a",
+        "text": "Ayrı bandlarda almak ve göndermek"
+      },
+      {
+        "key": "b",
+        "text": "Aynı bandda hem CW hem de SSB çalışmak"
+      },
+      {
+        "key": "c",
+        "text": "Bandın bir tarafında alma, bir tarafında gönderme yapmak"
+      },
+      {
+        "key": "d",
+        "text": "Bandın uygun yerinde çalışmak"
+      }
+    ],
+    "correctOption": "a"
+  },
+  {
+    "id": "operating-059",
+    "number": 59,
+    "category": "operating",
+    "prompt": "Aşağıdakilerden hangisi ara frekans anlamına gelir?",
+    "options": [
+      {
+        "key": "a",
+        "text": "TVI"
+      },
+      {
+        "key": "b",
+        "text": "BCI"
+      },
+      {
+        "key": "c",
+        "text": "RI"
+      },
+      {
+        "key": "d",
+        "text": "IF"
+      }
+    ],
+    "correctOption": "d"
+  },
+  {
+    "id": "operating-060",
+    "number": 60,
+    "category": "operating",
+    "prompt": "VK çağrı işareti ön eki aşağıdaki ülkelerden hangisine aittir?",
+    "options": [
+      {
+        "key": "a",
+        "text": "İngiltere"
+      },
+      {
+        "key": "b",
+        "text": "Kanada"
+      },
+      {
+        "key": "c",
+        "text": "Japonya"
+      },
+      {
+        "key": "d",
+        "text": "Avustralya"
+      }
+    ],
+    "correctOption": "d"
+  },
+  {
+    "id": "operating-061",
+    "number": 61,
+    "category": "operating",
+    "prompt": "Aşağıdaki çağrı işareti ön eklerinden hangisi Belçika’ya aittir?",
+    "options": [
+      {
+        "key": "a",
+        "text": "OH"
+      },
+      {
+        "key": "b",
+        "text": "ON"
+      },
+      {
+        "key": "c",
+        "text": "OX"
+      },
+      {
+        "key": "d",
+        "text": "EA"
+      }
+    ],
+    "correctOption": "b"
+  },
+  {
+    "id": "operating-062",
+    "number": 62,
+    "category": "operating",
+    "prompt": "OSCAR kelimesinin uluslararası fonetik alfabeye göre hecelenmesi nasıldır?",
+    "options": [
+      {
+        "key": "a",
+        "text": "Oscar - Sierra - Charlie - Alpha - Radio"
+      },
+      {
+        "key": "b",
+        "text": "Oscar - Six - Charlie - Alabama - Romeo"
+      },
+      {
+        "key": "c",
+        "text": "Oscar - Sierra - Charlie - Alpha - Romeo"
+      },
+      {
+        "key": "d",
+        "text": "Otto - Sierra - Charlie - Alpha - Radio"
+      }
+    ],
+    "correctOption": "c"
+  },
+  {
+    "id": "operating-063",
+    "number": 63,
+    "category": "operating",
+    "prompt": "SK4UZ çağrı işaretinin uluslararası fonetik alfabeye göre hecelemesi nasıldır?",
+    "options": [
+      {
+        "key": "a",
+        "text": "Simon - Kilo - Four - Uniform - Zulu"
+      },
+      {
+        "key": "b",
+        "text": "Sierra - Kilo - Four - Ultra - Zulu"
+      },
+      {
+        "key": "c",
+        "text": "Seven - Kilo - Four - Ultra - Zulu"
+      },
+      {
+        "key": "d",
+        "text": "Sierra - Kilo - Four - Uniform - Zulu"
+      }
+    ],
+    "correctOption": "d"
+  },
+  {
+    "id": "operating-064",
+    "number": 64,
+    "category": "operating",
+    "prompt": "Aşağıdaki kısaltmalardan hangisi ulusal saati ifade eder?",
+    "options": [
+      {
+        "key": "a",
+        "text": "UTC"
+      },
+      {
+        "key": "b",
+        "text": "QST"
+      },
+      {
+        "key": "c",
+        "text": "QTC"
+      },
+      {
+        "key": "d",
+        "text": "MSA"
+      }
+    ],
+    "correctOption": "d"
+  },
+  {
+    "id": "operating-065",
+    "number": 65,
+    "category": "operating",
+    "prompt": "QST kodunun manası aşağıdakilerden hangisidir?",
+    "options": [
+      {
+        "key": "a",
+        "text": "Hava basıncı"
+      },
+      {
+        "key": "b",
+        "text": "Parazit"
+      },
+      {
+        "key": "c",
+        "text": "Bülten"
+      },
+      {
+        "key": "d",
+        "text": "Sinyal raporu"
+      }
+    ],
+    "correctOption": "c"
+  },
+  {
+    "id": "operating-066",
+    "number": 66,
+    "category": "operating",
+    "prompt": "Aşağıdakilerden hangisi telsiz haberleşmesinde “meşgulüm” ifadesinin Q kodu karşılığıdır?",
+    "options": [
+      {
+        "key": "a",
+        "text": "QRK"
+      },
+      {
+        "key": "b",
+        "text": "QRX"
+      },
+      {
+        "key": "c",
+        "text": "QRL"
+      },
+      {
+        "key": "d",
+        "text": "QSL"
+      }
+    ],
+    "correctOption": "c"
+  },
+  {
+    "id": "operating-067",
+    "number": 67,
+    "category": "operating",
+    "prompt": "1810 -1850 Khz frekans bandı, hangi sınıf amatör telsizciler için verilmiştir?",
+    "options": [
+      {
+        "key": "a",
+        "text": "A sınıfı"
+      },
+      {
+        "key": "b",
+        "text": "B sınıfı"
+      },
+      {
+        "key": "c",
+        "text": "A ve B sınıfı"
+      },
+      {
+        "key": "d",
+        "text": "Hiçbiri"
+      }
+    ],
+    "correctOption": "a"
+  },
+  {
+    "id": "operating-068",
+    "number": 68,
+    "category": "operating",
+    "prompt": "Amatör bandda dinleme halinde iken karşıdan TA8YCA gibi bir çağrı işareti duyulduğunda bu çağrı işareti hangi ilden yapılmış olabilir?",
+    "options": [
+      {
+        "key": "a",
+        "text": "Niğde"
+      },
+      {
+        "key": "b",
+        "text": "Manisa"
+      },
+      {
+        "key": "c",
+        "text": "Malatya"
+      },
+      {
+        "key": "d",
+        "text": "Yozgat"
+      }
+    ],
+    "correctOption": "c"
+  },
+  {
+    "id": "operating-069",
+    "number": 69,
+    "category": "operating",
+    "prompt": "Amatör bandda dinleme halinde iken karşıdan TA1BT gibi bir çağrı işareti duyulduğunda bu çağrı işareti hangi ilden yapılmış olabilir?",
+    "options": [
+      {
+        "key": "a",
+        "text": "Konya"
+      },
+      {
+        "key": "b",
+        "text": "Edirne"
+      },
+      {
+        "key": "c",
+        "text": "Ordu"
+      },
+      {
+        "key": "d",
+        "text": "Adana"
+      }
+    ],
+    "correctOption": "b"
+  },
+  {
+    "id": "operating-070",
+    "number": 70,
+    "category": "operating",
+    "prompt": "90 derece batı boylamında yerel saat 14:10 iken 90 derece doğu boylamında bulunan bir başka yerde saat kaç olacaktır?",
+    "options": [
+      {
+        "key": "a",
+        "text": "02:10"
+      },
+      {
+        "key": "b",
+        "text": "19:10"
+      },
+      {
+        "key": "c",
+        "text": "21:10"
+      },
+      {
+        "key": "d",
+        "text": "18:10"
+      }
+    ],
+    "correctOption": "a"
+  },
+  {
+    "id": "operating-071",
+    "number": 71,
+    "category": "operating",
+    "prompt": "31 Aralık 2001 pazartesi günü Londra’da saat 24:00 iken 90 derece doğu boylamında bulunan başka bir yerde saat kaç olacaktır?",
+    "options": [
+      {
+        "key": "a",
+        "text": "1 Ocak 2002 Salı, saat 06:00"
+      },
+      {
+        "key": "b",
+        "text": "31 Aralık 2001 Pazartesi, saat 06:00"
+      },
+      {
+        "key": "c",
+        "text": "31 Aralık 2001 Pazartesi, saat 18:00"
+      },
+      {
+        "key": "d",
+        "text": "1 Ocak 2002 Salı, saat 18:00"
+      }
+    ],
+    "correctOption": "a"
+  },
+  {
+    "id": "operating-072",
+    "number": 72,
+    "category": "operating",
+    "prompt": "14 Mhz amatör bandını tek başına kullanabilme izni, hangi sınıf amatör telsizcilik belgesi sahiplerine tanınmıştır?",
+    "options": [
+      {
+        "key": "a",
+        "text": "A sınıfı"
+      },
+      {
+        "key": "b",
+        "text": "B sınıfı"
+      },
+      {
+        "key": "c",
+        "text": "C sınıfı"
+      },
+      {
+        "key": "d",
+        "text": "Hiçbiri"
+      }
+    ],
+    "correctOption": "a"
+  },
+  {
+    "id": "operating-073",
+    "number": 73,
+    "category": "operating",
+    "prompt": "B sınıfı amatör telsizcinin kullanamayacağı frekanslar aşağıdakilerden hangileridir?",
+    "options": [
+      {
+        "key": "a",
+        "text": "144 - 146 Mhz"
+      },
+      {
+        "key": "b",
+        "text": "1240 - 1300 Mhz"
+      },
+      {
+        "key": "c",
+        "text": "5650 - 5670 Mhz"
+      },
+      {
+        "key": "d",
+        "text": "1810 - 1840 Khz"
+      }
+    ],
+    "correctOption": "d"
+  },
+  {
+    "id": "operating-074",
+    "number": 74,
+    "category": "operating",
+    "prompt": "TA5BI/2 çağrı kodu için aşağıdaki ifadelerden hangisi doğrudur?",
+    "options": [
+      {
+        "key": "a",
+        "text": "2.Bölgede çalışan bir amatör istasyonun çağrı işaretidir"
+      },
+      {
+        "key": "b",
+        "text": "C sınıfı amatör telsizciye ait bir istasyonun çağrı kodudur"
+      },
+      {
+        "key": "c",
+        "text": "5.Bölgeden 2.Bölgeye geçen amatör telsizcinin çağrı işaretidir"
+      },
+      {
+        "key": "d",
+        "text": "Hiçbir"
+      }
+    ],
+    "correctOption": "c"
+  },
+  {
+    "id": "operating-075",
+    "number": 75,
+    "category": "operating",
+    "prompt": "Amatör bandda dinleme halinde iken karşıdan TA6YCA gibi bir çağrı işareti duyulduğunda bu çağrı işareti hangi ilden yapılmış olabilir?",
+    "options": [
+      {
+        "key": "a",
+        "text": "Giresun"
+      },
+      {
+        "key": "b",
+        "text": "Manisa"
+      },
+      {
+        "key": "c",
+        "text": "Kars"
+      },
+      {
+        "key": "d",
+        "text": "Yozgat"
+      }
+    ],
+    "correctOption": "d"
+  },
+  {
+    "id": "operating-076",
+    "number": 76,
+    "category": "operating",
+    "prompt": "AFET kelimesinin milli fonetik alfabeye göre hecelenmesi nasıl olur?",
+    "options": [
+      {
+        "key": "a",
+        "text": "Afyon - Fatsa - Erzurum - Tekirdağ"
+      },
+      {
+        "key": "b",
+        "text": "Ankara - Fatsa - Erzincan - Tokat"
+      },
+      {
+        "key": "c",
+        "text": "Amasya - Fatsa - Edirne - Tire"
+      },
+      {
+        "key": "d",
+        "text": "Ankara - Fatsa - Edirne - Trabzon"
+      }
+    ],
+    "correctOption": "d"
+  },
+  {
+    "id": "operating-077",
+    "number": 77,
+    "category": "operating",
+    "prompt": "“Uplink” kavramı neyi ifade eder?",
+    "options": [
+      {
+        "key": "a",
+        "text": "Röle giriş frekansını"
+      },
+      {
+        "key": "b",
+        "text": "Radyolink giriş frekansını"
+      },
+      {
+        "key": "c",
+        "text": "Uydudan yere olan frekansı (iniş)"
+      },
+      {
+        "key": "d",
+        "text": "Yerden uyduya olan frekansı (çıkış)"
+      }
+    ],
+    "correctOption": "d"
+  },
+  {
+    "id": "operating-078",
+    "number": 78,
+    "category": "operating",
+    "prompt": "Aşağıdakilerden hangisi “Radyo yayın enterferansı” anlamına gelir?",
+    "options": [
+      {
+        "key": "a",
+        "text": "TVI"
+      },
+      {
+        "key": "b",
+        "text": "BCI"
+      },
+      {
+        "key": "c",
+        "text": "RI"
+      },
+      {
+        "key": "d",
+        "text": "IF"
+      }
+    ],
+    "correctOption": "b"
+  },
+  {
+    "id": "operating-079",
+    "number": 79,
+    "category": "operating",
+    "prompt": "PY çağrı işareti ön eki aşağıdaki ülkelerden hangisine aittir?",
+    "options": [
+      {
+        "key": "a",
+        "text": "Brezilya"
+      },
+      {
+        "key": "b",
+        "text": "Hollanda"
+      },
+      {
+        "key": "c",
+        "text": "İsveç"
+      },
+      {
+        "key": "d",
+        "text": "Almanya"
+      }
+    ],
+    "correctOption": "a"
+  },
+  {
+    "id": "operating-080",
+    "number": 80,
+    "category": "operating",
+    "prompt": "QSX’ in uluslararası fonetik alfabeye göre hecelenmesi nasıldır?",
+    "options": [
+      {
+        "key": "a",
+        "text": "Quebec - Six - X Ray"
+      },
+      {
+        "key": "b",
+        "text": "Quebec - Sierra - X Ray"
+      },
+      {
+        "key": "c",
+        "text": "Kilo - Sierra - X Ray"
+      },
+      {
+        "key": "d",
+        "text": "Kilo - Seven - X Ray"
+      }
+    ],
+    "correctOption": "b"
+  },
+  {
+    "id": "operating-081",
+    "number": 81,
+    "category": "operating",
+    "prompt": "QRT kodunun manası nedir?",
+    "options": [
+      {
+        "key": "a",
+        "text": "Dinlemede kalın veya dinliyorum"
+      },
+      {
+        "key": "b",
+        "text": "Göndermeyi durdurayım mı"
+      },
+      {
+        "key": "c",
+        "text": "Mevkiiniz neresidir?"
+      },
+      {
+        "key": "d",
+        "text": "Mesajım var"
+      }
+    ],
+    "correctOption": "b"
+  },
+  {
+    "id": "operating-082",
+    "number": 82,
+    "category": "operating",
+    "prompt": "QRZ kodunun manası nedir?",
+    "options": [
+      {
+        "key": "a",
+        "text": "V serisi göndereyim mi?"
+      },
+      {
+        "key": "b",
+        "text": "Beni kim çağırıyor?"
+      },
+      {
+        "key": "c",
+        "text": "Gücü azaltayım mı?"
+      },
+      {
+        "key": "d",
+        "text": "Hazırım"
+      }
+    ],
+    "correctOption": "b"
+  },
+  {
+    "id": "operating-083",
+    "number": 83,
+    "category": "operating",
+    "prompt": "73 kısaltması mors haberleşmesinde hangi anlama karşılık gelir?",
+    "options": [
+      {
+        "key": "a",
+        "text": "Göndermenin tam ve doğru olarak alındığını belirtmek"
+      },
+      {
+        "key": "b",
+        "text": "CQ genel çağrısı"
+      },
+      {
+        "key": "c",
+        "text": "Selamlar"
+      },
+      {
+        "key": "d",
+        "text": "İstasyonumu kapatıyorum"
+      }
+    ],
+    "correctOption": "c"
+  },
+  {
+    "id": "operating-084",
+    "number": 84,
+    "category": "operating",
+    "prompt": "10100 - 10150 Khz frekans bandına müsaade edilen azami çıkış gücü (PEP) ne kadardır?",
+    "options": [
+      {
+        "key": "a",
+        "text": "400 W"
+      },
+      {
+        "key": "b",
+        "text": "150 W"
+      },
+      {
+        "key": "c",
+        "text": "100 W"
+      },
+      {
+        "key": "d",
+        "text": "75 W"
+      }
+    ],
+    "correctOption": "d"
+  },
+  {
+    "id": "operating-085",
+    "number": 85,
+    "category": "operating",
+    "prompt": "Amatör bandda dinleme halinde iken karşıdan TA8UJ gibi bir çağrı işareti duyulduğunda bu çağrı işareti aşağıdaki illerin hangisinden yapılmış olabilir?",
+    "options": [
+      {
+        "key": "a",
+        "text": "Nevşehir"
+      },
+      {
+        "key": "b",
+        "text": "Şanlıurfa"
+      },
+      {
+        "key": "c",
+        "text": "Kars"
+      },
+      {
+        "key": "d",
+        "text": "Bursa"
+      }
+    ],
+    "correctOption": "b"
+  },
+  {
+    "id": "operating-086",
+    "number": 86,
+    "category": "operating",
+    "prompt": "Amatör bandda dinleme halinde iken karşıdan TB3CCW gibi bir çağrı işareti duyulduğunda bu çağrı işareti aşağıdaki illerin hangisinden yapılmış olabilir?",
+    "options": [
+      {
+        "key": "a",
+        "text": "Mersin"
+      },
+      {
+        "key": "b",
+        "text": "Uşak"
+      },
+      {
+        "key": "c",
+        "text": "Manisa"
+      },
+      {
+        "key": "d",
+        "text": "Aydın"
+      }
+    ],
+    "correctOption": "c"
+  },
+  {
+    "id": "operating-087",
+    "number": 87,
+    "category": "operating",
+    "prompt": "Aşağıdaki frekanslardan hangisinde SSB haberleşmesi yapılabilir?",
+    "options": [
+      {
+        "key": "a",
+        "text": "14010 Khz"
+      },
+      {
+        "key": "b",
+        "text": "7010 Khz"
+      },
+      {
+        "key": "c",
+        "text": "14250 Khz"
+      },
+      {
+        "key": "d",
+        "text": "21035 Khz"
+      }
+    ],
+    "correctOption": "c"
+  },
+  {
+    "id": "operating-088",
+    "number": 88,
+    "category": "operating",
+    "prompt": "40 m bandı aşağıdakilerden hangisidir?",
+    "options": [
+      {
+        "key": "a",
+        "text": "21000 - 21450 Khz"
+      },
+      {
+        "key": "b",
+        "text": "20 - 21 Ghz"
+      },
+      {
+        "key": "c",
+        "text": "7000 - 7100 Khz"
+      },
+      {
+        "key": "d",
+        "text": "14000 - 14350 Khz"
+      }
+    ],
+    "correctOption": "c"
+  },
+  {
+    "id": "operating-089",
+    "number": 89,
+    "category": "operating",
+    "prompt": "TA2KA çağrı işaretinin özelliği nedir?",
+    "options": [
+      {
+        "key": "a",
+        "text": "2. Bölgede bulunan bir amatöre ait istasyondur"
+      },
+      {
+        "key": "b",
+        "text": "Dernek istasyonudur"
+      },
+      {
+        "key": "c",
+        "text": "Eğitim ve öğretim kuruluşlarına ait istasyondur"
+      },
+      {
+        "key": "d",
+        "text": "2.bölgede geçici olarak çalışan bir istasyondur"
+      }
+    ],
+    "correctOption": "b"
+  },
+  {
+    "id": "operating-090",
+    "number": 90,
+    "category": "operating",
+    "prompt": "TA5ED nin milli fonetik alfabeye göre hecelenmesi nasıldır?",
+    "options": [
+      {
+        "key": "a",
+        "text": "Trabzon - Afyon - Beş - Edirne - Diyarbakır"
+      },
+      {
+        "key": "b",
+        "text": "Tekirdağ - Ankara - Beş - Edirne - Denizli"
+      },
+      {
+        "key": "c",
+        "text": "Trabzon - Ankara - Beş - Erzurum - Düzce"
+      },
+      {
+        "key": "d",
+        "text": "Trabzon - Ankara - Beş - Edirne - Denizli"
+      }
+    ],
+    "correctOption": "d"
+  },
+  {
+    "id": "operating-091",
+    "number": 91,
+    "category": "operating",
+    "prompt": "LA çağrı işareti ön eki hangi ülkeye aittir?",
+    "options": [
+      {
+        "key": "a",
+        "text": "Hollanda"
+      },
+      {
+        "key": "b",
+        "text": "Haiti"
+      },
+      {
+        "key": "c",
+        "text": "Norveç"
+      },
+      {
+        "key": "d",
+        "text": "Lübnan"
+      }
+    ],
+    "correctOption": "c"
+  },
+  {
+    "id": "operating-092",
+    "number": 92,
+    "category": "operating",
+    "prompt": "Aşağıdaki çağrı işareti ön eklerinden hangisi İspanya’ya aittir?",
+    "options": [
+      {
+        "key": "a",
+        "text": "EA"
+      },
+      {
+        "key": "b",
+        "text": "EP"
+      },
+      {
+        "key": "c",
+        "text": "ON"
+      },
+      {
+        "key": "d",
+        "text": "SU"
+      }
+    ],
+    "correctOption": "a"
+  },
+  {
+    "id": "operating-093",
+    "number": 93,
+    "category": "operating",
+    "prompt": "BTK’ nın uluslararası fonetik alfabeye göre hecelenmesi nasıldır?",
+    "options": [
+      {
+        "key": "a",
+        "text": "Bravo - Tango - Kilo"
+      },
+      {
+        "key": "b",
+        "text": "Bravo - Tango - Kilowat"
+      },
+      {
+        "key": "c",
+        "text": "Bravo - Toronto - Kilo"
+      },
+      {
+        "key": "d",
+        "text": "Bravo - Tango - Golf - Mike"
+      }
+    ],
+    "correctOption": "a"
+  },
+  {
+    "id": "operating-094",
+    "number": 94,
+    "category": "operating",
+    "prompt": "İki istasyon arasında gönderilen test mesajlarının başına ve sonuna aşağıdaki kelimelerden hangisi ilave edilmelidir?",
+    "options": [
+      {
+        "key": "a",
+        "text": "Eğitim"
+      },
+      {
+        "key": "b",
+        "text": "Deneme"
+      },
+      {
+        "key": "c",
+        "text": "Test"
+      },
+      {
+        "key": "d",
+        "text": "Tatbikat"
+      }
+    ],
+    "correctOption": "c"
+  },
+  {
+    "id": "operating-095",
+    "number": 95,
+    "category": "operating",
+    "prompt": "Amatör istasyonunuzu bir “SOS” veya “MAYDAY” sinyali göndermek için ne zaman kullanabilirsiniz?",
+    "options": [
+      {
+        "key": "a",
+        "text": "Sadece denizde bir gemiden iletim yapıyorken"
+      },
+      {
+        "key": "b",
+        "text": "Sadece bir saatin 15. ve 30. Dakikalarında"
+      },
+      {
+        "key": "c",
+        "text": "İnsan yaşamına ve mala mevcut bir tehdit olması durumunda"
+      },
+      {
+        "key": "d",
+        "text": "Ulusal Meteoroloji Dairesi bir meteoroloji uyarısı açıkladığı zaman"
+      }
+    ],
+    "correctOption": "c"
+  },
+  {
+    "id": "operating-096",
+    "number": 96,
+    "category": "operating",
+    "prompt": "Aşağıdakilerden hangisi “selamlar” anlamına gelmektedir?",
+    "options": [
+      {
+        "key": "a",
+        "text": "73"
+      },
+      {
+        "key": "b",
+        "text": "88"
+      },
+      {
+        "key": "c",
+        "text": "66"
+      },
+      {
+        "key": "d",
+        "text": "55"
+      }
+    ],
+    "correctOption": "a"
+  },
+  {
+    "id": "operating-097",
+    "number": 97,
+    "category": "operating",
+    "prompt": "Greenwich’de 20 Ekim saat 23:00 iken 25 derece doğu boylamında tarih ve saat kaçtır?",
+    "options": [
+      {
+        "key": "a",
+        "text": "21 Ekim saat 00:40"
+      },
+      {
+        "key": "b",
+        "text": "20 Ekim saat 21:10"
+      },
+      {
+        "key": "c",
+        "text": "20 Ekim saat 00:40"
+      },
+      {
+        "key": "d",
+        "text": "21 Ekim saat 11:10"
+      }
+    ],
+    "correctOption": "a"
+  },
+  {
+    "id": "operating-098",
+    "number": 98,
+    "category": "operating",
+    "prompt": "Amatör telsiz istasyonunda bulunan mesaj kayıt defterinde bulunması gerek olmayan bilgi aşağıdakilerden hangisidir?",
+    "options": [
+      {
+        "key": "a",
+        "text": "Haberleşme tarihi ve UTC olarak zaman"
+      },
+      {
+        "key": "b",
+        "text": "Haberleşme istasyonunun çağrı adı"
+      },
+      {
+        "key": "c",
+        "text": "Haberleşmenin frekansı"
+      },
+      {
+        "key": "d",
+        "text": "Kullanılan antenin cinsi"
+      }
+    ],
+    "correctOption": "d"
+  },
+  {
+    "id": "operating-099",
+    "number": 99,
+    "category": "operating",
+    "prompt": "Bir amatör telsiz istasyonu hangi hallerde şifreli haberleşme yapabilir?",
+    "options": [
+      {
+        "key": "a",
+        "text": "Sadece yüksek frekanslarda görüşme yaparken"
+      },
+      {
+        "key": "b",
+        "text": "Yarışmalarda (contest)"
+      },
+      {
+        "key": "c",
+        "text": "Olağanüstü haberleşme şartlarında"
+      },
+      {
+        "key": "d",
+        "text": "Amatör telsizciler şifreli haberleşme yapamaz"
+      }
+    ],
+    "correctOption": "d"
+  },
+  {
+    "id": "operating-100",
+    "number": 100,
+    "category": "operating",
+    "prompt": "Amatör telsizciler arasında yapılan haberleşmenin alındığını veya anlaşıldığını belirten ve birbirlerine bu durumu onaylatmak için gönderilen belgeye ne ad verilir?",
+    "options": [
+      {
+        "key": "a",
+        "text": "QSO kartı"
+      },
+      {
+        "key": "b",
+        "text": "QSL kartı"
+      },
+      {
+        "key": "c",
+        "text": "QTH kartı"
+      },
+      {
+        "key": "d",
+        "text": "QRU kartı"
+      }
+    ],
+    "correctOption": "b"
+  },
+  {
+    "id": "operating-101",
+    "number": 101,
+    "category": "operating",
+    "prompt": "Bir amatör telsiz istasyonunda bulunan mesaj kayıt defterine (log-book) aşağıda belirtilen bilgilerden hangisinin kayıt edilme zorunluluğu yoktur?",
+    "options": [
+      {
+        "key": "a",
+        "text": "Hava durumu"
+      },
+      {
+        "key": "b",
+        "text": "Haberleşme sıra numarası"
+      },
+      {
+        "key": "c",
+        "text": "Çalışma frekansı"
+      },
+      {
+        "key": "d",
+        "text": "Emisyon tipi"
+      }
+    ],
+    "correctOption": "a"
+  },
+  {
+    "id": "operating-102",
+    "number": 102,
+    "category": "operating",
+    "prompt": "QRV kelimesinin anlamı aşağıdakilerden hangisidir?",
+    "options": [
+      {
+        "key": "a",
+        "text": "Hazır mısın?"
+      },
+      {
+        "key": "b",
+        "text": "Bulunduğun yer neresidir?"
+      },
+      {
+        "key": "c",
+        "text": "Saat kaç?"
+      },
+      {
+        "key": "d",
+        "text": "Başka bir konu var mı?"
+      }
+    ],
+    "correctOption": "a"
+  },
+  {
+    "id": "operating-103",
+    "number": 103,
+    "category": "operating",
+    "prompt": "CALL SİGN kelimesinin anlamı nedir?",
+    "options": [
+      {
+        "key": "a",
+        "text": "Güç"
+      },
+      {
+        "key": "b",
+        "text": "Kontrol"
+      },
+      {
+        "key": "c",
+        "text": "Çağrı işareti"
+      },
+      {
+        "key": "d",
+        "text": "Alındı"
+      }
+    ],
+    "correctOption": "c"
+  },
+  {
+    "id": "operating-104",
+    "number": 104,
+    "category": "operating",
+    "prompt": "QSV kelimesinin anlamı nedir?",
+    "options": [
+      {
+        "key": "a",
+        "text": "Hazır mısın?"
+      },
+      {
+        "key": "b",
+        "text": "Frekansımı değiştireyim mi?"
+      },
+      {
+        "key": "c",
+        "text": "Bir dizi V harfi göndereyim mi?"
+      },
+      {
+        "key": "d",
+        "text": "Daha hızlı göndereyim mi?"
+      }
+    ],
+    "correctOption": "c"
+  },
+  {
+    "id": "operating-105",
+    "number": 105,
+    "category": "operating",
+    "prompt": "QRZ kelimesinin anlamı nedir?",
+    "options": [
+      {
+        "key": "a",
+        "text": "Sinyal şiddetim ne?"
+      },
+      {
+        "key": "b",
+        "text": "Frekansım değişiyor mu?"
+      },
+      {
+        "key": "c",
+        "text": "Meşgul müsünüz?"
+      },
+      {
+        "key": "d",
+        "text": "Beni kim çağırıyor?"
+      }
+    ],
+    "correctOption": "d"
+  },
+  {
+    "id": "operating-106",
+    "number": 106,
+    "category": "operating",
+    "prompt": "MAYDAY kelimesinin uluslararası alfabeye göre hecelenmesi ne şekilde yapılır?",
+    "options": [
+      {
+        "key": "a",
+        "text": "Mike - Alpha - Tosun - Delta - Alpha - Yunus"
+      },
+      {
+        "key": "b",
+        "text": "Manisa - Aydın - Yankee - Delta - Afyon - Yunus"
+      },
+      {
+        "key": "c",
+        "text": "Mike - Alpha - Yankee - Delta - Alpha - Yankee"
+      },
+      {
+        "key": "d",
+        "text": "Manisa - Aydın -Yeliz - Demir - Aydın -Yeliz"
+      }
+    ],
+    "correctOption": "c"
+  },
+  {
+    "id": "operating-107",
+    "number": 107,
+    "category": "operating",
+    "prompt": "KEGM kelimesinin uluslararası alfabeye göre hecelenmesi ne şekilde yapılır?",
+    "options": [
+      {
+        "key": "a",
+        "text": "Kemal - Emin - Galip - Mehmet"
+      },
+      {
+        "key": "b",
+        "text": "Kilo - Echo - Golf - Mike"
+      },
+      {
+        "key": "c",
+        "text": "Kilo - Echo - Golf - Mehmet"
+      },
+      {
+        "key": "d",
+        "text": "Kemal - Echo - Golf - Mike"
+      }
+    ],
+    "correctOption": "b"
+  },
+  {
+    "id": "operating-108",
+    "number": 108,
+    "category": "operating",
+    "prompt": "MEHMET kelimesinin ulusal fonetik alfabeye göre hecelenmesi nedir?",
+    "options": [
+      {
+        "key": "a",
+        "text": "Mehmet - Emin - Hasan - Mehmet - Emin - Turgut"
+      },
+      {
+        "key": "b",
+        "text": "Mike - Echo - Hotel - Mike - Echo - Tango"
+      },
+      {
+        "key": "c",
+        "text": "Manisa - Edirne - Hopa - Manisa - Edirne - Trabzon"
+      },
+      {
+        "key": "d",
+        "text": "Mike - Edirne - Hotel - Mike - Edirne - Tango"
+      }
+    ],
+    "correctOption": "c"
+  },
+  {
+    "id": "operating-109",
+    "number": 109,
+    "category": "operating",
+    "prompt": "Herhangi bir istasyon çağrıldığında ve bağlantı kurulduğunda aşağıdakilerden hangisinin yapılması doğrudur?",
+    "options": [
+      {
+        "key": "a",
+        "text": "Her bağlantı sonunda çağrı işaretleri tekrarlanır"
+      },
+      {
+        "key": "b",
+        "text": "Simplex kanalda görüşülüyorsa ve uzun süreli görüşülecekse boş bir simplex kanala geçmek"
+      },
+      {
+        "key": "c",
+        "text": "Cümleler kısa net ve anlaşılır olmalı"
+      },
+      {
+        "key": "d",
+        "text": "Hepsi"
+      }
+    ],
+    "correctOption": "d"
+  },
+  {
+    "id": "operating-110",
+    "number": 110,
+    "category": "operating",
+    "prompt": "LZ çağrı işareti aşağıdaki ülkelerden hangisine aittir?",
+    "options": [
+      {
+        "key": "a",
+        "text": "Romanya"
+      },
+      {
+        "key": "b",
+        "text": "Yunanistan"
+      },
+      {
+        "key": "c",
+        "text": "Bulgaristan"
+      },
+      {
+        "key": "d",
+        "text": "Yugoslavya"
+      }
+    ],
+    "correctOption": "c"
+  },
+  {
+    "id": "operating-111",
+    "number": 111,
+    "category": "operating",
+    "prompt": "Aşağıdaki kısaltmalardan hangisi Avrupa kıtasına aittir?",
+    "options": [
+      {
+        "key": "a",
+        "text": "AF"
+      },
+      {
+        "key": "b",
+        "text": "EU"
+      },
+      {
+        "key": "c",
+        "text": "AS"
+      },
+      {
+        "key": "d",
+        "text": "AN"
+      }
+    ],
+    "correctOption": "b"
+  },
+  {
+    "id": "operating-112",
+    "number": 112,
+    "category": "operating",
+    "prompt": "Mors CW haberleşmesinde kullanılan kısalmalardan CFM kelimesinin anlamı nedir?",
+    "options": [
+      {
+        "key": "a",
+        "text": "Kontrol"
+      },
+      {
+        "key": "b",
+        "text": "Genel çağrı"
+      },
+      {
+        "key": "c",
+        "text": "Tasdik etmek"
+      },
+      {
+        "key": "d",
+        "text": "Tekrar"
+      }
+    ],
+    "correctOption": "c"
+  },
+  {
+    "id": "operating-113",
+    "number": 113,
+    "category": "operating",
+    "prompt": "Mors haberleşmesinde kullanılan TX kısalması neyi ifade eder?",
+    "options": [
+      {
+        "key": "a",
+        "text": "Alıcı"
+      },
+      {
+        "key": "b",
+        "text": "Verici"
+      },
+      {
+        "key": "c",
+        "text": "Teşekkür"
+      },
+      {
+        "key": "d",
+        "text": "Hava raporu"
+      }
+    ],
+    "correctOption": "b"
+  },
+  {
+    "id": "operating-114",
+    "number": 114,
+    "category": "operating",
+    "prompt": "TELSİZ kelimesinin uluslararası fonetik alfabeye göre açılımı nedir?",
+    "options": [
+      {
+        "key": "a",
+        "text": "Tango - Echo - Lima - Sierra - İndia - Zulu"
+      },
+      {
+        "key": "b",
+        "text": "Train - Echo - Local - South - İndia - Zulu"
+      },
+      {
+        "key": "c",
+        "text": "Tourus - Emiter - Loop - Sierra - İnch - Zoom"
+      },
+      {
+        "key": "d",
+        "text": "Tango - Echo - London - Source - İnter - Zaire"
+      }
+    ],
+    "correctOption": "a"
+  },
+  {
+    "id": "operating-115",
+    "number": 115,
+    "category": "operating",
+    "prompt": "QSY’ nin açılımı nedir?",
+    "options": [
+      {
+        "key": "a",
+        "text": "Yayını başka frekansa değiştireyim mi?"
+      },
+      {
+        "key": "b",
+        "text": "Bir daha ne zaman arayacaksın?"
+      },
+      {
+        "key": "c",
+        "text": "Göndermeyi bırakayım mı?"
+      },
+      {
+        "key": "d",
+        "text": "Beni kim arıyor?"
+      }
+    ],
+    "correctOption": "a"
+  },
+  {
+    "id": "operating-116",
+    "number": 116,
+    "category": "operating",
+    "prompt": "Amatör Telsizcilik Haberleşmesinde kullanılan ‘BK’ kısaltması ne anlama gelir?",
+    "options": [
+      {
+        "key": "a",
+        "text": "Devam etmekte olan bir yayının kesilmesi için kullanılan sinyal"
+      },
+      {
+        "key": "b",
+        "text": "Mesaj"
+      },
+      {
+        "key": "c",
+        "text": "Alındı"
+      },
+      {
+        "key": "d",
+        "text": "Senin"
+      }
+    ],
+    "correctOption": "a"
+  },
+  {
+    "id": "operating-117",
+    "number": 117,
+    "category": "operating",
+    "prompt": "‘UR’ kısaltmasının anlamı nedir?",
+    "options": [
+      {
+        "key": "a",
+        "text": "Senin"
+      },
+      {
+        "key": "b",
+        "text": "Alıcı"
+      },
+      {
+        "key": "c",
+        "text": "Lütfen"
+      },
+      {
+        "key": "d",
+        "text": "Verici"
+      }
+    ],
+    "correctOption": "a"
+  },
+  {
+    "id": "operating-118",
+    "number": 118,
+    "category": "operating",
+    "prompt": "A sınıfı belgeye sahip olan Amatör telsizcilerin 1810 - 1840 Khz band aralığındaki verici çıkış gücü ne olmalıdır?",
+    "options": [
+      {
+        "key": "a",
+        "text": "1 W"
+      },
+      {
+        "key": "b",
+        "text": "9 W"
+      },
+      {
+        "key": "c",
+        "text": "75 W"
+      },
+      {
+        "key": "d",
+        "text": "100 W"
+      }
+    ],
+    "correctOption": "b"
+  },
+  {
+    "id": "operating-119",
+    "number": 119,
+    "category": "operating",
+    "prompt": "A1A’ nın anlamı nedir?",
+    "options": [
+      {
+        "key": "a",
+        "text": "Genlik Modülasyonlu, çift kenar band modüle edici alt taşıyıcı kullanmayan, sayısal bilgi ihtiva eden tek kanallı açık-kapalı şeklinde anahtarlama sistemi ile çalışan telgraf yayını"
+      },
+      {
+        "key": "b",
+        "text": "Genlik Modülasyonlu, tek kenar band modüle edici alt taşıyıcı kullanmayan, bilgi ihtiva eden tek kanallı otomatik telgraf yayını"
+      },
+      {
+        "key": "c",
+        "text": "Genlik Modülasyonlu, çift kenar band analog bilgi ihtiva eden tek kanallı faksimil"
+      },
+      {
+        "key": "d",
+        "text": "Genlik Modülasyonlu, artık yan band analog bilgi ihtiva eden tek kanallı televizyon yayını"
+      }
+    ],
+    "correctOption": "a"
+  },
+  {
+    "id": "operating-120",
+    "number": 120,
+    "category": "operating",
+    "prompt": "J3E’ nin anlamı nedir?",
+    "options": [
+      {
+        "key": "a",
+        "text": "Genlik Modülasyonlu, tek kenar band, taşıyıcı bastırılmış, modüle edici alt taşıyıcı kullanan, sayısal bilgi ihtiva eden, tek kanallı otomatik telgraf yayını"
+      },
+      {
+        "key": "b",
+        "text": "Genlik Modülasyonlu, tek kenar band, taşıyıcısı bastırılmış, analog bilgi ihtiva eden, tek kanallı faksimil"
+      },
+      {
+        "key": "c",
+        "text": "Genlik Modülasyonlu, tek kenar band, taşıyıcısı bastırılmış, analog bilgi ihtiva eden, tek kanallı telefon yayını"
+      },
+      {
+        "key": "d",
+        "text": "Genlik Modülasyonlu, tek kenar band, taşıyıcısı bastırılmış, analog bilgi ihtiva eden, tek kanallı televizyon yayını"
+      }
+    ],
+    "correctOption": "c"
+  },
+  {
+    "id": "operating-121",
+    "number": 121,
+    "category": "operating",
+    "prompt": "6 metre band içindeki frekans hangisidir?",
+    "options": [
+      {
+        "key": "a",
+        "text": "49.00 Mhz"
+      },
+      {
+        "key": "b",
+        "text": "51.525 Mhz"
+      },
+      {
+        "key": "c",
+        "text": "28.50 Mhz"
+      },
+      {
+        "key": "d",
+        "text": "222.15 Mhz"
+      }
+    ],
+    "correctOption": "b"
+  },
+  {
+    "id": "operating-122",
+    "number": 122,
+    "category": "operating",
+    "prompt": "Bir alıcı –vericideki susturma kontrolünün amacı nedir?",
+    "options": [
+      {
+        "key": "a",
+        "text": "İstenilen sesin en yüksek seviyesini ayarlamak için kullanılır"
+      },
+      {
+        "key": "b",
+        "text": "Alıcı –Verici güç düzeyini ayarlamak için kullanılır"
+      },
+      {
+        "key": "c",
+        "text": "Anten polarizasyonunu ayarlamak için kullanılır"
+      },
+      {
+        "key": "d",
+        "text": "Hiçbir sinyal alınmadığı zaman gürültüyü kesmek kullanılır"
+      }
+    ],
+    "correctOption": "d"
+  },
+  {
+    "id": "operating-123",
+    "number": 123,
+    "category": "operating",
+    "prompt": "20 m bandında RTTY haberleşmesi hangi frekans aralığında yapılabilir?",
+    "options": [
+      {
+        "key": "a",
+        "text": "14.075 - 14.100 Mhz"
+      },
+      {
+        "key": "b",
+        "text": "14.050 - 14.075 Mhz"
+      },
+      {
+        "key": "c",
+        "text": "14.200 - 14.250 Mhz"
+      },
+      {
+        "key": "d",
+        "text": "14.230 - 14.230 Khz"
+      }
+    ],
+    "correctOption": "a"
+  },
+  {
+    "id": "operating-124",
+    "number": 124,
+    "category": "operating",
+    "prompt": "Mors alfabesinde AZOT kelimesinin açılımı nedir?",
+    "options": [
+      {
+        "key": "a",
+        "text": "∙ − ∙ − / − − ∙ − / − ∙ ∙ / ∙"
+      },
+      {
+        "key": "b",
+        "text": "∙ − / − − − / ∙ ∙ − − / −"
+      },
+      {
+        "key": "c",
+        "text": "− ∙ − / ∙ ∙ − / ∙ − ∙ / − − ∙ −"
+      },
+      {
+        "key": "d",
+        "text": "∙ − / − − ∙ ∙ / − − − / −"
+      }
+    ],
+    "correctOption": "d"
+  },
+  {
+    "id": "operating-125",
+    "number": 125,
+    "category": "operating",
+    "prompt": "Mors alfabesinde SAYI kelimesinin açılımı nedir?",
+    "options": [
+      {
+        "key": "a",
+        "text": "− ∙ − − / ∙ ∙ ∙ − / ∙ − / − ∙ ∙"
+      },
+      {
+        "key": "b",
+        "text": "− ∙ ∙ − / ∙ ∙ − / − ∙ / ∙ −"
+      },
+      {
+        "key": "c",
+        "text": "∙ ∙ ∙ / ∙ − / ∙ ∙ / − ∙ − −"
+      },
+      {
+        "key": "d",
+        "text": "∙ ∙ ∙ / ∙ − / − ∙ − − / ∙ ∙"
+      }
+    ],
+    "correctOption": "d"
+  },
+  {
+    "id": "operating-126",
+    "number": 126,
+    "category": "operating",
+    "prompt": "Mors alfabesinde YENİ kelimesinin açılımı nedir?",
+    "options": [
+      {
+        "key": "a",
+        "text": "− ∙ − − / ∙ / − ∙ / ∙ ∙"
+      },
+      {
+        "key": "b",
+        "text": "∙ − / − ∙ − / ∙ ∙ − − / ∙ − ∙"
+      },
+      {
+        "key": "c",
+        "text": "∙ − ∙ ∙ /∙ ∙ ∙ − / ∙ − ∙ ∙ / ∙"
+      },
+      {
+        "key": "d",
+        "text": "− − − / ∙ − / ∙ ∙ − / ∙ − ∙"
+      }
+    ],
+    "correctOption": "a"
+  },
+  {
+    "id": "operating-127",
+    "number": 127,
+    "category": "operating",
+    "prompt": "Mors alfabesinde NOTA kelimesinin açılımı nedir?",
+    "options": [
+      {
+        "key": "a",
+        "text": "∙ − / − − − / − ∙ / ∙ ∙"
+      },
+      {
+        "key": "b",
+        "text": "− ∙ / − − − / − / ∙ −"
+      },
+      {
+        "key": "c",
+        "text": "∙ − ∙ / − − − / − / ∙"
+      },
+      {
+        "key": "d",
+        "text": "∙ ∙ − / ∙ − − ∙ / ∙ ∙ ∙ / ∙ −"
+      }
+    ],
+    "correctOption": "b"
+  },
+  {
+    "id": "operating-128",
+    "number": 128,
+    "category": "operating",
+    "prompt": "Mors alfabesinde GRUP kelimesinin açılımı nedir?",
+    "options": [
+      {
+        "key": "a",
+        "text": "∙ − − ∙ / − − ∙ ∙ / ∙ ∙ / ∙ ∙ ∙"
+      },
+      {
+        "key": "b",
+        "text": "− − ∙ / ∙ − ∙ / − − / ∙ − − ∙"
+      },
+      {
+        "key": "c",
+        "text": "− ∙ − ∙ / − − ∙ − / ∙ ∙ ∙ − / − ∙ −"
+      },
+      {
+        "key": "d",
+        "text": "− − ∙ / ∙ − ∙ / ∙ ∙ − / ∙ − − ∙"
+      }
+    ],
+    "correctOption": "d"
+  },
+  {
+    "id": "operating-129",
+    "number": 129,
+    "category": "operating",
+    "prompt": "Mors alfabesinde FİLE kelimesinin açılımı nedir?",
+    "options": [
+      {
+        "key": "a",
+        "text": "∙ ∙ − ∙ / ∙ ∙ / ∙ − ∙ ∙ / ∙"
+      },
+      {
+        "key": "b",
+        "text": "∙ ∙ − ∙ / ∙ / ∙ − ∙ ∙ / ∙ ∙"
+      },
+      {
+        "key": "c",
+        "text": "∙ − ∙ ∙ / ∙ ∙ / ∙ − ∙ ∙ / ∙"
+      },
+      {
+        "key": "d",
+        "text": "∙ − ∙ ∙ / ∙ ∙ / − ∙ − ∙ / ∙"
+      }
+    ],
+    "correctOption": "a"
+  },
+  {
+    "id": "operating-130",
+    "number": 130,
+    "category": "operating",
+    "prompt": "Mors alfabesinde BARAJ kelimesinin açılımı nedir?",
+    "options": [
+      {
+        "key": "a",
+        "text": "∙ ∙ ∙ − / ∙ − / ∙ − ∙ / − ∙ / ∙ − − −"
+      },
+      {
+        "key": "b",
+        "text": "− ∙ ∙ / ∙ − / ∙ − ∙ / ∙ − / ∙ − −"
+      },
+      {
+        "key": "c",
+        "text": "− ∙ ∙ ∙ / ∙ − / − ∙ / ∙ − / − − − ∙"
+      },
+      {
+        "key": "d",
+        "text": "− ∙ ∙ ∙ / ∙ − / ∙ − ∙ / ∙ − / ∙ − − −"
+      }
+    ],
+    "correctOption": "d"
+  },
+  {
+    "id": "operating-131",
+    "number": 131,
+    "category": "operating",
+    "prompt": "Mors alfabesinde ONUR kelimesinin açılımı nedir?",
+    "options": [
+      {
+        "key": "a",
+        "text": "− − − / − ∙ / ∙ ∙ − / ∙ − ∙"
+      },
+      {
+        "key": "b",
+        "text": "∙ ∙ ∙ / ∙ − / − − ∙ / − ∙ −"
+      },
+      {
+        "key": "c",
+        "text": "∙ ∙ ∙ / ∙ − / ∙ ∙ − / ∙ − ∙"
+      },
+      {
+        "key": "d",
+        "text": "− − − / − ∙ / ∙ ∙ ∙ − / ∙ − ∙"
+      }
+    ],
+    "correctOption": "a"
+  },
+  {
+    "id": "operating-132",
+    "number": 132,
+    "category": "operating",
+    "prompt": "Mors alfabesinde TAH kelimesinin açılımı nedir?",
+    "options": [
+      {
+        "key": "a",
+        "text": "∙ − − / ∙ ∙ / − −"
+      },
+      {
+        "key": "b",
+        "text": "− / ∙ − / ∙ ∙ ∙ ∙"
+      },
+      {
+        "key": "c",
+        "text": "∙ − / ∙ ∙ − / − −"
+      },
+      {
+        "key": "d",
+        "text": "∙ ∙ / ∙ − / ∙ ∙ ∙"
+      }
+    ],
+    "correctOption": "b"
+  },
+  {
+    "id": "operating-133",
+    "number": 133,
+    "category": "operating",
+    "prompt": "Mors alfabesinde ESKİ kelimesinin açılımı nedir?",
+    "options": [
+      {
+        "key": "a",
+        "text": "∙ ∙ / − ∙ / ∙ ∙ − / ∙ − ∙"
+      },
+      {
+        "key": "b",
+        "text": "∙ / ∙ ∙ ∙ / − ∙ − / ∙ ∙"
+      },
+      {
+        "key": "c",
+        "text": "− ∙ − / ∙ ∙ ∙ / ∙ − ∙ / − −"
+      },
+      {
+        "key": "d",
+        "text": "∙ − / ∙ ∙ / ∙ − ∙ / ∙ ∙ − ∙"
+      }
+    ],
+    "correctOption": "b"
+  },
+  {
+    "id": "operating-134",
+    "number": 134,
+    "category": "operating",
+    "prompt": "Mors alfabesinde YAVUZ kelimesinin açılımı nedir?",
+    "options": [
+      {
+        "key": "a",
+        "text": "− − ∙ − / ∙ − / ∙ ∙ ∙ − / ∙ ∙ − / − − ∙ ∙"
+      },
+      {
+        "key": "b",
+        "text": "− ∙ − − / − ∙ / − ∙ ∙ ∙ / ∙ ∙ − / − − ∙"
+      },
+      {
+        "key": "c",
+        "text": "− ∙ − − / ∙ − / ∙ ∙ ∙ − / ∙ ∙ − / − − ∙ ∙"
+      },
+      {
+        "key": "d",
+        "text": "− ∙ − − / ∙ − / − ∙ ∙ ∙ / ∙ ∙ − / − − ∙"
+      }
+    ],
+    "correctOption": "c"
+  },
+  {
+    "id": "operating-135",
+    "number": 135,
+    "category": "operating",
+    "prompt": "Mors alfabesinde AK kelimesinin açılımı nedir?",
+    "options": [
+      {
+        "key": "a",
+        "text": "∙ − − / ∙ − ∙"
+      },
+      {
+        "key": "b",
+        "text": "∙ − / − ∙ −"
+      },
+      {
+        "key": "c",
+        "text": "− ∙ / − ∙ −"
+      },
+      {
+        "key": "d",
+        "text": "∙ ∙ / ∙ − −"
+      }
+    ],
+    "correctOption": "b"
+  },
+  {
+    "id": "operating-136",
+    "number": 136,
+    "category": "operating",
+    "prompt": "7000 – 7100 Khz Frekans bandı aşağıda yazılı bandlardan hangisinin içerisindedir?",
+    "options": [
+      {
+        "key": "a",
+        "text": "MF"
+      },
+      {
+        "key": "b",
+        "text": "HF"
+      },
+      {
+        "key": "c",
+        "text": "UHF"
+      },
+      {
+        "key": "d",
+        "text": "VHF"
+      }
+    ],
+    "correctOption": "b"
+  },
+  {
+    "id": "operating-137",
+    "number": 137,
+    "category": "operating",
+    "prompt": "VHF bandındaki frekans aralığı hangisidir?",
+    "options": [
+      {
+        "key": "a",
+        "text": "3-30 Mhz"
+      },
+      {
+        "key": "b",
+        "text": "30-300 Mhz"
+      },
+      {
+        "key": "c",
+        "text": "300-3000 Khz"
+      },
+      {
+        "key": "d",
+        "text": "300-3000 Mhz"
+      }
+    ],
+    "correctOption": "b"
+  },
+  {
+    "id": "operating-138",
+    "number": 138,
+    "category": "operating",
+    "prompt": "Telsiz cihazları arasında haberleşmeyi kolaylaştırmak amacıyla bir verici istasyonundan aldığı sinyalleri otomatik olarak başka bir frekansta alıcılara yayınlayan aktarıcılara ne ad verilir?",
+    "options": [
+      {
+        "key": "a",
+        "text": "Trafo"
+      },
+      {
+        "key": "b",
+        "text": "Tekrarlayıcı"
+      },
+      {
+        "key": "c",
+        "text": "El telsizi"
+      },
+      {
+        "key": "d",
+        "text": "Mobil telsiz"
+      }
+    ],
+    "correctOption": "b"
+  },
+  {
+    "id": "operating-139",
+    "number": 139,
+    "category": "operating",
+    "prompt": "Paket data gönderen amatör telsiz istasyonunda aşağıdakilerden hangisi kullanılmaz?",
+    "options": [
+      {
+        "key": "a",
+        "text": "Anten"
+      },
+      {
+        "key": "b",
+        "text": "Güç Kaynağı"
+      },
+      {
+        "key": "c",
+        "text": "Alıcı - Verici"
+      },
+      {
+        "key": "d",
+        "text": "Mikrofon"
+      }
+    ],
+    "correctOption": "d"
+  },
+  {
+    "id": "operating-140",
+    "number": 140,
+    "category": "operating",
+    "prompt": "Amatör Telsiz Hizmetinin beş amacından iki tanesi aşağıdakilerden hangisidir?",
+    "options": [
+      {
+        "key": "a",
+        "text": "Geçmiş telsiz verilerini korumak ve halkın telsiz geçmişini anlamasına yardımcı olmak"
+      },
+      {
+        "key": "b",
+        "text": "Yabancı ülkelere telsiz haberleşmelerini geliştirmelerinde yardımcı olmak ve yabancı amatör telsizcilerin ziyaretlerini cesaretlendirmek"
+      },
+      {
+        "key": "c",
+        "text": "Telsiz elektronik dizaynını modernize etmek ve şematik çizimleri geliştirmek"
+      },
+      {
+        "key": "d",
+        "text": "Eğitimli telsiz operatörleri ile elektronik uzmanlarının sayısını artırmak ve uluslararası saygınlığı geliştirmek"
+      }
+    ],
+    "correctOption": "d"
+  },
+  {
+    "id": "operating-141",
+    "number": 141,
+    "category": "operating",
+    "prompt": "Hangi frekanslar 6 metre bandındadır?",
+    "options": [
+      {
+        "key": "a",
+        "text": "49.00 Mhz"
+      },
+      {
+        "key": "b",
+        "text": "52.525 Mhz"
+      },
+      {
+        "key": "c",
+        "text": "28.50 Mhz"
+      },
+      {
+        "key": "d",
+        "text": "222.15 Mhz"
+      }
+    ],
+    "correctOption": "b"
+  },
+  {
+    "id": "operating-142",
+    "number": 142,
+    "category": "operating",
+    "prompt": "Diğer istasyonlardan parazit aldığınızı belirtmek için kullanılan “Q” sinyali hangisidir?",
+    "options": [
+      {
+        "key": "a",
+        "text": "QRM"
+      },
+      {
+        "key": "b",
+        "text": "QRQ"
+      },
+      {
+        "key": "c",
+        "text": "QTH"
+      },
+      {
+        "key": "d",
+        "text": "QSB"
+      }
+    ],
+    "correctOption": "a"
+  },
+  {
+    "id": "operating-143",
+    "number": 143,
+    "category": "operating",
+    "prompt": "3.5 Mhz’de hangi amatör band kullanılır?",
+    "options": [
+      {
+        "key": "a",
+        "text": "15 metre bandı"
+      },
+      {
+        "key": "b",
+        "text": "20 metre bandı"
+      },
+      {
+        "key": "c",
+        "text": "70 metre bandı"
+      },
+      {
+        "key": "d",
+        "text": "80 metre bandı"
+      }
+    ],
+    "correctOption": "d"
+  },
+  {
+    "id": "operating-144",
+    "number": 144,
+    "category": "operating",
+    "prompt": "Aşağıdakilerden hangisi yasaklanmış amatör telsiz yayınıdır?",
+    "options": [
+      {
+        "key": "a",
+        "text": "Acil yardım almak için amatör telsiz kullanmak"
+      },
+      {
+        "key": "b",
+        "text": "İş yürütmek için amatör telsiz kullanmak"
+      },
+      {
+        "key": "c",
+        "text": "Bir taksi veya yiyecek siparişi için amatör bir telefon patch’i kullanmak"
+      },
+      {
+        "key": "d",
+        "text": "Eve geç geleceğinizi bildirmek için amatör bir telefon patch’i kullanmak"
+      }
+    ],
+    "correctOption": "b"
+  },
+  {
+    "id": "operating-145",
+    "number": 145,
+    "category": "operating",
+    "prompt": "Amatör istasyonunuzu ne zaman uçakta çalıştırabilirsiniz?",
+    "options": [
+      {
+        "key": "a",
+        "text": "Her zaman"
+      },
+      {
+        "key": "b",
+        "text": "Uçak yalnızca yerde olduğunda"
+      },
+      {
+        "key": "c",
+        "text": "Yalnızca uçağa komuta eden pilotun onayı ile ve uçağın telsiz teçhizatını kullanmadan"
+      },
+      {
+        "key": "d",
+        "text": "Yalnızca hava yollarından yazılı izin aldığınızda ve yalnızca uçağın telsiz teçhizatını kullanarak"
+      }
+    ],
+    "correctOption": "c"
+  },
+  {
+    "id": "operating-146",
+    "number": 146,
+    "category": "operating",
+    "prompt": "Gönderilecek frekansı seçerken, aşağıdakilerden hangisini yapmanız gerekir?",
+    "options": [
+      {
+        "key": "a",
+        "text": "Herhangi bir kişinin dinleyip dinlemediğini öğrenmek için CQ’ yu ara"
+      },
+      {
+        "key": "b",
+        "text": "Frekansın meşgul olup olmadığını belirlemek için dinle"
+      },
+      {
+        "key": "c",
+        "text": "İşaretlerinizin duyulmasına olanak sağlayacak bir frekansta gönderim yapın"
+      },
+      {
+        "key": "d",
+        "text": "Maksimum çıkış güç için kontrol yapın"
+      }
+    ],
+    "correctOption": "b"
+  },
+  {
+    "id": "operating-147",
+    "number": 147,
+    "category": "operating",
+    "prompt": "Herhangi bir istasyonla temas kurmak için arama yaptığınızı nasıl belli edersiniz?",
+    "options": [
+      {
+        "key": "a",
+        "text": "Sizin çağrı işaretinizi takiben CQ"
+      },
+      {
+        "key": "b",
+        "text": "Sizin çağrı işaretinizi takiben RST"
+      },
+      {
+        "key": "c",
+        "text": "Sizin çağrı işaretinizi takiben QST"
+      },
+      {
+        "key": "d",
+        "text": "Sizin çağrı işaretinizi takiben SK"
+      }
+    ],
+    "correctOption": "a"
+  },
+  {
+    "id": "operating-148",
+    "number": 148,
+    "category": "operating",
+    "prompt": "CQ’ nun bir çağrısına cevap verirken neyi göndermelisiniz?",
+    "options": [
+      {
+        "key": "a",
+        "text": "Diğer istasyonun çağrı işaretini takiben kendi CQ’nuzu"
+      },
+      {
+        "key": "b",
+        "text": "Kendi çağrı işaretinizi takiben diğer istasyonunun çağrı işaretini"
+      },
+      {
+        "key": "c",
+        "text": "Diğer istasyonun çağrı işaretini takiben kendi çağrı işaretinizi"
+      },
+      {
+        "key": "d",
+        "text": "Kendi çağrı işaretinizi takiben bir işaret raporu"
+      }
+    ],
+    "correctOption": "c"
+  },
+  {
+    "id": "operating-149",
+    "number": 149,
+    "category": "operating",
+    "prompt": "50.0 – 50.1 Mhz’ de sınırlandırılmış bantta hangi yayın modlarına izin verilir?",
+    "options": [
+      {
+        "key": "a",
+        "text": "Yalnızca CW"
+      },
+      {
+        "key": "b",
+        "text": "CW ve RTTY"
+      },
+      {
+        "key": "c",
+        "text": "Yalnızca SSB"
+      },
+      {
+        "key": "d",
+        "text": "CW ve SSB"
+      }
+    ],
+    "correctOption": "a"
+  },
+  {
+    "id": "operating-150",
+    "number": 150,
+    "category": "operating",
+    "prompt": "Frekansı kullanan iki istasyon arasındaki konuşmayı kesmenin uygun yolu aşağıdakilerden hangisidir?",
+    "options": [
+      {
+        "key": "a",
+        "text": "Onların gönderimleri arasında kendi çağrı işaretini söylemek"
+      },
+      {
+        "key": "b",
+        "text": "Bitirmeleri için onları bekleyip sonrasında CQ’ yu aramak"
+      },
+      {
+        "key": "c",
+        "text": "Onların gönderimleri arasında “break-break” demek"
+      },
+      {
+        "key": "d",
+        "text": "Konuşmaya müdahale etmesi için operatörlerden birisini telefona çağırmak"
+      }
+    ],
+    "correctOption": "a"
+  },
+  {
+    "id": "operating-151",
+    "number": 151,
+    "category": "operating",
+    "prompt": "PSK ne demektir?",
+    "options": [
+      {
+        "key": "a",
+        "text": "Darbe kaydırmalı anahtarlama"
+      },
+      {
+        "key": "b",
+        "text": "Faz kaydırmalı anahtarlama"
+      },
+      {
+        "key": "c",
+        "text": "Paket kısa anahtarlama"
+      },
+      {
+        "key": "d",
+        "text": "Fazlı slayt anahtarlama"
+      }
+    ],
+    "correctOption": "b"
+  }
+]
